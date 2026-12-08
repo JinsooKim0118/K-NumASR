@@ -1,0 +1,300 @@
+{"id": "phone_001", "category": "phone", "text": "수빈 씨 번호가 010-5881-3998 맞나요?", "items": [{"t": "digits", "v": "01058813998"}], "source": "auto"}
+{"id": "phone_002", "category": "phone", "text": "민수 씨 번호가 053-309-1141 맞나요?", "items": [{"t": "digits", "v": "0533091141"}], "source": "auto"}
+{"id": "phone_003", "category": "phone", "text": "고객센터 번호는 1661-5364입니다.", "items": [{"t": "digits", "v": "16615364"}], "source": "auto"}
+{"id": "phone_004", "category": "phone", "text": "02-518-8447로 연락 주세요.", "items": [{"t": "digits", "v": "025188447"}], "source": "auto"}
+{"id": "phone_005", "category": "phone", "text": "지영 씨 번호가 010-5576-1698 맞나요?", "items": [{"t": "digits", "v": "01055761698"}], "source": "auto"}
+{"id": "phone_006", "category": "phone", "text": "제 전화번호는 02-6846-9788입니다.", "items": [{"t": "digits", "v": "0268469788"}], "source": "auto"}
+{"id": "phone_007", "category": "phone", "text": "010-0819-6727로 연락 주세요.", "items": [{"t": "digits", "v": "01008196727"}], "source": "auto"}
+{"id": "phone_008", "category": "phone", "text": "도윤 씨 번호가 1661-7848 맞나요?", "items": [{"t": "digits", "v": "16617848"}], "source": "auto"}
+{"id": "phone_009", "category": "phone", "text": "제 전화번호는 064-876-6344입니다.", "items": [{"t": "digits", "v": "0648766344"}], "source": "auto"}
+{"id": "phone_010", "category": "phone", "text": "수빈 씨 번호가 010-9787-5347 맞나요?", "items": [{"t": "digits", "v": "01097875347"}], "source": "auto"}
+{"id": "phone_011", "category": "phone", "text": "현우 씨 번호가 02-457-1784 맞나요?", "items": [{"t": "digits", "v": "024571784"}], "source": "auto"}
+{"id": "phone_012", "category": "phone", "text": "민수 씨 번호가 02-1475-1362 맞나요?", "items": [{"t": "digits", "v": "0214751362"}], "source": "auto"}
+{"id": "phone_013", "category": "phone", "text": "제 전화번호는 010-0798-1933입니다.", "items": [{"t": "digits", "v": "01007981933"}], "source": "auto"}
+{"id": "phone_014", "category": "phone", "text": "051-520-5997로 연락 주세요.", "items": [{"t": "digits", "v": "0515205997"}], "source": "auto"}
+{"id": "phone_015", "category": "phone", "text": "문의는 02-984-1622로 해 주시기 바랍니다.", "items": [{"t": "digits", "v": "029841622"}], "source": "auto"}
+{"id": "phone_016", "category": "phone", "text": "지영 씨 번호가 053-628-3601 맞나요?", "items": [{"t": "digits", "v": "0536283601"}], "source": "auto"}
+{"id": "phone_017", "category": "phone", "text": "하은 씨 번호가 010-5500-8754 맞나요?", "items": [{"t": "digits", "v": "01055008754"}], "source": "auto"}
+{"id": "phone_018", "category": "phone", "text": "010-7799-2298로 연락 주세요.", "items": [{"t": "digits", "v": "01077992298"}], "source": "auto"}
+{"id": "phone_019", "category": "phone", "text": "051-793-1860로 연락 주세요.", "items": [{"t": "digits", "v": "0517931860"}], "source": "auto"}
+{"id": "phone_020", "category": "phone", "text": "010-8073-7028로 연락 주세요.", "items": [{"t": "digits", "v": "01080737028"}], "source": "auto"}
+{"id": "phone_021", "category": "phone", "text": "고객센터 번호는 010-2646-8616입니다.", "items": [{"t": "digits", "v": "01026468616"}], "source": "auto"}
+{"id": "phone_022", "category": "phone", "text": "고객센터 번호는 010-2477-6472입니다.", "items": [{"t": "digits", "v": "01024776472"}], "source": "auto"}
+{"id": "phone_023", "category": "phone", "text": "제 전화번호는 02-884-1330입니다.", "items": [{"t": "digits", "v": "028841330"}], "source": "auto"}
+{"id": "phone_024", "category": "phone", "text": "고객센터 번호는 1544-6820입니다.", "items": [{"t": "digits", "v": "15446820"}], "source": "auto"}
+{"id": "phone_025", "category": "phone", "text": "문의는 010-8983-1948로 해 주시기 바랍니다.", "items": [{"t": "digits", "v": "01089831948"}], "source": "auto"}
+{"id": "phone_026", "category": "phone", "text": "현우 씨 번호가 051-948-2141 맞나요?", "items": [{"t": "digits", "v": "0519482141"}], "source": "auto"}
+{"id": "phone_027", "category": "phone", "text": "제 전화번호는 010-0521-8549입니다.", "items": [{"t": "digits", "v": "01005218549"}], "source": "auto"}
+{"id": "phone_028", "category": "phone", "text": "제 전화번호는 010-2441-0646입니다.", "items": [{"t": "digits", "v": "01024410646"}], "source": "auto"}
+{"id": "phone_029", "category": "phone", "text": "고객센터 번호는 010-3041-1895입니다.", "items": [{"t": "digits", "v": "01030411895"}], "source": "auto"}
+{"id": "phone_030", "category": "phone", "text": "준호 씨 번호가 064-906-5939 맞나요?", "items": [{"t": "digits", "v": "0649065939"}], "source": "auto"}
+{"id": "phone_031", "category": "phone", "text": "고객센터 번호는 1588-5846입니다.", "items": [{"t": "digits", "v": "15885846"}], "source": "auto"}
+{"id": "phone_032", "category": "phone", "text": "고객센터 번호는 010-6045-4146입니다.", "items": [{"t": "digits", "v": "01060454146"}], "source": "auto"}
+{"id": "phone_033", "category": "phone", "text": "제 전화번호는 051-380-1291입니다.", "items": [{"t": "digits", "v": "0513801291"}], "source": "auto"}
+{"id": "phone_034", "category": "phone", "text": "고객센터 번호는 010-8594-0692입니다.", "items": [{"t": "digits", "v": "01085940692"}], "source": "auto"}
+{"id": "phone_035", "category": "phone", "text": "문의는 02-3632-2808로 해 주시기 바랍니다.", "items": [{"t": "digits", "v": "0236322808"}], "source": "auto"}
+{"id": "phone_036", "category": "phone", "text": "고객센터 번호는 010-2300-4876입니다.", "items": [{"t": "digits", "v": "01023004876"}], "source": "auto"}
+{"id": "phone_037", "category": "phone", "text": "문의는 010-9128-0845로 해 주시기 바랍니다.", "items": [{"t": "digits", "v": "01091280845"}], "source": "auto"}
+{"id": "phone_038", "category": "phone", "text": "고객센터 번호는 010-0370-3826입니다.", "items": [{"t": "digits", "v": "01003703826"}], "source": "auto"}
+{"id": "phone_039", "category": "phone", "text": "도윤 씨 번호가 051-535-5778 맞나요?", "items": [{"t": "digits", "v": "0515355778"}], "source": "auto"}
+{"id": "phone_040", "category": "phone", "text": "제 전화번호는 010-2627-0586입니다.", "items": [{"t": "digits", "v": "01026270586"}], "source": "auto"}
+{"id": "phone_041", "category": "phone", "text": "010-4584-2108로 연락 주세요.", "items": [{"t": "digits", "v": "01045842108"}], "source": "auto"}
+{"id": "phone_042", "category": "phone", "text": "제 전화번호는 031-668-8281입니다.", "items": [{"t": "digits", "v": "0316688281"}], "source": "auto"}
+{"id": "phone_043", "category": "phone", "text": "제 전화번호는 1661-5844입니다.", "items": [{"t": "digits", "v": "16615844"}], "source": "auto"}
+{"id": "phone_044", "category": "phone", "text": "제 전화번호는 010-4484-5263입니다.", "items": [{"t": "digits", "v": "01044845263"}], "source": "auto"}
+{"id": "phone_045", "category": "phone", "text": "02-8280-2582로 연락 주세요.", "items": [{"t": "digits", "v": "0282802582"}], "source": "auto"}
+{"id": "phone_046", "category": "phone", "text": "010-8051-5438로 연락 주세요.", "items": [{"t": "digits", "v": "01080515438"}], "source": "auto"}
+{"id": "phone_047", "category": "phone", "text": "고객센터 번호는 010-1571-1649입니다.", "items": [{"t": "digits", "v": "01015711649"}], "source": "auto"}
+{"id": "phone_048", "category": "phone", "text": "문의는 010-7718-8357로 해 주시기 바랍니다.", "items": [{"t": "digits", "v": "01077188357"}], "source": "auto"}
+{"id": "phone_049", "category": "phone", "text": "하은 씨 번호가 010-1174-4325 맞나요?", "items": [{"t": "digits", "v": "01011744325"}], "source": "auto"}
+{"id": "phone_050", "category": "phone", "text": "고객센터 번호는 010-7652-3735입니다.", "items": [{"t": "digits", "v": "01076523735"}], "source": "auto"}
+{"id": "phone_051", "category": "phone", "text": "고객센터 번호는 053-327-9264입니다.", "items": [{"t": "digits", "v": "0533279264"}], "source": "auto"}
+{"id": "phone_052", "category": "phone", "text": "010-4742-8435로 연락 주세요.", "items": [{"t": "digits", "v": "01047428435"}], "source": "auto"}
+{"id": "phone_053", "category": "phone", "text": "하은 씨 번호가 010-4976-6085 맞나요?", "items": [{"t": "digits", "v": "01049766085"}], "source": "auto"}
+{"id": "phone_054", "category": "phone", "text": "현우 씨 번호가 010-7883-6550 맞나요?", "items": [{"t": "digits", "v": "01078836550"}], "source": "auto"}
+{"id": "phone_055", "category": "phone", "text": "수빈 씨 번호가 010-4842-5996 맞나요?", "items": [{"t": "digits", "v": "01048425996"}], "source": "auto"}
+{"id": "phone_056", "category": "phone", "text": "도윤 씨 번호가 010-0031-4503 맞나요?", "items": [{"t": "digits", "v": "01000314503"}], "source": "auto"}
+{"id": "phone_057", "category": "phone", "text": "064-518-3801로 연락 주세요.", "items": [{"t": "digits", "v": "0645183801"}], "source": "auto"}
+{"id": "phone_058", "category": "phone", "text": "문의는 010-7392-4196로 해 주시기 바랍니다.", "items": [{"t": "digits", "v": "01073924196"}], "source": "auto"}
+{"id": "phone_059", "category": "phone", "text": "하은 씨 번호가 010-0460-2883 맞나요?", "items": [{"t": "digits", "v": "01004602883"}], "source": "auto"}
+{"id": "phone_060", "category": "phone", "text": "제 전화번호는 010-5597-4754입니다.", "items": [{"t": "digits", "v": "01055974754"}], "source": "auto"}
+{"id": "account_001", "category": "account", "text": "받는 분 계좌는 국민은행 0754-735-486439, 예금주는 지영입니다.", "items": [{"t": "digits", "v": "0754735486439"}], "source": "auto"}
+{"id": "account_002", "category": "account", "text": "계좌번호는 우리은행 847-9188-9575-55입니다.", "items": [{"t": "digits", "v": "8479188957555"}], "source": "auto"}
+{"id": "account_003", "category": "account", "text": "환불은 886-193073-36-882 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "88619307336882"}], "source": "auto"}
+{"id": "account_004", "category": "account", "text": "계좌번호는 우리은행 8556-898-329822입니다.", "items": [{"t": "digits", "v": "8556898329822"}], "source": "auto"}
+{"id": "account_005", "category": "account", "text": "계좌번호는 토스뱅크 422-485272-20-226입니다.", "items": [{"t": "digits", "v": "42248527220226"}], "source": "auto"}
+{"id": "account_006", "category": "account", "text": "계좌번호는 국민은행 8581-762-528070입니다.", "items": [{"t": "digits", "v": "8581762528070"}], "source": "auto"}
+{"id": "account_007", "category": "account", "text": "토스뱅크 450-2831-6632-33로 입금해 주세요.", "items": [{"t": "digits", "v": "4502831663233"}], "source": "auto"}
+{"id": "account_008", "category": "account", "text": "계좌번호는 하나은행 8667-534-789713입니다.", "items": [{"t": "digits", "v": "8667534789713"}], "source": "auto"}
+{"id": "account_009", "category": "account", "text": "계좌번호는 카카오뱅크 921-236360-82-445입니다.", "items": [{"t": "digits", "v": "92123636082445"}], "source": "auto"}
+{"id": "account_010", "category": "account", "text": "환불은 745-7212-8357-69 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "7457212835769"}], "source": "auto"}
+{"id": "account_011", "category": "account", "text": "계좌번호는 국민은행 775-88-814401입니다.", "items": [{"t": "digits", "v": "77588814401"}], "source": "auto"}
+{"id": "account_012", "category": "account", "text": "계좌번호는 카카오뱅크 169-7978-0252-01입니다.", "items": [{"t": "digits", "v": "1697978025201"}], "source": "auto"}
+{"id": "account_013", "category": "account", "text": "토스뱅크 400-1981-5247-35로 입금해 주세요.", "items": [{"t": "digits", "v": "4001981524735"}], "source": "auto"}
+{"id": "account_014", "category": "account", "text": "받는 분 계좌는 카카오뱅크 8560-739-273197, 예금주는 민수입니다.", "items": [{"t": "digits", "v": "8560739273197"}], "source": "auto"}
+{"id": "account_015", "category": "account", "text": "기업은행 360872-43-854690로 입금해 주세요.", "items": [{"t": "digits", "v": "36087243854690"}], "source": "auto"}
+{"id": "account_016", "category": "account", "text": "하나은행 539-1827-6116-60로 입금해 주세요.", "items": [{"t": "digits", "v": "5391827611660"}], "source": "auto"}
+{"id": "account_017", "category": "account", "text": "받는 분 계좌는 기업은행 284-514203-81-780, 예금주는 민수입니다.", "items": [{"t": "digits", "v": "28451420381780"}], "source": "auto"}
+{"id": "account_018", "category": "account", "text": "계좌번호는 농협 7041-214-304907입니다.", "items": [{"t": "digits", "v": "7041214304907"}], "source": "auto"}
+{"id": "account_019", "category": "account", "text": "계좌번호는 하나은행 898-3708-5386-71입니다.", "items": [{"t": "digits", "v": "8983708538671"}], "source": "auto"}
+{"id": "account_020", "category": "account", "text": "농협 681792-23-283856로 입금해 주세요.", "items": [{"t": "digits", "v": "68179223283856"}], "source": "auto"}
+{"id": "account_021", "category": "account", "text": "계좌번호는 토스뱅크 051-29-837252입니다.", "items": [{"t": "digits", "v": "05129837252"}], "source": "auto"}
+{"id": "account_022", "category": "account", "text": "농협 617-69-585190로 입금해 주세요.", "items": [{"t": "digits", "v": "61769585190"}], "source": "auto"}
+{"id": "account_023", "category": "account", "text": "신한은행 349992-48-005279로 입금해 주세요.", "items": [{"t": "digits", "v": "34999248005279"}], "source": "auto"}
+{"id": "account_024", "category": "account", "text": "받는 분 계좌는 국민은행 9871-120-984264, 예금주는 도윤입니다.", "items": [{"t": "digits", "v": "9871120984264"}], "source": "auto"}
+{"id": "account_025", "category": "account", "text": "환불은 6079-113-571647 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "6079113571647"}], "source": "auto"}
+{"id": "account_026", "category": "account", "text": "환불은 967452-19-803346 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "96745219803346"}], "source": "auto"}
+{"id": "account_027", "category": "account", "text": "환불은 362-95-863984 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "36295863984"}], "source": "auto"}
+{"id": "account_028", "category": "account", "text": "계좌번호는 토스뱅크 328409-34-269276입니다.", "items": [{"t": "digits", "v": "32840934269276"}], "source": "auto"}
+{"id": "account_029", "category": "account", "text": "환불은 985-84-638849 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "98584638849"}], "source": "auto"}
+{"id": "account_030", "category": "account", "text": "계좌번호는 국민은행 306-8669-5389-65입니다.", "items": [{"t": "digits", "v": "3068669538965"}], "source": "auto"}
+{"id": "account_031", "category": "account", "text": "계좌번호는 신한은행 2796-726-835081입니다.", "items": [{"t": "digits", "v": "2796726835081"}], "source": "auto"}
+{"id": "account_032", "category": "account", "text": "받는 분 계좌는 우리은행 179581-63-540115, 예금주는 준호입니다.", "items": [{"t": "digits", "v": "17958163540115"}], "source": "auto"}
+{"id": "account_033", "category": "account", "text": "받는 분 계좌는 우리은행 138-75-921153, 예금주는 수빈입니다.", "items": [{"t": "digits", "v": "13875921153"}], "source": "auto"}
+{"id": "account_034", "category": "account", "text": "받는 분 계좌는 토스뱅크 862-10-761770, 예금주는 하은입니다.", "items": [{"t": "digits", "v": "86210761770"}], "source": "auto"}
+{"id": "account_035", "category": "account", "text": "기업은행 062-61-488361로 입금해 주세요.", "items": [{"t": "digits", "v": "06261488361"}], "source": "auto"}
+{"id": "account_036", "category": "account", "text": "환불은 9944-613-516199 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "9944613516199"}], "source": "auto"}
+{"id": "account_037", "category": "account", "text": "환불은 943-9828-6408-94 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "9439828640894"}], "source": "auto"}
+{"id": "account_038", "category": "account", "text": "환불은 397-258444-19-303 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "39725844419303"}], "source": "auto"}
+{"id": "account_039", "category": "account", "text": "계좌번호는 기업은행 669-796156-79-596입니다.", "items": [{"t": "digits", "v": "66979615679596"}], "source": "auto"}
+{"id": "account_040", "category": "account", "text": "환불은 547056-70-904880 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "54705670904880"}], "source": "auto"}
+{"id": "account_041", "category": "account", "text": "계좌번호는 토스뱅크 644-033013-20-598입니다.", "items": [{"t": "digits", "v": "64403301320598"}], "source": "auto"}
+{"id": "account_042", "category": "account", "text": "환불은 216-311119-60-278 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "21631111960278"}], "source": "auto"}
+{"id": "account_043", "category": "account", "text": "받는 분 계좌는 토스뱅크 873-064248-29-601, 예금주는 수빈입니다.", "items": [{"t": "digits", "v": "87306424829601"}], "source": "auto"}
+{"id": "account_044", "category": "account", "text": "환불은 204126-34-789235 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "20412634789235"}], "source": "auto"}
+{"id": "account_045", "category": "account", "text": "농협 376-15-610591로 입금해 주세요.", "items": [{"t": "digits", "v": "37615610591"}], "source": "auto"}
+{"id": "account_046", "category": "account", "text": "우리은행 414-881813-78-522로 입금해 주세요.", "items": [{"t": "digits", "v": "41488181378522"}], "source": "auto"}
+{"id": "account_047", "category": "account", "text": "환불은 649-75-332571 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "64975332571"}], "source": "auto"}
+{"id": "account_048", "category": "account", "text": "환불은 534-7042-4761-34 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "5347042476134"}], "source": "auto"}
+{"id": "account_049", "category": "account", "text": "계좌번호는 하나은행 754-42-014613입니다.", "items": [{"t": "digits", "v": "75442014613"}], "source": "auto"}
+{"id": "account_050", "category": "account", "text": "받는 분 계좌는 토스뱅크 305-147865-89-305, 예금주는 준호입니다.", "items": [{"t": "digits", "v": "30514786589305"}], "source": "auto"}
+{"id": "account_051", "category": "account", "text": "받는 분 계좌는 국민은행 553-84-885681, 예금주는 수빈입니다.", "items": [{"t": "digits", "v": "55384885681"}], "source": "auto"}
+{"id": "account_052", "category": "account", "text": "받는 분 계좌는 하나은행 907-27-615141, 예금주는 서연입니다.", "items": [{"t": "digits", "v": "90727615141"}], "source": "auto"}
+{"id": "account_053", "category": "account", "text": "농협 4370-108-752623로 입금해 주세요.", "items": [{"t": "digits", "v": "4370108752623"}], "source": "auto"}
+{"id": "account_054", "category": "account", "text": "환불은 466863-16-653989 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "46686316653989"}], "source": "auto"}
+{"id": "account_055", "category": "account", "text": "받는 분 계좌는 카카오뱅크 5813-421-723349, 예금주는 수빈입니다.", "items": [{"t": "digits", "v": "5813421723349"}], "source": "auto"}
+{"id": "account_056", "category": "account", "text": "환불은 441-04-751688 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "44104751688"}], "source": "auto"}
+{"id": "account_057", "category": "account", "text": "환불은 141-08-235953 계좌로 보내 드리겠습니다.", "items": [{"t": "digits", "v": "14108235953"}], "source": "auto"}
+{"id": "account_058", "category": "account", "text": "받는 분 계좌는 우리은행 294-747818-24-460, 예금주는 지영입니다.", "items": [{"t": "digits", "v": "29474781824460"}], "source": "auto"}
+{"id": "account_059", "category": "account", "text": "받는 분 계좌는 국민은행 568-0801-0005-20, 예금주는 민수입니다.", "items": [{"t": "digits", "v": "5680801000520"}], "source": "auto"}
+{"id": "account_060", "category": "account", "text": "받는 분 계좌는 기업은행 917-03-927330, 예금주는 민수입니다.", "items": [{"t": "digits", "v": "91703927330"}], "source": "auto"}
+{"id": "amount_001", "category": "amount", "text": "이번 달 관리비는 4,700원이 나왔어요.", "items": [{"t": "num", "v": "4700"}], "source": "auto"}
+{"id": "amount_002", "category": "amount", "text": "결제하실 금액은 67,000,000원입니다.", "items": [{"t": "num", "v": "67000000"}], "source": "auto"}
+{"id": "amount_003", "category": "amount", "text": "총 금액은 8,768,000원입니다.", "items": [{"t": "num", "v": "8768000"}], "source": "auto"}
+{"id": "amount_004", "category": "amount", "text": "총 금액은 6,650,000원입니다.", "items": [{"t": "num", "v": "6650000"}], "source": "auto"}
+{"id": "amount_005", "category": "amount", "text": "결제하실 금액은 32,200원입니다.", "items": [{"t": "num", "v": "32200"}], "source": "auto"}
+{"id": "amount_006", "category": "amount", "text": "총 금액은 37,400원입니다.", "items": [{"t": "num", "v": "37400"}], "source": "auto"}
+{"id": "amount_007", "category": "amount", "text": "1,500원을 송금했어요.", "items": [{"t": "num", "v": "1500"}], "source": "auto"}
+{"id": "amount_008", "category": "amount", "text": "월급에서 26,100원이 빠져나갔다.", "items": [{"t": "num", "v": "26100"}], "source": "auto"}
+{"id": "amount_009", "category": "amount", "text": "총 금액은 98,000원입니다.", "items": [{"t": "num", "v": "98000"}], "source": "auto"}
+{"id": "amount_010", "category": "amount", "text": "이번 달 관리비는 88,000원이 나왔어요.", "items": [{"t": "num", "v": "88000"}], "source": "auto"}
+{"id": "amount_011", "category": "amount", "text": "65,400원을 송금했어요.", "items": [{"t": "num", "v": "65400"}], "source": "auto"}
+{"id": "amount_012", "category": "amount", "text": "총 금액은 98,200원입니다.", "items": [{"t": "num", "v": "98200"}], "source": "auto"}
+{"id": "amount_013", "category": "amount", "text": "결제하실 금액은 2,830,000원입니다.", "items": [{"t": "num", "v": "2830000"}], "source": "auto"}
+{"id": "amount_014", "category": "amount", "text": "결제하실 금액은 78,300원입니다.", "items": [{"t": "num", "v": "78300"}], "source": "auto"}
+{"id": "amount_015", "category": "amount", "text": "결제하실 금액은 90,600원입니다.", "items": [{"t": "num", "v": "90600"}], "source": "auto"}
+{"id": "amount_016", "category": "amount", "text": "이번 달 관리비는 1,715,000원이 나왔어요.", "items": [{"t": "num", "v": "1715000"}], "source": "auto"}
+{"id": "amount_017", "category": "amount", "text": "월급에서 3,021,000원이 빠져나갔다.", "items": [{"t": "num", "v": "3021000"}], "source": "auto"}
+{"id": "amount_018", "category": "amount", "text": "총 금액은 94,600원입니다.", "items": [{"t": "num", "v": "94600"}], "source": "auto"}
+{"id": "amount_019", "category": "amount", "text": "92,000원을 송금했어요.", "items": [{"t": "num", "v": "92000"}], "source": "auto"}
+{"id": "amount_020", "category": "amount", "text": "총 금액은 7,315,000원입니다.", "items": [{"t": "num", "v": "7315000"}], "source": "auto"}
+{"id": "amount_021", "category": "amount", "text": "총 금액은 93,331,000원입니다.", "items": [{"t": "num", "v": "93331000"}], "source": "auto"}
+{"id": "amount_022", "category": "amount", "text": "월급에서 80,400원이 빠져나갔다.", "items": [{"t": "num", "v": "80400"}], "source": "auto"}
+{"id": "amount_023", "category": "amount", "text": "총 금액은 7,874,000원입니다.", "items": [{"t": "num", "v": "7874000"}], "source": "auto"}
+{"id": "amount_024", "category": "amount", "text": "월급에서 8,273,000원이 빠져나갔다.", "items": [{"t": "num", "v": "8273000"}], "source": "auto"}
+{"id": "amount_025", "category": "amount", "text": "월급에서 1,880,000,000원이 빠져나갔다.", "items": [{"t": "num", "v": "1880000000"}], "source": "auto"}
+{"id": "amount_026", "category": "amount", "text": "6,440,000,000원을 송금했어요.", "items": [{"t": "num", "v": "6440000000"}], "source": "auto"}
+{"id": "amount_027", "category": "amount", "text": "월급에서 61,800원이 빠져나갔다.", "items": [{"t": "num", "v": "61800"}], "source": "auto"}
+{"id": "amount_028", "category": "amount", "text": "76,200원을 송금했어요.", "items": [{"t": "num", "v": "76200"}], "source": "auto"}
+{"id": "amount_029", "category": "amount", "text": "총 금액은 51,300원입니다.", "items": [{"t": "num", "v": "51300"}], "source": "auto"}
+{"id": "amount_030", "category": "amount", "text": "총 금액은 50,800원입니다.", "items": [{"t": "num", "v": "50800"}], "source": "auto"}
+{"id": "amount_031", "category": "amount", "text": "총 금액은 55,984,000원입니다.", "items": [{"t": "num", "v": "55984000"}], "source": "auto"}
+{"id": "amount_032", "category": "amount", "text": "총 금액은 9,243,000원입니다.", "items": [{"t": "num", "v": "9243000"}], "source": "auto"}
+{"id": "amount_033", "category": "amount", "text": "월급에서 84,200원이 빠져나갔다.", "items": [{"t": "num", "v": "84200"}], "source": "auto"}
+{"id": "amount_034", "category": "amount", "text": "총 금액은 79,519,000원입니다.", "items": [{"t": "num", "v": "79519000"}], "source": "auto"}
+{"id": "amount_035", "category": "amount", "text": "총 금액은 8,111,000원입니다.", "items": [{"t": "num", "v": "8111000"}], "source": "auto"}
+{"id": "amount_036", "category": "amount", "text": "결제하실 금액은 4,230,000,000원입니다.", "items": [{"t": "num", "v": "4230000000"}], "source": "auto"}
+{"id": "amount_037", "category": "amount", "text": "이번 달 관리비는 5,245,000원이 나왔어요.", "items": [{"t": "num", "v": "5245000"}], "source": "auto"}
+{"id": "amount_038", "category": "amount", "text": "총 금액은 42,166,000원입니다.", "items": [{"t": "num", "v": "42166000"}], "source": "auto"}
+{"id": "amount_039", "category": "amount", "text": "6,576,000원을 송금했어요.", "items": [{"t": "num", "v": "6576000"}], "source": "auto"}
+{"id": "amount_040", "category": "amount", "text": "결제하실 금액은 1,679,000원입니다.", "items": [{"t": "num", "v": "1679000"}], "source": "auto"}
+{"id": "amount_041", "category": "amount", "text": "월급에서 6,897,000원이 빠져나갔다.", "items": [{"t": "num", "v": "6897000"}], "source": "auto"}
+{"id": "amount_042", "category": "amount", "text": "이번 달 관리비는 93,500원이 나왔어요.", "items": [{"t": "num", "v": "93500"}], "source": "auto"}
+{"id": "amount_043", "category": "amount", "text": "61,796,000원을 송금했어요.", "items": [{"t": "num", "v": "61796000"}], "source": "auto"}
+{"id": "amount_044", "category": "amount", "text": "총 금액은 9,091,000원입니다.", "items": [{"t": "num", "v": "9091000"}], "source": "auto"}
+{"id": "amount_045", "category": "amount", "text": "총 금액은 28,200원입니다.", "items": [{"t": "num", "v": "28200"}], "source": "auto"}
+{"id": "amount_046", "category": "amount", "text": "결제하실 금액은 2,738,000원입니다.", "items": [{"t": "num", "v": "2738000"}], "source": "auto"}
+{"id": "amount_047", "category": "amount", "text": "결제하실 금액은 3,773,000원입니다.", "items": [{"t": "num", "v": "3773000"}], "source": "auto"}
+{"id": "amount_048", "category": "amount", "text": "월급에서 2,581,000원이 빠져나갔다.", "items": [{"t": "num", "v": "2581000"}], "source": "auto"}
+{"id": "amount_049", "category": "amount", "text": "총 금액은 59,600원입니다.", "items": [{"t": "num", "v": "59600"}], "source": "auto"}
+{"id": "amount_050", "category": "amount", "text": "월급에서 8,900,000,000원이 빠져나갔다.", "items": [{"t": "num", "v": "8900000000"}], "source": "auto"}
+{"id": "amount_051", "category": "amount", "text": "월급에서 2,500원이 빠져나갔다.", "items": [{"t": "num", "v": "2500"}], "source": "auto"}
+{"id": "amount_052", "category": "amount", "text": "9,250,000,000원을 송금했어요.", "items": [{"t": "num", "v": "9250000000"}], "source": "auto"}
+{"id": "amount_053", "category": "amount", "text": "이번 달 관리비는 7,490,000,000원이 나왔어요.", "items": [{"t": "num", "v": "7490000000"}], "source": "auto"}
+{"id": "amount_054", "category": "amount", "text": "65,600원을 송금했어요.", "items": [{"t": "num", "v": "65600"}], "source": "auto"}
+{"id": "amount_055", "category": "amount", "text": "이번 달 관리비는 77,400원이 나왔어요.", "items": [{"t": "num", "v": "77400"}], "source": "auto"}
+{"id": "amount_056", "category": "amount", "text": "42,300원을 송금했어요.", "items": [{"t": "num", "v": "42300"}], "source": "auto"}
+{"id": "amount_057", "category": "amount", "text": "결제하실 금액은 30,317,000원입니다.", "items": [{"t": "num", "v": "30317000"}], "source": "auto"}
+{"id": "amount_058", "category": "amount", "text": "월급에서 360,000,000원이 빠져나갔다.", "items": [{"t": "num", "v": "360000000"}], "source": "auto"}
+{"id": "amount_059", "category": "amount", "text": "이번 달 관리비는 7,270,000,000원이 나왔어요.", "items": [{"t": "num", "v": "7270000000"}], "source": "auto"}
+{"id": "amount_060", "category": "amount", "text": "총 금액은 40,100원입니다.", "items": [{"t": "num", "v": "40100"}], "source": "auto"}
+{"id": "datetime_001", "category": "datetime", "text": "예약 시간은 오전 9시 45분입니다.", "items": [{"t": "num", "v": "9"}, {"t": "num", "v": "45"}], "source": "auto"}
+{"id": "datetime_002", "category": "datetime", "text": "회의는 오후 1시 25분에 시작합니다.", "items": [{"t": "num", "v": "1"}, {"t": "num", "v": "25"}], "source": "auto"}
+{"id": "datetime_003", "category": "datetime", "text": "2019년 9월 2일에 만나요.", "items": [{"t": "num", "v": "2019"}, {"t": "num", "v": "9"}, {"t": "num", "v": "2"}], "source": "auto"}
+{"id": "datetime_004", "category": "datetime", "text": "2030년 3월 11일에 만나요.", "items": [{"t": "num", "v": "2030"}, {"t": "num", "v": "3"}, {"t": "num", "v": "11"}], "source": "auto"}
+{"id": "datetime_005", "category": "datetime", "text": "저는 2013년 12월 14일에 태어났어요.", "items": [{"t": "num", "v": "2013"}, {"t": "num", "v": "12"}, {"t": "num", "v": "14"}], "source": "auto"}
+{"id": "datetime_006", "category": "datetime", "text": "회의는 오후 9시 48분에 시작합니다.", "items": [{"t": "num", "v": "9"}, {"t": "num", "v": "48"}], "source": "auto"}
+{"id": "datetime_007", "category": "datetime", "text": "예약 시간은 오후 12시 5분입니다.", "items": [{"t": "num", "v": "12"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_008", "category": "datetime", "text": "예약 시간은 오전 12시 48분입니다.", "items": [{"t": "num", "v": "12"}, {"t": "num", "v": "48"}], "source": "auto"}
+{"id": "datetime_009", "category": "datetime", "text": "1996년 3월 4일에 만나요.", "items": [{"t": "num", "v": "1996"}, {"t": "num", "v": "3"}, {"t": "num", "v": "4"}], "source": "auto"}
+{"id": "datetime_010", "category": "datetime", "text": "기차는 오후 7시 5분에 출발해요.", "items": [{"t": "num", "v": "7"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_011", "category": "datetime", "text": "저는 2000년 3월 7일에 태어났어요.", "items": [{"t": "num", "v": "2000"}, {"t": "num", "v": "3"}, {"t": "num", "v": "7"}], "source": "auto"}
+{"id": "datetime_012", "category": "datetime", "text": "계약 만료일은 2027년 7월 20일입니다.", "items": [{"t": "num", "v": "2027"}, {"t": "num", "v": "7"}, {"t": "num", "v": "20"}], "source": "auto"}
+{"id": "datetime_013", "category": "datetime", "text": "계약 만료일은 2004년 3월 16일입니다.", "items": [{"t": "num", "v": "2004"}, {"t": "num", "v": "3"}, {"t": "num", "v": "16"}], "source": "auto"}
+{"id": "datetime_014", "category": "datetime", "text": "회의는 오후 6시 5분에 시작합니다.", "items": [{"t": "num", "v": "6"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_015", "category": "datetime", "text": "저는 2013년 2월 2일에 태어났어요.", "items": [{"t": "num", "v": "2013"}, {"t": "num", "v": "2"}, {"t": "num", "v": "2"}], "source": "auto"}
+{"id": "datetime_016", "category": "datetime", "text": "예약 시간은 오전 7시 20분입니다.", "items": [{"t": "num", "v": "7"}, {"t": "num", "v": "20"}], "source": "auto"}
+{"id": "datetime_017", "category": "datetime", "text": "계약 만료일은 1994년 12월 23일입니다.", "items": [{"t": "num", "v": "1994"}, {"t": "num", "v": "12"}, {"t": "num", "v": "23"}], "source": "auto"}
+{"id": "datetime_018", "category": "datetime", "text": "계약 만료일은 1997년 3월 25일입니다.", "items": [{"t": "num", "v": "1997"}, {"t": "num", "v": "3"}, {"t": "num", "v": "25"}], "source": "auto"}
+{"id": "datetime_019", "category": "datetime", "text": "계약 만료일은 2030년 6월 3일입니다.", "items": [{"t": "num", "v": "2030"}, {"t": "num", "v": "6"}, {"t": "num", "v": "3"}], "source": "auto"}
+{"id": "datetime_020", "category": "datetime", "text": "저는 2013년 1월 20일에 태어났어요.", "items": [{"t": "num", "v": "2013"}, {"t": "num", "v": "1"}, {"t": "num", "v": "20"}], "source": "auto"}
+{"id": "datetime_021", "category": "datetime", "text": "기차는 오전 2시 30분에 출발해요.", "items": [{"t": "num", "v": "2"}, {"t": "num", "v": "30"}], "source": "auto"}
+{"id": "datetime_022", "category": "datetime", "text": "2014년 2월 2일에 만나요.", "items": [{"t": "num", "v": "2014"}, {"t": "num", "v": "2"}, {"t": "num", "v": "2"}], "source": "auto"}
+{"id": "datetime_023", "category": "datetime", "text": "기차는 오전 3시 15분에 출발해요.", "items": [{"t": "num", "v": "3"}, {"t": "num", "v": "15"}], "source": "auto"}
+{"id": "datetime_024", "category": "datetime", "text": "1996년 6월 27일에 만나요.", "items": [{"t": "num", "v": "1996"}, {"t": "num", "v": "6"}, {"t": "num", "v": "27"}], "source": "auto"}
+{"id": "datetime_025", "category": "datetime", "text": "저는 1997년 2월 9일에 태어났어요.", "items": [{"t": "num", "v": "1997"}, {"t": "num", "v": "2"}, {"t": "num", "v": "9"}], "source": "auto"}
+{"id": "datetime_026", "category": "datetime", "text": "예약 시간은 오후 2시 13분입니다.", "items": [{"t": "num", "v": "2"}, {"t": "num", "v": "13"}], "source": "auto"}
+{"id": "datetime_027", "category": "datetime", "text": "회의는 오후 2시 50분에 시작합니다.", "items": [{"t": "num", "v": "2"}, {"t": "num", "v": "50"}], "source": "auto"}
+{"id": "datetime_028", "category": "datetime", "text": "기차는 오전 4시 45분에 출발해요.", "items": [{"t": "num", "v": "4"}, {"t": "num", "v": "45"}], "source": "auto"}
+{"id": "datetime_029", "category": "datetime", "text": "회의는 오전 4시 30분에 시작합니다.", "items": [{"t": "num", "v": "4"}, {"t": "num", "v": "30"}], "source": "auto"}
+{"id": "datetime_030", "category": "datetime", "text": "회의는 오전 3시 15분에 시작합니다.", "items": [{"t": "num", "v": "3"}, {"t": "num", "v": "15"}], "source": "auto"}
+{"id": "datetime_031", "category": "datetime", "text": "예약 시간은 오후 4시 40분입니다.", "items": [{"t": "num", "v": "4"}, {"t": "num", "v": "40"}], "source": "auto"}
+{"id": "datetime_032", "category": "datetime", "text": "저는 2015년 1월 10일에 태어났어요.", "items": [{"t": "num", "v": "2015"}, {"t": "num", "v": "1"}, {"t": "num", "v": "10"}], "source": "auto"}
+{"id": "datetime_033", "category": "datetime", "text": "계약 만료일은 2009년 3월 10일입니다.", "items": [{"t": "num", "v": "2009"}, {"t": "num", "v": "3"}, {"t": "num", "v": "10"}], "source": "auto"}
+{"id": "datetime_034", "category": "datetime", "text": "회의는 오후 5시 55분에 시작합니다.", "items": [{"t": "num", "v": "5"}, {"t": "num", "v": "55"}], "source": "auto"}
+{"id": "datetime_035", "category": "datetime", "text": "2018년 7월 9일에 만나요.", "items": [{"t": "num", "v": "2018"}, {"t": "num", "v": "7"}, {"t": "num", "v": "9"}], "source": "auto"}
+{"id": "datetime_036", "category": "datetime", "text": "예약 시간은 오전 10시 13분입니다.", "items": [{"t": "num", "v": "10"}, {"t": "num", "v": "13"}], "source": "auto"}
+{"id": "datetime_037", "category": "datetime", "text": "예약 시간은 오후 5시 7분입니다.", "items": [{"t": "num", "v": "5"}, {"t": "num", "v": "7"}], "source": "auto"}
+{"id": "datetime_038", "category": "datetime", "text": "저는 2015년 1월 9일에 태어났어요.", "items": [{"t": "num", "v": "2015"}, {"t": "num", "v": "1"}, {"t": "num", "v": "9"}], "source": "auto"}
+{"id": "datetime_039", "category": "datetime", "text": "계약 만료일은 2004년 10월 8일입니다.", "items": [{"t": "num", "v": "2004"}, {"t": "num", "v": "10"}, {"t": "num", "v": "8"}], "source": "auto"}
+{"id": "datetime_040", "category": "datetime", "text": "기차는 오후 6시 5분에 출발해요.", "items": [{"t": "num", "v": "6"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_041", "category": "datetime", "text": "예약 시간은 오후 8시 5분입니다.", "items": [{"t": "num", "v": "8"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_042", "category": "datetime", "text": "저는 2011년 7월 9일에 태어났어요.", "items": [{"t": "num", "v": "2011"}, {"t": "num", "v": "7"}, {"t": "num", "v": "9"}], "source": "auto"}
+{"id": "datetime_043", "category": "datetime", "text": "저는 2003년 9월 15일에 태어났어요.", "items": [{"t": "num", "v": "2003"}, {"t": "num", "v": "9"}, {"t": "num", "v": "15"}], "source": "auto"}
+{"id": "datetime_044", "category": "datetime", "text": "기차는 오후 9시 48분에 출발해요.", "items": [{"t": "num", "v": "9"}, {"t": "num", "v": "48"}], "source": "auto"}
+{"id": "datetime_045", "category": "datetime", "text": "저는 1990년 10월 25일에 태어났어요.", "items": [{"t": "num", "v": "1990"}, {"t": "num", "v": "10"}, {"t": "num", "v": "25"}], "source": "auto"}
+{"id": "datetime_046", "category": "datetime", "text": "저는 2006년 5월 13일에 태어났어요.", "items": [{"t": "num", "v": "2006"}, {"t": "num", "v": "5"}, {"t": "num", "v": "13"}], "source": "auto"}
+{"id": "datetime_047", "category": "datetime", "text": "1992년 4월 15일에 만나요.", "items": [{"t": "num", "v": "1992"}, {"t": "num", "v": "4"}, {"t": "num", "v": "15"}], "source": "auto"}
+{"id": "datetime_048", "category": "datetime", "text": "2016년 9월 8일에 만나요.", "items": [{"t": "num", "v": "2016"}, {"t": "num", "v": "9"}, {"t": "num", "v": "8"}], "source": "auto"}
+{"id": "datetime_049", "category": "datetime", "text": "기차는 오후 11시 5분에 출발해요.", "items": [{"t": "num", "v": "11"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_050", "category": "datetime", "text": "계약 만료일은 2022년 10월 13일입니다.", "items": [{"t": "num", "v": "2022"}, {"t": "num", "v": "10"}, {"t": "num", "v": "13"}], "source": "auto"}
+{"id": "datetime_051", "category": "datetime", "text": "계약 만료일은 2009년 9월 2일입니다.", "items": [{"t": "num", "v": "2009"}, {"t": "num", "v": "9"}, {"t": "num", "v": "2"}], "source": "auto"}
+{"id": "datetime_052", "category": "datetime", "text": "회의는 오전 1시 55분에 시작합니다.", "items": [{"t": "num", "v": "1"}, {"t": "num", "v": "55"}], "source": "auto"}
+{"id": "datetime_053", "category": "datetime", "text": "예약 시간은 오전 3시 5분입니다.", "items": [{"t": "num", "v": "3"}, {"t": "num", "v": "5"}], "source": "auto"}
+{"id": "datetime_054", "category": "datetime", "text": "기차는 오후 7시 50분에 출발해요.", "items": [{"t": "num", "v": "7"}, {"t": "num", "v": "50"}], "source": "auto"}
+{"id": "datetime_055", "category": "datetime", "text": "2029년 8월 3일에 만나요.", "items": [{"t": "num", "v": "2029"}, {"t": "num", "v": "8"}, {"t": "num", "v": "3"}], "source": "auto"}
+{"id": "datetime_056", "category": "datetime", "text": "계약 만료일은 2026년 9월 20일입니다.", "items": [{"t": "num", "v": "2026"}, {"t": "num", "v": "9"}, {"t": "num", "v": "20"}], "source": "auto"}
+{"id": "datetime_057", "category": "datetime", "text": "저는 1991년 1월 6일에 태어났어요.", "items": [{"t": "num", "v": "1991"}, {"t": "num", "v": "1"}, {"t": "num", "v": "6"}], "source": "auto"}
+{"id": "datetime_058", "category": "datetime", "text": "기차는 오전 1시 48분에 출발해요.", "items": [{"t": "num", "v": "1"}, {"t": "num", "v": "48"}], "source": "auto"}
+{"id": "datetime_059", "category": "datetime", "text": "계약 만료일은 1995년 11월 26일입니다.", "items": [{"t": "num", "v": "1995"}, {"t": "num", "v": "11"}, {"t": "num", "v": "26"}], "source": "auto"}
+{"id": "datetime_060", "category": "datetime", "text": "기차는 오전 10시 45분에 출발해요.", "items": [{"t": "num", "v": "10"}, {"t": "num", "v": "45"}], "source": "auto"}
+{"id": "native_001", "category": "native", "text": "상자 7개 주세요.", "items": [{"t": "num", "v": "7"}], "source": "auto"}
+{"id": "native_002", "category": "native", "text": "제 동생은 53살이에요.", "items": [{"t": "num", "v": "53"}], "source": "auto"}
+{"id": "native_003", "category": "native", "text": "우산 29개 주세요.", "items": [{"t": "num", "v": "29"}], "source": "auto"}
+{"id": "native_004", "category": "native", "text": "할머니는 올해 64살이 되셨어요.", "items": [{"t": "num", "v": "64"}], "source": "auto"}
+{"id": "native_005", "category": "native", "text": "의자 15개를 샀어요.", "items": [{"t": "num", "v": "15"}], "source": "auto"}
+{"id": "native_006", "category": "native", "text": "학생 12명이 참석했습니다.", "items": [{"t": "num", "v": "12"}], "source": "auto"}
+{"id": "native_007", "category": "native", "text": "할머니는 올해 60살이 되셨어요.", "items": [{"t": "num", "v": "60"}], "source": "auto"}
+{"id": "native_008", "category": "native", "text": "벌써 16번이나 말했잖아.", "items": [{"t": "num", "v": "16"}], "source": "auto"}
+{"id": "native_009", "category": "native", "text": "제 동생은 41살이에요.", "items": [{"t": "num", "v": "41"}], "source": "auto"}
+{"id": "native_010", "category": "native", "text": "공책 28개를 샀어요.", "items": [{"t": "num", "v": "28"}], "source": "auto"}
+{"id": "native_011", "category": "native", "text": "의자 16개를 샀어요.", "items": [{"t": "num", "v": "16"}], "source": "auto"}
+{"id": "native_012", "category": "native", "text": "손님 43명 예약할게요.", "items": [{"t": "num", "v": "43"}], "source": "auto"}
+{"id": "native_013", "category": "native", "text": "학생 6명이 참석했습니다.", "items": [{"t": "num", "v": "6"}], "source": "auto"}
+{"id": "native_014", "category": "native", "text": "학생 15명이 참석했습니다.", "items": [{"t": "num", "v": "15"}], "source": "auto"}
+{"id": "native_015", "category": "native", "text": "할머니는 올해 21살이 되셨어요.", "items": [{"t": "num", "v": "21"}], "source": "auto"}
+{"id": "native_016", "category": "native", "text": "하루에 18번 약을 먹어요.", "items": [{"t": "num", "v": "18"}], "source": "auto"}
+{"id": "native_017", "category": "native", "text": "손님 12명 예약할게요.", "items": [{"t": "num", "v": "12"}], "source": "auto"}
+{"id": "native_018", "category": "native", "text": "제 동생은 33살이에요.", "items": [{"t": "num", "v": "33"}], "source": "auto"}
+{"id": "native_019", "category": "native", "text": "할머니는 올해 27살이 되셨어요.", "items": [{"t": "num", "v": "27"}], "source": "auto"}
+{"id": "native_020", "category": "native", "text": "하루에 4번 약을 먹어요.", "items": [{"t": "num", "v": "4"}], "source": "auto"}
+{"id": "native_021", "category": "native", "text": "학생 41명이 참석했습니다.", "items": [{"t": "num", "v": "41"}], "source": "auto"}
+{"id": "native_022", "category": "native", "text": "할머니는 올해 67살이 되셨어요.", "items": [{"t": "num", "v": "67"}], "source": "auto"}
+{"id": "native_023", "category": "native", "text": "손님 23명 예약할게요.", "items": [{"t": "num", "v": "23"}], "source": "auto"}
+{"id": "native_024", "category": "native", "text": "공책 17개를 샀어요.", "items": [{"t": "num", "v": "17"}], "source": "auto"}
+{"id": "native_025", "category": "native", "text": "손님 20명 예약할게요.", "items": [{"t": "num", "v": "20"}], "source": "auto"}
+{"id": "native_026", "category": "native", "text": "학생 29명이 참석했습니다.", "items": [{"t": "num", "v": "29"}], "source": "auto"}
+{"id": "native_027", "category": "native", "text": "하루에 10번 약을 먹어요.", "items": [{"t": "num", "v": "10"}], "source": "auto"}
+{"id": "native_028", "category": "native", "text": "제 동생은 14살이에요.", "items": [{"t": "num", "v": "14"}], "source": "auto"}
+{"id": "native_029", "category": "native", "text": "우산 13개를 샀어요.", "items": [{"t": "num", "v": "13"}], "source": "auto"}
+{"id": "native_030", "category": "native", "text": "할머니는 올해 78살이 되셨어요.", "items": [{"t": "num", "v": "78"}], "source": "auto"}
+{"id": "native_031", "category": "native", "text": "우산 28개를 샀어요.", "items": [{"t": "num", "v": "28"}], "source": "auto"}
+{"id": "native_032", "category": "native", "text": "할머니는 올해 8살이 되셨어요.", "items": [{"t": "num", "v": "8"}], "source": "auto"}
+{"id": "native_033", "category": "native", "text": "빵 24개 주세요.", "items": [{"t": "num", "v": "24"}], "source": "auto"}
+{"id": "native_034", "category": "native", "text": "커피 19개 주세요.", "items": [{"t": "num", "v": "19"}], "source": "auto"}
+{"id": "native_035", "category": "native", "text": "제 동생은 31살이에요.", "items": [{"t": "num", "v": "31"}], "source": "auto"}
+{"id": "native_036", "category": "native", "text": "할머니는 올해 52살이 되셨어요.", "items": [{"t": "num", "v": "52"}], "source": "auto"}
+{"id": "native_037", "category": "native", "text": "제 동생은 38살이에요.", "items": [{"t": "num", "v": "38"}], "source": "auto"}
+{"id": "native_038", "category": "native", "text": "학생 31명이 참석했습니다.", "items": [{"t": "num", "v": "31"}], "source": "auto"}
+{"id": "native_039", "category": "native", "text": "의자 28개 주세요.", "items": [{"t": "num", "v": "28"}], "source": "auto"}
+{"id": "native_040", "category": "native", "text": "우산 10개를 샀어요.", "items": [{"t": "num", "v": "10"}], "source": "auto"}
+{"id": "native_041", "category": "native", "text": "제 동생은 51살이에요.", "items": [{"t": "num", "v": "51"}], "source": "auto"}
+{"id": "native_042", "category": "native", "text": "빵 17개 주세요.", "items": [{"t": "num", "v": "17"}], "source": "auto"}
+{"id": "native_043", "category": "native", "text": "손님 24명 예약할게요.", "items": [{"t": "num", "v": "24"}], "source": "auto"}
+{"id": "native_044", "category": "native", "text": "제 동생은 85살이에요.", "items": [{"t": "num", "v": "85"}], "source": "auto"}
+{"id": "native_045", "category": "native", "text": "제 동생은 75살이에요.", "items": [{"t": "num", "v": "75"}], "source": "auto"}
+{"id": "native_046", "category": "native", "text": "빵 20개 주세요.", "items": [{"t": "num", "v": "20"}], "source": "auto"}
+{"id": "native_047", "category": "native", "text": "제 동생은 43살이에요.", "items": [{"t": "num", "v": "43"}], "source": "auto"}
+{"id": "native_048", "category": "native", "text": "학생 33명이 참석했습니다.", "items": [{"t": "num", "v": "33"}], "source": "auto"}
+{"id": "native_049", "category": "native", "text": "하루에 20번 약을 먹어요.", "items": [{"t": "num", "v": "20"}], "source": "auto"}
+{"id": "native_050", "category": "native", "text": "할머니는 올해 58살이 되셨어요.", "items": [{"t": "num", "v": "58"}], "source": "auto"}
+{"id": "native_051", "category": "native", "text": "우산 6개를 샀어요.", "items": [{"t": "num", "v": "6"}], "source": "auto"}
+{"id": "native_052", "category": "native", "text": "사과 10개를 샀어요.", "items": [{"t": "num", "v": "10"}], "source": "auto"}
+{"id": "native_053", "category": "native", "text": "사과 21개를 샀어요.", "items": [{"t": "num", "v": "21"}], "source": "auto"}
+{"id": "native_054", "category": "native", "text": "빵 13개를 샀어요.", "items": [{"t": "num", "v": "13"}], "source": "auto"}
+{"id": "native_055", "category": "native", "text": "학생 22명이 참석했습니다.", "items": [{"t": "num", "v": "22"}], "source": "auto"}
+{"id": "native_056", "category": "native", "text": "의자 12개 주세요.", "items": [{"t": "num", "v": "12"}], "source": "auto"}
+{"id": "native_057", "category": "native", "text": "하루에 8번 약을 먹어요.", "items": [{"t": "num", "v": "8"}], "source": "auto"}
+{"id": "native_058", "category": "native", "text": "할머니는 올해 87살이 되셨어요.", "items": [{"t": "num", "v": "87"}], "source": "auto"}
+{"id": "native_059", "category": "native", "text": "벌써 4번이나 말했잖아.", "items": [{"t": "num", "v": "4"}], "source": "auto"}
+{"id": "native_060", "category": "native", "text": "손님 28명 예약할게요.", "items": [{"t": "num", "v": "28"}], "source": "auto"}

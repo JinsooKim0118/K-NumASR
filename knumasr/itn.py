@@ -23,11 +23,14 @@ _NATIVE_COUNTER_RE = "|".join(sorted(NATIVE_COUNTERS, key=len, reverse=True))
 
 SINO_WITH_COUNTER = re.compile(rf"(?<![가-힣])({_SINO_SPAN})(\s?)({_SINO_COUNTER_RE}){_BOUNDARY}")
 DIGIT_SEQUENCE = re.compile(rf"(?<![가-힣])([{''.join(SINO_DIGITS)}]+(?:[\s\-][{''.join(SINO_DIGITS)}]+)*){_BOUNDARY}")
-MIXED_UNITS = re.compile(rf"(?<![가-힣\d])(\d[\d,]*(?![\d,])\s?[{''.join(SMALL)}{''.join(BIG)}](?:\s?(?:\d[\d,]*(?![\d,])|[{''.join(SMALL)}{''.join(BIG)}]))*)")
+_ANY_COUNTER_RE = "|".join(sorted(set(SINO_COUNTERS + NATIVE_COUNTERS), key=len, reverse=True))
+# 3만 5천원 / 35만 명 / 5만에: yes. 5347 만나요: no (만 starts a word, not a unit).
+MIXED_UNITS = re.compile(rf"(?<![가-힣\d])(\d[\d,]*(?![\d,])\s?[{''.join(SMALL)}{''.join(BIG)}](?:\s?(?:\d[\d,]*(?![\d,])|[{''.join(SMALL)}{''.join(BIG)}]))*)"
+                         rf"(?=$|[^가-힣]|[{PARTICLE_NEXT}]|{_ANY_COUNTER_RE})")
 
 _tens = "|".join(sorted(NATIVE_TENS, key=len, reverse=True))
 _ones = "|".join(sorted(NATIVE_ONES, key=len, reverse=True))
-NATIVE_WITH_COUNTER = re.compile(rf"(?<![가-힣])((?:{_tens})(?:{_ones})?|(?:{_ones}))(\s?)({_NATIVE_COUNTER_RE}){_BOUNDARY}")
+NATIVE_WITH_COUNTER = re.compile(rf"(?<![가-힣\d])((?:{_tens})(?:\s?(?:{_ones}))?|(?:{_ones}))(\s?)({_NATIVE_COUNTER_RE}){_BOUNDARY}")
 
 SPACED_BLOCKLIST = {("이", "분"), ("이", "번"), ("그", "분")}
 NOSPACE_SINGLE_OK = {"월", "년"}
@@ -74,6 +77,7 @@ def parse_sino(span):
 
 
 def parse_native(span):
+    span = re.sub(r"\s", "", span)
     for t, tv in sorted(NATIVE_TENS.items(), key=lambda x: -len(x[0])):
         if span.startswith(t):
             rest = span[len(t):]
@@ -85,6 +89,8 @@ def parse_native(span):
 
 def _sino_sub(m):
     span, sp, counter = m.group(1), m.group(2), m.group(3)
+    if not re.search(f"[{_SINO_CHARS}]", span):
+        return span.replace(",", "") + counter
     if sp and (span, counter) in SPACED_BLOCKLIST:
         return m.group(0)
     if not sp and len(span) == 1 and not span.isdigit():

@@ -1,0 +1,10 @@
+{
+ "_comment": "Gold numeric items for FLEURS sentences that also contain numbers written in Hangul. opt=true: the reference spells it in Hangul, so either form is accepted and it is not required. Keys are the exact reference text. Parenthetical figures that no system transcribes (the speaker did not read them) are also opt.",
+ "겁에 질린 프랑스의 왕 루이 16세, 마리 앙투아네트 여왕 그리고 그들의 두 어린아이들 (11살 마리 테레즈 그리고 4살 루이 샤를) 그리고 왕의 여동생인 엘리자베스 공주, 1789년 10월 6일에 여성노동자 집단에 의해 베르사유에서 파리로 강제추방되었다.": [{"t": "num", "v": "16"}, {"t": "num", "v": "2", "opt": true}, {"t": "num", "v": "11"}, {"t": "num", "v": "4"}, {"t": "num", "v": "1789"}, {"t": "num", "v": "10"}, {"t": "num", "v": "6"}],
+ "그녀의 첫 번째 경기는 활강 경기였는데, 1회전에서 결승선을 통과하지 못했습니다. 116명의 선수 중 36명이 그 경기에서 같은 결과를 얻었습니다.": [{"t": "num", "v": "1", "opt": true}, {"t": "num", "v": "1"}, {"t": "num", "v": "116"}, {"t": "num", "v": "36"}],
+ "마텔리가 4년 만에 다섯 번째 하는 CEP다.": [{"t": "num", "v": "4"}, {"t": "num", "v": "5", "opt": true}],
+ "20세기의 연구에 따르면 숨겨지거나 나타나는 두 가지 유전적 변이 집단이 있습니다.": [{"t": "num", "v": "20"}, {"t": "num", "v": "2", "opt": true}],
+ "우선 78개 권고안 중 하나는 이라크의 적대적 개입에 대비하여 국경을 확보하고 이웃 국가들과의 외교 관계를 재정립하기 위해 올해 말이 되기 전에 새로운 외교 정책을 취해야 한다는 것입니다.": [{"t": "num", "v": "78"}, {"t": "num", "v": "1", "opt": true}],
+ "순다르반은 해안에서 방글라데시와 인도 후미지까지 80 km (50 mi)에 이르는 세계에서 가장 큰 연안 맹그로브 벨트다.": [{"t": "num", "v": "80"}, {"t": "num", "v": "50", "opt": true}],
+ "누가 기록한 것인지는 아무도 모르지만, 이 큰 양피지 문서(75.6 cm x 62.2 cm)는 초기에 말려 보관되었습니다.": [{"t": "num", "v": "75.6", "opt": true}, {"t": "num", "v": "62.2", "opt": true}]
+}

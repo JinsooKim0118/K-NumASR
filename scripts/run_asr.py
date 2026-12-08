@@ -1,5 +1,6 @@
 import argparse
 import csv
+import inspect
 import json
 import os
 import time
@@ -136,13 +137,12 @@ def run_seamless(model_id, items, batch_size=8):
     dtype = torch.float16 if device == "cuda" else torch.float32
     proc = AutoProcessor.from_pretrained(model_id)
     model = SeamlessM4Tv2ForSpeechToText.from_pretrained(model_id, torch_dtype=dtype).to(device).eval()
+    # transformers 4.x names the argument `audios`, newer versions `audio`
+    audio_kw = "audios" if "audios" in inspect.signature(proc.__call__).parameters else "audio"
     hyps = []
     for i in range(0, len(items), batch_size):
         wavs = [load_audio(x["path"]) for x in items[i:i + batch_size]]
-        try:
-            inputs = proc(audio=wavs, sampling_rate=16000, return_tensors="pt")
-        except TypeError:
-            inputs = proc(audios=wavs, sampling_rate=16000, return_tensors="pt")
+        inputs = proc(**{audio_kw: wavs}, sampling_rate=16000, return_tensors="pt")
         inputs = {k: (v.to(device, dtype=dtype) if v.is_floating_point() else v.to(device)) for k, v in inputs.items()}
         with torch.no_grad():
             out = model.generate(**inputs, tgt_lang="kor", num_beams=1, do_sample=False, max_new_tokens=200)

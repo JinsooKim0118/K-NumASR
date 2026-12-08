@@ -73,6 +73,7 @@ K-NumASR/
 ## Baseline & Method
 
 - Baseline: Whisper (tiny, base, small, medium, large-v3-turbo, large-v3), wav2vec2-xlsr-ko (CTC)
+- 비교 모델 (중간 발표 이후 추가, `run_asr.py --type`): Qwen3-ASR 1.7B / 0.6B (`qwen`, LLM 디코더, NumPrompt는 `context`로 전달), SenseVoice-Small (`sensevoice`, `--itn`으로 모델 내장 ITN 사용), Omnilingual ASR CTC-1B / LLM-1B (`omni`), SeamlessM4T v2 large (`seamless`). 패키지 요구사항이 서로 달라 Colab 노트북은 모델별 가상환경에서 실행합니다.
 - 제안 방법
   1. **K-ITN**: 한국어 숫자 표현(한자어, 고유어, 자릿수 읽기, 혼합 표기 `3만 5천`)을 아라비아 숫자로 바꾸는 규칙 기반 후처리
   2. **NumPrompt**: Whisper의 `prompt_ids`에 숫자 표기 예시 문장을 넣어 쓰기형 출력을 유도
@@ -136,6 +137,9 @@ python scripts/synthesize_tts.py --backend edge
 python scripts/build_fleurs_subset.py
 python scripts/run_asr.py --model openai/whisper-small --system whisper-small
 python scripts/run_asr.py --model openai/whisper-small --system whisper-small+NumPrompt --prompt
+# 비교 모델은 해당 패키지(qwen-asr, funasr, omnilingual-asr)를 따로 설치한 환경에서
+python scripts/run_asr.py --model Qwen/Qwen3-ASR-1.7B --system qwen3-asr-1.7b --type qwen
+python scripts/run_asr.py --model omniASR_CTC_1B_v2 --system omniasr-ctc-1b --type omni
 python scripts/evaluate.py
 ```
 

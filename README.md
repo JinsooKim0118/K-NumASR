@@ -22,11 +22,14 @@ K-NumASR/
 │   ├── run_asr.py                Baseline / 제안 방법 추론
 │   ├── build_train_text.py       파인튜닝용 학습 문장 생성 (평가 세트와 분리)
 │   ├── train_whisper.py          Whisper LoRA 파인튜닝 (NumFT)
+│   ├── analyze_errors.py         전화번호·계좌번호 오류를 종류·위치별로 분류 (dev 세트용)
 │   └── evaluate.py               지표 계산 및 리더보드 생성
 ├── notebooks/K_NumASR_Colab.ipynb   전체 파이프라인을 한 번에 실행하는 Colab 노트북
 ├── data/
 │   ├── synthetic/   K-Num 합성 세트 (metadata.csv + numbers.jsonl + audio/*.flac)
-│   └── fleurs_num/  FLEURS-ko 숫자 부분집합 (metadata.csv + numbers.jsonl + numbers_overrides.json + audio/*.flac)
+│   ├── fleurs_num/  FLEURS-ko 숫자 부분집합 (metadata.csv + numbers.jsonl + numbers_overrides.json + audio/*.flac)
+│   └── recorded/    직접 녹음할 평가 전용 문장 50개
+├── dev_data/synthetic/  dev 세트 (학습 데이터 설계와 오류 분석용, 평가·학습에 쓰지 않음)
 ├── tests/           Value-NEM 매칭, K-ITN 회귀 테스트
 ├── predictions/     시스템별 예측 결과 (jsonl)
 └── results/         leaderboard.csv / leaderboard.md / leaderboard.json / details/
@@ -95,6 +98,27 @@ K-NumASR/
 `train_whisper.py`는 학습 데이터에 평가 세트의 발화 id나 문장이 하나라도 있으면 학습을 거부합니다. LoRA(r=32, attention과 FFN)로 학습한 뒤 원래 모델에 합쳐 저장하므로, `run_asr.py --model checkpoints/...`로 다른 Whisper와 똑같이 추론합니다. 합성 음성만 오르고 FLEURS(실제 음성)가 오르지 않으면 합성 음성에 맞춰진 것이므로, 두 세트 점수를 함께 봅니다.
 
 whisper-large-v3-turbo는 학습 3,914 발화, 검증 205 발화로 3 epoch(734 step) 학습했고 Colab T4에서 약 2시간 40분 걸렸습니다. 검증 손실은 0.754에서 0.071로 내려갔고 마지막까지 다시 오르지 않았습니다 (`results/train/whisper-large-v3-turbo+NumFT.json`). whisper-small+NumFT는 T4 메모리 부족으로 학습하지 못해 다시 실행할 예정입니다.
+
+### dev 세트
+
+학습 데이터를 어떻게 바꿀지(예: 어떤 유형을 더 넣을지)는 평가 세트가 아니라 dev 세트의 결과로 정합니다. 평가 세트의 오답을 보고 학습 데이터를 고치면 평가 점수만 오르고 실제 성능은 확인할 수 없기 때문입니다.
+
+| | 평가 합성 세트 | dev 세트 (`dev_data/synthetic`) |
+|---|---|---|
+| 문장 | seed 2026, 유형별 60 | seed 2027, 전화번호·계좌번호 200, 나머지 유형 50 (총 550) |
+| 음성 | ko-KR 음성 3종, 속도 3가지 | 같음 |
+| 용도 | 최종 점수 | 오류 분석, 학습 데이터·설정 선택 |
+
+- **dev 문장 분리:** 평가 문장, 녹음 문장, 학습 문장과 같은 문장은 dev에서 제외했습니다.
+- **학습 문장 분리:** 학습 문장 생성(`build_train_text.py`)과 학습(`train_whisper.py`)은 dev 문장을 제외하거나, 섞이면 학습을 거부합니다.
+- **전화번호·계좌번호 비중:** 오류 원인을 나눠 볼 만큼 오답을 모으려고 많이 넣었습니다.
+- **결과 위치:** 결과는 `results_dev/`에 따로 저장하고 리더보드에는 넣지 않습니다.
+
+```bash
+python scripts/run_asr.py --model checkpoints/whisper-large-v3-turbo+NumFT --system whisper-large-v3-turbo+NumFT     --meta dev_data/synthetic/metadata.csv --out_dir predictions_dev
+python scripts/evaluate.py --pred_dir predictions_dev --out_dir results_dev --gold dev_data/synthetic/numbers.jsonl
+python scripts/analyze_errors.py --details results_dev/details/whisper-large-v3-turbo+NumFT.csv
+```
 
 ## Results
 

@@ -1,0 +1,551 @@
+id,category,text,spoken,audio,tts,voice,rate
+dev_phone_001,phone,고객센터 번호는 010-7105-6262입니다.,고객센터 번호는 공일공 칠일공오 육이육이입니다.,audio/dev_phone_001.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_002,phone,서연 씨 번호가 010-4915-4144 맞나요?,서연 씨 번호가 공일공 사구일오 사일사사 맞나요?,audio/dev_phone_002.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_003,phone,고객센터 번호는 010-5536-7627입니다.,고객센터 번호는 공일공 오오삼육 칠육이칠입니다.,audio/dev_phone_003.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_004,phone,고객센터 번호는 031-305-7481입니다.,고객센터 번호는 공삼일 삼공오 칠사팔일입니다.,audio/dev_phone_004.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_005,phone,문의는 02-249-1198로 해 주시기 바랍니다.,문의는 공이 이사구 일일구팔로 해 주시기 바랍니다.,audio/dev_phone_005.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_006,phone,제 전화번호는 010-7330-1498입니다.,제 전화번호는 공일공 칠삼삼공 일사구팔입니다.,audio/dev_phone_006.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_007,phone,제 전화번호는 064-192-5702입니다.,제 전화번호는 공육사 일구이 오칠공이입니다.,audio/dev_phone_007.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_008,phone,수빈 씨 번호가 1544-5848 맞나요?,수빈 씨 번호가 일오사사 오팔사팔 맞나요?,audio/dev_phone_008.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_009,phone,제 전화번호는 02-672-7439입니다.,제 전화번호는 공이 육칠이 칠사삼구입니다.,audio/dev_phone_009.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_010,phone,고객센터 번호는 1544-9823입니다.,고객센터 번호는 일오사사 구팔이삼입니다.,audio/dev_phone_010.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_011,phone,고객센터 번호는 010-1476-2472입니다.,고객센터 번호는 공일공 일사칠육 이사칠이입니다.,audio/dev_phone_011.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_012,phone,현우 씨 번호가 010-5398-6803 맞나요?,현우 씨 번호가 공일공 오삼구팔 육팔공삼 맞나요?,audio/dev_phone_012.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_013,phone,고객센터 번호는 1544-2269입니다.,고객센터 번호는 일오사사 이이육구입니다.,audio/dev_phone_013.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_014,phone,010-5939-6444로 연락 주세요.,공일공 오구삼구 육사사사로 연락 주세요.,audio/dev_phone_014.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_015,phone,제 전화번호는 010-3461-0702입니다.,제 전화번호는 공일공 삼사육일 공칠공이입니다.,audio/dev_phone_015.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_016,phone,지영 씨 번호가 1577-4948 맞나요?,지영 씨 번호가 일오칠칠 사구사팔 맞나요?,audio/dev_phone_016.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_017,phone,1588-8641로 연락 주세요.,일오팔팔 팔육사일로 연락 주세요.,audio/dev_phone_017.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_018,phone,준호 씨 번호가 062-532-1925 맞나요?,준호 씨 번호가 공육이 오삼이 일구이오 맞나요?,audio/dev_phone_018.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_019,phone,하은 씨 번호가 1577-0209 맞나요?,하은 씨 번호가 일오칠칠 공이공구 맞나요?,audio/dev_phone_019.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_020,phone,고객센터 번호는 010-2413-7331입니다.,고객센터 번호는 공일공 이사일삼 칠삼삼일입니다.,audio/dev_phone_020.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_021,phone,서연 씨 번호가 010-2792-8271 맞나요?,서연 씨 번호가 공일공 이칠구이 팔이칠일 맞나요?,audio/dev_phone_021.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_022,phone,064-807-2277로 연락 주세요.,공육사 팔공칠 이이칠칠로 연락 주세요.,audio/dev_phone_022.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_023,phone,제 전화번호는 010-9481-3397입니다.,제 전화번호는 공일공 구사팔일 삼삼구칠입니다.,audio/dev_phone_023.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_024,phone,고객센터 번호는 02-7036-2993입니다.,고객센터 번호는 공이 칠공삼육 이구구삼입니다.,audio/dev_phone_024.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_025,phone,고객센터 번호는 010-0629-4467입니다.,고객센터 번호는 공일공 공육이구 사사육칠입니다.,audio/dev_phone_025.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_026,phone,문의는 010-2000-2881로 해 주시기 바랍니다.,문의는 공일공 이공공공 이팔팔일로 해 주시기 바랍니다.,audio/dev_phone_026.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_027,phone,고객센터 번호는 010-7275-9352입니다.,고객센터 번호는 공일공 칠이칠오 구삼오이입니다.,audio/dev_phone_027.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_028,phone,고객센터 번호는 010-0154-7770입니다.,고객센터 번호는 공일공 공일오사 칠칠칠공입니다.,audio/dev_phone_028.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_029,phone,고객센터 번호는 02-976-5774입니다.,고객센터 번호는 공이 구칠육 오칠칠사입니다.,audio/dev_phone_029.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_030,phone,문의는 031-101-1771로 해 주시기 바랍니다.,문의는 공삼일 일공일 일칠칠일로 해 주시기 바랍니다.,audio/dev_phone_030.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_031,phone,고객센터 번호는 02-0182-4946입니다.,고객센터 번호는 공이 공일팔이 사구사육입니다.,audio/dev_phone_031.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_032,phone,고객센터 번호는 02-588-6566입니다.,고객센터 번호는 공이 오팔팔 육오육육입니다.,audio/dev_phone_032.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_033,phone,문의는 010-7591-5990로 해 주시기 바랍니다.,문의는 공일공 칠오구일 오구구공로 해 주시기 바랍니다.,audio/dev_phone_033.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_034,phone,010-0118-8228로 연락 주세요.,공일공 공일일팔 팔이이팔로 연락 주세요.,audio/dev_phone_034.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_035,phone,문의는 1588-7915로 해 주시기 바랍니다.,문의는 일오팔팔 칠구일오로 해 주시기 바랍니다.,audio/dev_phone_035.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_036,phone,문의는 02-725-7527로 해 주시기 바랍니다.,문의는 공이 칠이오 칠오이칠로 해 주시기 바랍니다.,audio/dev_phone_036.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_037,phone,서연 씨 번호가 02-886-1078 맞나요?,서연 씨 번호가 공이 팔팔육 일공칠팔 맞나요?,audio/dev_phone_037.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_038,phone,문의는 053-667-6550로 해 주시기 바랍니다.,문의는 공오삼 육육칠 육오오공로 해 주시기 바랍니다.,audio/dev_phone_038.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_039,phone,문의는 010-2863-3906로 해 주시기 바랍니다.,문의는 공일공 이팔육삼 삼구공육로 해 주시기 바랍니다.,audio/dev_phone_039.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_040,phone,문의는 02-6189-9079로 해 주시기 바랍니다.,문의는 공이 육일팔구 구공칠구로 해 주시기 바랍니다.,audio/dev_phone_040.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_041,phone,고객센터 번호는 031-806-9181입니다.,고객센터 번호는 공삼일 팔공육 구일팔일입니다.,audio/dev_phone_041.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_042,phone,010-2423-7481로 연락 주세요.,공일공 이사이삼 칠사팔일로 연락 주세요.,audio/dev_phone_042.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_043,phone,도윤 씨 번호가 010-0540-6655 맞나요?,도윤 씨 번호가 공일공 공오사공 육육오오 맞나요?,audio/dev_phone_043.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_044,phone,고객센터 번호는 010-6926-5868입니다.,고객센터 번호는 공일공 육구이육 오팔육팔입니다.,audio/dev_phone_044.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_045,phone,문의는 02-2622-4422로 해 주시기 바랍니다.,문의는 공이 이육이이 사사이이로 해 주시기 바랍니다.,audio/dev_phone_045.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_046,phone,010-0493-1029로 연락 주세요.,공일공 공사구삼 일공이구로 연락 주세요.,audio/dev_phone_046.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_047,phone,문의는 1588-0710로 해 주시기 바랍니다.,문의는 일오팔팔 공칠일공로 해 주시기 바랍니다.,audio/dev_phone_047.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_048,phone,민수 씨 번호가 02-4358-8957 맞나요?,민수 씨 번호가 공이 사삼오팔 팔구오칠 맞나요?,audio/dev_phone_048.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_049,phone,고객센터 번호는 010-1577-3794입니다.,고객센터 번호는 공일공 일오칠칠 삼칠구사입니다.,audio/dev_phone_049.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_050,phone,지영 씨 번호가 053-921-6598 맞나요?,지영 씨 번호가 공오삼 구이일 육오구팔 맞나요?,audio/dev_phone_050.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_051,phone,제 전화번호는 02-897-6305입니다.,제 전화번호는 공이 팔구칠 육삼공오입니다.,audio/dev_phone_051.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_052,phone,제 전화번호는 010-1326-9281입니다.,제 전화번호는 공일공 일삼이육 구이팔일입니다.,audio/dev_phone_052.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_053,phone,고객센터 번호는 064-512-5181입니다.,고객센터 번호는 공육사 오일이 오일팔일입니다.,audio/dev_phone_053.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_054,phone,고객센터 번호는 02-3545-7460입니다.,고객센터 번호는 공이 삼오사오 칠사육공입니다.,audio/dev_phone_054.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_055,phone,고객센터 번호는 031-336-9538입니다.,고객센터 번호는 공삼일 삼삼육 구오삼팔입니다.,audio/dev_phone_055.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_056,phone,고객센터 번호는 010-4370-3127입니다.,고객센터 번호는 공일공 사삼칠공 삼일이칠입니다.,audio/dev_phone_056.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_057,phone,문의는 010-1840-7684로 해 주시기 바랍니다.,문의는 공일공 일팔사공 칠육팔사로 해 주시기 바랍니다.,audio/dev_phone_057.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_058,phone,민수 씨 번호가 1661-7884 맞나요?,민수 씨 번호가 일육육일 칠팔팔사 맞나요?,audio/dev_phone_058.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_059,phone,제 전화번호는 02-8348-0188입니다.,제 전화번호는 공이 팔삼사팔 공일팔팔입니다.,audio/dev_phone_059.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_060,phone,010-8426-5960로 연락 주세요.,공일공 팔사이육 오구육공로 연락 주세요.,audio/dev_phone_060.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_061,phone,고객센터 번호는 1577-8961입니다.,고객센터 번호는 일오칠칠 팔구육일입니다.,audio/dev_phone_061.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_062,phone,1661-1749로 연락 주세요.,일육육일 일칠사구로 연락 주세요.,audio/dev_phone_062.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_063,phone,고객센터 번호는 032-455-2595입니다.,고객센터 번호는 공삼이 사오오 이오구오입니다.,audio/dev_phone_063.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_064,phone,010-3652-7639로 연락 주세요.,공일공 삼육오이 칠육삼구로 연락 주세요.,audio/dev_phone_064.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_065,phone,02-4219-6916로 연락 주세요.,공이 사이일구 육구일육로 연락 주세요.,audio/dev_phone_065.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_066,phone,문의는 1544-2908로 해 주시기 바랍니다.,문의는 일오사사 이구공팔로 해 주시기 바랍니다.,audio/dev_phone_066.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_067,phone,제 전화번호는 1577-2197입니다.,제 전화번호는 일오칠칠 이일구칠입니다.,audio/dev_phone_067.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_068,phone,문의는 010-9464-9475로 해 주시기 바랍니다.,문의는 공일공 구사육사 구사칠오로 해 주시기 바랍니다.,audio/dev_phone_068.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_069,phone,문의는 010-9227-4249로 해 주시기 바랍니다.,문의는 공일공 구이이칠 사이사구로 해 주시기 바랍니다.,audio/dev_phone_069.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_070,phone,고객센터 번호는 010-1164-8008입니다.,고객센터 번호는 공일공 일일육사 팔공공팔입니다.,audio/dev_phone_070.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_071,phone,문의는 051-888-4476로 해 주시기 바랍니다.,문의는 공오일 팔팔팔 사사칠육로 해 주시기 바랍니다.,audio/dev_phone_071.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_072,phone,하은 씨 번호가 031-330-5342 맞나요?,하은 씨 번호가 공삼일 삼삼공 오삼사이 맞나요?,audio/dev_phone_072.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_073,phone,010-3050-8931로 연락 주세요.,공일공 삼공오공 팔구삼일로 연락 주세요.,audio/dev_phone_073.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_074,phone,서연 씨 번호가 010-7310-8283 맞나요?,서연 씨 번호가 공일공 칠삼일공 팔이팔삼 맞나요?,audio/dev_phone_074.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_075,phone,제 전화번호는 02-0825-5574입니다.,제 전화번호는 공이 공팔이오 오오칠사입니다.,audio/dev_phone_075.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_076,phone,051-673-8657로 연락 주세요.,공오일 육칠삼 팔육오칠로 연락 주세요.,audio/dev_phone_076.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_077,phone,고객센터 번호는 02-5156-4610입니다.,고객센터 번호는 공이 오일오육 사육일공입니다.,audio/dev_phone_077.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_078,phone,문의는 010-9543-4812로 해 주시기 바랍니다.,문의는 공일공 구오사삼 사팔일이로 해 주시기 바랍니다.,audio/dev_phone_078.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_079,phone,1588-2073로 연락 주세요.,일오팔팔 이공칠삼로 연락 주세요.,audio/dev_phone_079.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_080,phone,고객센터 번호는 010-0830-6509입니다.,고객센터 번호는 공일공 공팔삼공 육오공구입니다.,audio/dev_phone_080.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_081,phone,고객센터 번호는 02-674-5590입니다.,고객센터 번호는 공이 육칠사 오오구공입니다.,audio/dev_phone_081.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_082,phone,010-7983-0084로 연락 주세요.,공일공 칠구팔삼 공공팔사로 연락 주세요.,audio/dev_phone_082.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_083,phone,문의는 1544-6267로 해 주시기 바랍니다.,문의는 일오사사 육이육칠로 해 주시기 바랍니다.,audio/dev_phone_083.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_084,phone,현우 씨 번호가 010-1802-5804 맞나요?,현우 씨 번호가 공일공 일팔공이 오팔공사 맞나요?,audio/dev_phone_084.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_085,phone,010-5645-2896로 연락 주세요.,공일공 오육사오 이팔구육로 연락 주세요.,audio/dev_phone_085.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_086,phone,고객센터 번호는 1577-6332입니다.,고객센터 번호는 일오칠칠 육삼삼이입니다.,audio/dev_phone_086.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_087,phone,010-1965-7307로 연락 주세요.,공일공 일구육오 칠삼공칠로 연락 주세요.,audio/dev_phone_087.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_088,phone,문의는 031-361-5520로 해 주시기 바랍니다.,문의는 공삼일 삼육일 오오이공로 해 주시기 바랍니다.,audio/dev_phone_088.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_089,phone,1661-5808로 연락 주세요.,일육육일 오팔공팔로 연락 주세요.,audio/dev_phone_089.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_090,phone,고객센터 번호는 010-7540-7884입니다.,고객센터 번호는 공일공 칠오사공 칠팔팔사입니다.,audio/dev_phone_090.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_091,phone,고객센터 번호는 1661-6212입니다.,고객센터 번호는 일육육일 육이일이입니다.,audio/dev_phone_091.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_092,phone,제 전화번호는 010-3622-7455입니다.,제 전화번호는 공일공 삼육이이 칠사오오입니다.,audio/dev_phone_092.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_093,phone,고객센터 번호는 02-4870-8683입니다.,고객센터 번호는 공이 사팔칠공 팔육팔삼입니다.,audio/dev_phone_093.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_094,phone,문의는 010-0958-1481로 해 주시기 바랍니다.,문의는 공일공 공구오팔 일사팔일로 해 주시기 바랍니다.,audio/dev_phone_094.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_095,phone,010-5367-3549로 연락 주세요.,공일공 오삼육칠 삼오사구로 연락 주세요.,audio/dev_phone_095.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_096,phone,문의는 053-693-2842로 해 주시기 바랍니다.,문의는 공오삼 육구삼 이팔사이로 해 주시기 바랍니다.,audio/dev_phone_096.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_097,phone,제 전화번호는 1544-0626입니다.,제 전화번호는 일오사사 공육이육입니다.,audio/dev_phone_097.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_098,phone,031-709-2696로 연락 주세요.,공삼일 칠공구 이육구육로 연락 주세요.,audio/dev_phone_098.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_099,phone,고객센터 번호는 010-8519-5884입니다.,고객센터 번호는 공일공 팔오일구 오팔팔사입니다.,audio/dev_phone_099.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_100,phone,준호 씨 번호가 02-0463-0738 맞나요?,준호 씨 번호가 공이 공사육삼 공칠삼팔 맞나요?,audio/dev_phone_100.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_101,phone,제 전화번호는 010-4414-3568입니다.,제 전화번호는 공일공 사사일사 삼오육팔입니다.,audio/dev_phone_101.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_102,phone,032-343-4823로 연락 주세요.,공삼이 삼사삼 사팔이삼로 연락 주세요.,audio/dev_phone_102.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_103,phone,010-0520-5814로 연락 주세요.,공일공 공오이공 오팔일사로 연락 주세요.,audio/dev_phone_103.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_104,phone,제 전화번호는 02-622-9016입니다.,제 전화번호는 공이 육이이 구공일육입니다.,audio/dev_phone_104.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_105,phone,서연 씨 번호가 010-6452-5494 맞나요?,서연 씨 번호가 공일공 육사오이 오사구사 맞나요?,audio/dev_phone_105.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_106,phone,문의는 051-298-9829로 해 주시기 바랍니다.,문의는 공오일 이구팔 구팔이구로 해 주시기 바랍니다.,audio/dev_phone_106.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_107,phone,제 전화번호는 1661-5584입니다.,제 전화번호는 일육육일 오오팔사입니다.,audio/dev_phone_107.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_108,phone,문의는 1544-8391로 해 주시기 바랍니다.,문의는 일오사사 팔삼구일로 해 주시기 바랍니다.,audio/dev_phone_108.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_109,phone,서연 씨 번호가 1661-2010 맞나요?,서연 씨 번호가 일육육일 이공일공 맞나요?,audio/dev_phone_109.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_110,phone,고객센터 번호는 010-8538-8648입니다.,고객센터 번호는 공일공 팔오삼팔 팔육사팔입니다.,audio/dev_phone_110.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_111,phone,문의는 010-5422-7996로 해 주시기 바랍니다.,문의는 공일공 오사이이 칠구구육로 해 주시기 바랍니다.,audio/dev_phone_111.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_112,phone,053-963-4663로 연락 주세요.,공오삼 구육삼 사육육삼로 연락 주세요.,audio/dev_phone_112.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_113,phone,문의는 010-8034-3420로 해 주시기 바랍니다.,문의는 공일공 팔공삼사 삼사이공로 해 주시기 바랍니다.,audio/dev_phone_113.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_114,phone,제 전화번호는 02-666-2021입니다.,제 전화번호는 공이 육육육 이공이일입니다.,audio/dev_phone_114.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_115,phone,제 전화번호는 010-5198-6205입니다.,제 전화번호는 공일공 오일구팔 육이공오입니다.,audio/dev_phone_115.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_116,phone,지영 씨 번호가 031-663-3906 맞나요?,지영 씨 번호가 공삼일 육육삼 삼구공육 맞나요?,audio/dev_phone_116.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_117,phone,서연 씨 번호가 010-9727-4559 맞나요?,서연 씨 번호가 공일공 구칠이칠 사오오구 맞나요?,audio/dev_phone_117.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_118,phone,02-6307-7748로 연락 주세요.,공이 육삼공칠 칠칠사팔로 연락 주세요.,audio/dev_phone_118.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_119,phone,민수 씨 번호가 010-7834-4430 맞나요?,민수 씨 번호가 공일공 칠팔삼사 사사삼공 맞나요?,audio/dev_phone_119.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_120,phone,02-371-5296로 연락 주세요.,공이 삼칠일 오이구육로 연락 주세요.,audio/dev_phone_120.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_121,phone,문의는 062-289-0349로 해 주시기 바랍니다.,문의는 공육이 이팔구 공삼사구로 해 주시기 바랍니다.,audio/dev_phone_121.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_122,phone,민수 씨 번호가 010-6990-8411 맞나요?,민수 씨 번호가 공일공 육구구공 팔사일일 맞나요?,audio/dev_phone_122.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_123,phone,지영 씨 번호가 010-8006-6613 맞나요?,지영 씨 번호가 공일공 팔공공육 육육일삼 맞나요?,audio/dev_phone_123.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_124,phone,제 전화번호는 031-192-5258입니다.,제 전화번호는 공삼일 일구이 오이오팔입니다.,audio/dev_phone_124.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_125,phone,010-0390-9053로 연락 주세요.,공일공 공삼구공 구공오삼로 연락 주세요.,audio/dev_phone_125.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_126,phone,문의는 010-8116-8913로 해 주시기 바랍니다.,문의는 공일공 팔일일육 팔구일삼로 해 주시기 바랍니다.,audio/dev_phone_126.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_127,phone,제 전화번호는 010-0589-4850입니다.,제 전화번호는 공일공 공오팔구 사팔오공입니다.,audio/dev_phone_127.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_128,phone,고객센터 번호는 1577-4478입니다.,고객센터 번호는 일오칠칠 사사칠팔입니다.,audio/dev_phone_128.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_129,phone,준호 씨 번호가 010-6119-9940 맞나요?,준호 씨 번호가 공일공 육일일구 구구사공 맞나요?,audio/dev_phone_129.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_130,phone,제 전화번호는 010-0237-7010입니다.,제 전화번호는 공일공 공이삼칠 칠공일공입니다.,audio/dev_phone_130.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_131,phone,고객센터 번호는 02-0441-9119입니다.,고객센터 번호는 공이 공사사일 구일일구입니다.,audio/dev_phone_131.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_132,phone,서연 씨 번호가 010-4678-9961 맞나요?,서연 씨 번호가 공일공 사육칠팔 구구육일 맞나요?,audio/dev_phone_132.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_133,phone,고객센터 번호는 010-1627-3776입니다.,고객센터 번호는 공일공 일육이칠 삼칠칠육입니다.,audio/dev_phone_133.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_134,phone,제 전화번호는 010-8752-2455입니다.,제 전화번호는 공일공 팔칠오이 이사오오입니다.,audio/dev_phone_134.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_135,phone,지영 씨 번호가 010-8073-1949 맞나요?,지영 씨 번호가 공일공 팔공칠삼 일구사구 맞나요?,audio/dev_phone_135.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_136,phone,문의는 010-4485-2587로 해 주시기 바랍니다.,문의는 공일공 사사팔오 이오팔칠로 해 주시기 바랍니다.,audio/dev_phone_136.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_137,phone,고객센터 번호는 1661-9168입니다.,고객센터 번호는 일육육일 구일육팔입니다.,audio/dev_phone_137.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_138,phone,문의는 1588-3489로 해 주시기 바랍니다.,문의는 일오팔팔 삼사팔구로 해 주시기 바랍니다.,audio/dev_phone_138.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_139,phone,문의는 010-7144-1111로 해 주시기 바랍니다.,문의는 공일공 칠일사사 일일일일로 해 주시기 바랍니다.,audio/dev_phone_139.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_140,phone,고객센터 번호는 010-7361-4496입니다.,고객센터 번호는 공일공 칠삼육일 사사구육입니다.,audio/dev_phone_140.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_141,phone,고객센터 번호는 1544-1674입니다.,고객센터 번호는 일오사사 일육칠사입니다.,audio/dev_phone_141.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_142,phone,서연 씨 번호가 02-835-8634 맞나요?,서연 씨 번호가 공이 팔삼오 팔육삼사 맞나요?,audio/dev_phone_142.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_143,phone,제 전화번호는 02-6999-5190입니다.,제 전화번호는 공이 육구구구 오일구공입니다.,audio/dev_phone_143.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_144,phone,문의는 010-2429-9800로 해 주시기 바랍니다.,문의는 공일공 이사이구 구팔공공로 해 주시기 바랍니다.,audio/dev_phone_144.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_145,phone,준호 씨 번호가 1661-9703 맞나요?,준호 씨 번호가 일육육일 구칠공삼 맞나요?,audio/dev_phone_145.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_146,phone,제 전화번호는 010-5818-5906입니다.,제 전화번호는 공일공 오팔일팔 오구공육입니다.,audio/dev_phone_146.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_147,phone,031-382-4132로 연락 주세요.,공삼일 삼팔이 사일삼이로 연락 주세요.,audio/dev_phone_147.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_148,phone,010-0767-4388로 연락 주세요.,공일공 공칠육칠 사삼팔팔로 연락 주세요.,audio/dev_phone_148.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_149,phone,제 전화번호는 062-969-1110입니다.,제 전화번호는 공육이 구육구 일일일공입니다.,audio/dev_phone_149.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_150,phone,02-705-3877로 연락 주세요.,공이 칠공오 삼팔칠칠로 연락 주세요.,audio/dev_phone_150.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_151,phone,010-6743-0685로 연락 주세요.,공일공 육칠사삼 공육팔오로 연락 주세요.,audio/dev_phone_151.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_152,phone,고객센터 번호는 010-1133-9340입니다.,고객센터 번호는 공일공 일일삼삼 구삼사공입니다.,audio/dev_phone_152.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_153,phone,제 전화번호는 010-2699-8369입니다.,제 전화번호는 공일공 이육구구 팔삼육구입니다.,audio/dev_phone_153.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_154,phone,고객센터 번호는 02-0097-2928입니다.,고객센터 번호는 공이 공공구칠 이구이팔입니다.,audio/dev_phone_154.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_155,phone,수빈 씨 번호가 1661-7816 맞나요?,수빈 씨 번호가 일육육일 칠팔일육 맞나요?,audio/dev_phone_155.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_156,phone,고객센터 번호는 010-7462-9761입니다.,고객센터 번호는 공일공 칠사육이 구칠육일입니다.,audio/dev_phone_156.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_157,phone,고객센터 번호는 010-5205-7270입니다.,고객센터 번호는 공일공 오이공오 칠이칠공입니다.,audio/dev_phone_157.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_158,phone,지영 씨 번호가 010-8517-4587 맞나요?,지영 씨 번호가 공일공 팔오일칠 사오팔칠 맞나요?,audio/dev_phone_158.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_159,phone,제 전화번호는 032-564-4541입니다.,제 전화번호는 공삼이 오육사 사오사일입니다.,audio/dev_phone_159.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_160,phone,010-0418-3146로 연락 주세요.,공일공 공사일팔 삼일사육로 연락 주세요.,audio/dev_phone_160.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_161,phone,고객센터 번호는 010-4436-4890입니다.,고객센터 번호는 공일공 사사삼육 사팔구공입니다.,audio/dev_phone_161.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_162,phone,010-7328-8998로 연락 주세요.,공일공 칠삼이팔 팔구구팔로 연락 주세요.,audio/dev_phone_162.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_163,phone,민수 씨 번호가 010-9415-1057 맞나요?,민수 씨 번호가 공일공 구사일오 일공오칠 맞나요?,audio/dev_phone_163.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_164,phone,제 전화번호는 010-3118-5457입니다.,제 전화번호는 공일공 삼일일팔 오사오칠입니다.,audio/dev_phone_164.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_165,phone,고객센터 번호는 010-0393-9785입니다.,고객센터 번호는 공일공 공삼구삼 구칠팔오입니다.,audio/dev_phone_165.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_166,phone,02-5738-9472로 연락 주세요.,공이 오칠삼팔 구사칠이로 연락 주세요.,audio/dev_phone_166.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_167,phone,제 전화번호는 010-8353-4346입니다.,제 전화번호는 공일공 팔삼오삼 사삼사육입니다.,audio/dev_phone_167.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_168,phone,제 전화번호는 02-349-8960입니다.,제 전화번호는 공이 삼사구 팔구육공입니다.,audio/dev_phone_168.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_169,phone,064-556-2346로 연락 주세요.,공육사 오오육 이삼사육로 연락 주세요.,audio/dev_phone_169.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_170,phone,제 전화번호는 010-2954-8032입니다.,제 전화번호는 공일공 이구오사 팔공삼이입니다.,audio/dev_phone_170.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_171,phone,제 전화번호는 062-928-0125입니다.,제 전화번호는 공육이 구이팔 공일이오입니다.,audio/dev_phone_171.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_172,phone,고객센터 번호는 010-5238-0409입니다.,고객센터 번호는 공일공 오이삼팔 공사공구입니다.,audio/dev_phone_172.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_173,phone,현우 씨 번호가 010-9369-2873 맞나요?,현우 씨 번호가 공일공 구삼육구 이팔칠삼 맞나요?,audio/dev_phone_173.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_174,phone,1588-4941로 연락 주세요.,일오팔팔 사구사일로 연락 주세요.,audio/dev_phone_174.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_175,phone,제 전화번호는 010-1147-2442입니다.,제 전화번호는 공일공 일일사칠 이사사이입니다.,audio/dev_phone_175.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_176,phone,문의는 1544-0321로 해 주시기 바랍니다.,문의는 일오사사 공삼이일로 해 주시기 바랍니다.,audio/dev_phone_176.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_177,phone,051-048-6219로 연락 주세요.,공오일 공사팔 육이일구로 연락 주세요.,audio/dev_phone_177.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_178,phone,문의는 010-0342-8714로 해 주시기 바랍니다.,문의는 공일공 공삼사이 팔칠일사로 해 주시기 바랍니다.,audio/dev_phone_178.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_179,phone,고객센터 번호는 1577-8281입니다.,고객센터 번호는 일오칠칠 팔이팔일입니다.,audio/dev_phone_179.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_180,phone,고객센터 번호는 02-518-6718입니다.,고객센터 번호는 공이 오일팔 육칠일팔입니다.,audio/dev_phone_180.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_181,phone,서연 씨 번호가 010-9164-5882 맞나요?,서연 씨 번호가 공일공 구일육사 오팔팔이 맞나요?,audio/dev_phone_181.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_182,phone,문의는 051-243-4731로 해 주시기 바랍니다.,문의는 공오일 이사삼 사칠삼일로 해 주시기 바랍니다.,audio/dev_phone_182.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_183,phone,고객센터 번호는 1544-9431입니다.,고객센터 번호는 일오사사 구사삼일입니다.,audio/dev_phone_183.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_184,phone,도윤 씨 번호가 010-3165-2318 맞나요?,도윤 씨 번호가 공일공 삼일육오 이삼일팔 맞나요?,audio/dev_phone_184.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_185,phone,문의는 1577-9922로 해 주시기 바랍니다.,문의는 일오칠칠 구구이이로 해 주시기 바랍니다.,audio/dev_phone_185.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_186,phone,고객센터 번호는 1588-4904입니다.,고객센터 번호는 일오팔팔 사구공사입니다.,audio/dev_phone_186.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_187,phone,문의는 02-020-5693로 해 주시기 바랍니다.,문의는 공이 공이공 오육구삼로 해 주시기 바랍니다.,audio/dev_phone_187.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_188,phone,제 전화번호는 02-6920-6898입니다.,제 전화번호는 공이 육구이공 육팔구팔입니다.,audio/dev_phone_188.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_189,phone,010-7944-4195로 연락 주세요.,공일공 칠구사사 사일구오로 연락 주세요.,audio/dev_phone_189.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_190,phone,고객센터 번호는 051-710-7482입니다.,고객센터 번호는 공오일 칠일공 칠사팔이입니다.,audio/dev_phone_190.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_191,phone,문의는 062-801-5761로 해 주시기 바랍니다.,문의는 공육이 팔공일 오칠육일로 해 주시기 바랍니다.,audio/dev_phone_191.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_phone_192,phone,031-543-3160로 연락 주세요.,공삼일 오사삼 삼일육공로 연락 주세요.,audio/dev_phone_192.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_phone_193,phone,010-6611-4195로 연락 주세요.,공일공 육육일일 사일구오로 연락 주세요.,audio/dev_phone_193.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_phone_194,phone,제 전화번호는 010-4726-6476입니다.,제 전화번호는 공일공 사칠이육 육사칠육입니다.,audio/dev_phone_194.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_phone_195,phone,하은 씨 번호가 010-2430-8082 맞나요?,하은 씨 번호가 공일공 이사삼공 팔공팔이 맞나요?,audio/dev_phone_195.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_phone_196,phone,제 전화번호는 053-863-1826입니다.,제 전화번호는 공오삼 팔육삼 일팔이육입니다.,audio/dev_phone_196.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_phone_197,phone,고객센터 번호는 010-5187-3052입니다.,고객센터 번호는 공일공 오일팔칠 삼공오이입니다.,audio/dev_phone_197.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_phone_198,phone,문의는 064-964-4972로 해 주시기 바랍니다.,문의는 공육사 구육사 사구칠이로 해 주시기 바랍니다.,audio/dev_phone_198.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_phone_199,phone,문의는 010-9340-9066로 해 주시기 바랍니다.,문의는 공일공 구삼사공 구공육육로 해 주시기 바랍니다.,audio/dev_phone_199.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_phone_200,phone,02-0164-4503로 연락 주세요.,공이 공일육사 사오공삼로 연락 주세요.,audio/dev_phone_200.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_001,account,환불은 296261-17-707129 계좌로 보내 드리겠습니다.,환불은 이구육이육일 일칠 칠공칠일이구 계좌로 보내 드리겠습니다.,audio/dev_account_001.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_002,account,계좌번호는 하나은행 792-135236-95-158입니다.,계좌번호는 하나은행 칠구이 일삼오이삼육 구오 일오팔입니다.,audio/dev_account_002.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_003,account,기업은행 290-801029-77-331로 입금해 주세요.,기업은행 이구공 팔공일공이구 칠칠 삼삼일로 입금해 주세요.,audio/dev_account_003.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_004,account,"받는 분 계좌는 토스뱅크 828-912598-06-813, 예금주는 수빈입니다.","받는 분 계좌는 토스뱅크 팔이팔 구일이오구팔 공육 팔일삼, 예금주는 수빈입니다.",audio/dev_account_004.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_005,account,환불은 758-1635-3901-05 계좌로 보내 드리겠습니다.,환불은 칠오팔 일육삼오 삼구공일 공오 계좌로 보내 드리겠습니다.,audio/dev_account_005.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_006,account,계좌번호는 하나은행 588-65-062979입니다.,계좌번호는 하나은행 오팔팔 육오 공육이구칠구입니다.,audio/dev_account_006.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_007,account,"받는 분 계좌는 신한은행 046139-47-330298, 예금주는 준호입니다.","받는 분 계좌는 신한은행 공사육일삼구 사칠 삼삼공이구팔, 예금주는 준호입니다.",audio/dev_account_007.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_008,account,하나은행 317-4341-3855-35로 입금해 주세요.,하나은행 삼일칠 사삼사일 삼팔오오 삼오로 입금해 주세요.,audio/dev_account_008.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_009,account,환불은 0233-840-261716 계좌로 보내 드리겠습니다.,환불은 공이삼삼 팔사공 이육일칠일육 계좌로 보내 드리겠습니다.,audio/dev_account_009.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_010,account,"받는 분 계좌는 기업은행 1239-912-007591, 예금주는 준호입니다.","받는 분 계좌는 기업은행 일이삼구 구일이 공공칠오구일, 예금주는 준호입니다.",audio/dev_account_010.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_011,account,국민은행 685-8157-3219-31로 입금해 주세요.,국민은행 육팔오 팔일오칠 삼이일구 삼일로 입금해 주세요.,audio/dev_account_011.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_012,account,환불은 619-10-339622 계좌로 보내 드리겠습니다.,환불은 육일구 일공 삼삼구육이이 계좌로 보내 드리겠습니다.,audio/dev_account_012.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_013,account,"받는 분 계좌는 우리은행 167-190566-15-117, 예금주는 민수입니다.","받는 분 계좌는 우리은행 일육칠 일구공오육육 일오 일일칠, 예금주는 민수입니다.",audio/dev_account_013.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_014,account,토스뱅크 329-563518-68-464로 입금해 주세요.,토스뱅크 삼이구 오육삼오일팔 육팔 사육사로 입금해 주세요.,audio/dev_account_014.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_015,account,"받는 분 계좌는 우리은행 804242-16-082811, 예금주는 준호입니다.","받는 분 계좌는 우리은행 팔공사이사이 일육 공팔이팔일일, 예금주는 준호입니다.",audio/dev_account_015.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_016,account,환불은 353-92-286844 계좌로 보내 드리겠습니다.,환불은 삼오삼 구이 이팔육팔사사 계좌로 보내 드리겠습니다.,audio/dev_account_016.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_017,account,계좌번호는 기업은행 385-784145-47-000입니다.,계좌번호는 기업은행 삼팔오 칠팔사일사오 사칠 공공공입니다.,audio/dev_account_017.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_018,account,기업은행 726-84-928897로 입금해 주세요.,기업은행 칠이육 팔사 구이팔팔구칠로 입금해 주세요.,audio/dev_account_018.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_019,account,환불은 6284-655-866035 계좌로 보내 드리겠습니다.,환불은 육이팔사 육오오 팔육육공삼오 계좌로 보내 드리겠습니다.,audio/dev_account_019.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_020,account,계좌번호는 토스뱅크 143-302856-04-282입니다.,계좌번호는 토스뱅크 일사삼 삼공이팔오육 공사 이팔이입니다.,audio/dev_account_020.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_021,account,계좌번호는 국민은행 674-63-435864입니다.,계좌번호는 국민은행 육칠사 육삼 사삼오팔육사입니다.,audio/dev_account_021.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_022,account,"받는 분 계좌는 토스뱅크 9870-074-560752, 예금주는 현우입니다.","받는 분 계좌는 토스뱅크 구팔칠공 공칠사 오육공칠오이, 예금주는 현우입니다.",audio/dev_account_022.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_023,account,"받는 분 계좌는 농협 232159-02-175500, 예금주는 민수입니다.","받는 분 계좌는 농협 이삼이일오구 공이 일칠오오공공, 예금주는 민수입니다.",audio/dev_account_023.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_024,account,기업은행 358-45-311198로 입금해 주세요.,기업은행 삼오팔 사오 삼일일일구팔로 입금해 주세요.,audio/dev_account_024.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_025,account,하나은행 170-07-780878로 입금해 주세요.,하나은행 일칠공 공칠 칠팔공팔칠팔로 입금해 주세요.,audio/dev_account_025.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_026,account,계좌번호는 우리은행 132985-02-013459입니다.,계좌번호는 우리은행 일삼이구팔오 공이 공일삼사오구입니다.,audio/dev_account_026.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_027,account,"받는 분 계좌는 하나은행 750691-20-934558, 예금주는 민수입니다.","받는 분 계좌는 하나은행 칠오공육구일 이공 구삼사오오팔, 예금주는 민수입니다.",audio/dev_account_027.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_028,account,카카오뱅크 3601-106-281444로 입금해 주세요.,카카오뱅크 삼육공일 일공육 이팔일사사사로 입금해 주세요.,audio/dev_account_028.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_029,account,"받는 분 계좌는 국민은행 114389-49-343930, 예금주는 지영입니다.","받는 분 계좌는 국민은행 일일사삼팔구 사구 삼사삼구삼공, 예금주는 지영입니다.",audio/dev_account_029.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_030,account,환불은 259-318658-96-787 계좌로 보내 드리겠습니다.,환불은 이오구 삼일팔육오팔 구육 칠팔칠 계좌로 보내 드리겠습니다.,audio/dev_account_030.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_031,account,환불은 4852-257-878755 계좌로 보내 드리겠습니다.,환불은 사팔오이 이오칠 팔칠팔칠오오 계좌로 보내 드리겠습니다.,audio/dev_account_031.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_032,account,환불은 5198-045-640180 계좌로 보내 드리겠습니다.,환불은 오일구팔 공사오 육사공일팔공 계좌로 보내 드리겠습니다.,audio/dev_account_032.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_033,account,"받는 분 계좌는 기업은행 556-46-020714, 예금주는 하은입니다.","받는 분 계좌는 기업은행 오오육 사육 공이공칠일사, 예금주는 하은입니다.",audio/dev_account_033.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_034,account,환불은 161-1334-2730-83 계좌로 보내 드리겠습니다.,환불은 일육일 일삼삼사 이칠삼공 팔삼 계좌로 보내 드리겠습니다.,audio/dev_account_034.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_035,account,"받는 분 계좌는 국민은행 1640-147-286025, 예금주는 하은입니다.","받는 분 계좌는 국민은행 일육사공 일사칠 이팔육공이오, 예금주는 하은입니다.",audio/dev_account_035.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_036,account,계좌번호는 농협 800-1386-8163-23입니다.,계좌번호는 농협 팔공공 일삼팔육 팔일육삼 이삼입니다.,audio/dev_account_036.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_037,account,계좌번호는 농협 433-158766-12-631입니다.,계좌번호는 농협 사삼삼 일오팔칠육육 일이 육삼일입니다.,audio/dev_account_037.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_038,account,하나은행 668-664800-06-482로 입금해 주세요.,하나은행 육육팔 육육사팔공공 공육 사팔이로 입금해 주세요.,audio/dev_account_038.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_039,account,계좌번호는 토스뱅크 425-4194-5663-26입니다.,계좌번호는 토스뱅크 사이오 사일구사 오육육삼 이육입니다.,audio/dev_account_039.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_040,account,국민은행 294-3435-9047-77로 입금해 주세요.,국민은행 이구사 삼사삼오 구공사칠 칠칠로 입금해 주세요.,audio/dev_account_040.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_041,account,환불은 099-3434-6313-26 계좌로 보내 드리겠습니다.,환불은 공구구 삼사삼사 육삼일삼 이육 계좌로 보내 드리겠습니다.,audio/dev_account_041.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_042,account,환불은 220-91-017928 계좌로 보내 드리겠습니다.,환불은 이이공 구일 공일칠구이팔 계좌로 보내 드리겠습니다.,audio/dev_account_042.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_043,account,계좌번호는 농협 4758-703-016488입니다.,계좌번호는 농협 사칠오팔 칠공삼 공일육사팔팔입니다.,audio/dev_account_043.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_044,account,"받는 분 계좌는 국민은행 9230-414-686597, 예금주는 현우입니다.","받는 분 계좌는 국민은행 구이삼공 사일사 육팔육오구칠, 예금주는 현우입니다.",audio/dev_account_044.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_045,account,"받는 분 계좌는 우리은행 182-2700-4035-99, 예금주는 하은입니다.","받는 분 계좌는 우리은행 일팔이 이칠공공 사공삼오 구구, 예금주는 하은입니다.",audio/dev_account_045.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_046,account,계좌번호는 우리은행 423-8871-8869-78입니다.,계좌번호는 우리은행 사이삼 팔팔칠일 팔팔육구 칠팔입니다.,audio/dev_account_046.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_047,account,"받는 분 계좌는 하나은행 5542-444-433088, 예금주는 하은입니다.","받는 분 계좌는 하나은행 오오사이 사사사 사삼삼공팔팔, 예금주는 하은입니다.",audio/dev_account_047.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_048,account,"받는 분 계좌는 하나은행 4697-409-090871, 예금주는 서연입니다.","받는 분 계좌는 하나은행 사육구칠 사공구 공구공팔칠일, 예금주는 서연입니다.",audio/dev_account_048.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_049,account,환불은 751-3432-0528-19 계좌로 보내 드리겠습니다.,환불은 칠오일 삼사삼이 공오이팔 일구 계좌로 보내 드리겠습니다.,audio/dev_account_049.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_050,account,"받는 분 계좌는 하나은행 2050-581-700025, 예금주는 민수입니다.","받는 분 계좌는 하나은행 이공오공 오팔일 칠공공공이오, 예금주는 민수입니다.",audio/dev_account_050.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_051,account,"받는 분 계좌는 농협 026-9588-8317-60, 예금주는 지영입니다.","받는 분 계좌는 농협 공이육 구오팔팔 팔삼일칠 육공, 예금주는 지영입니다.",audio/dev_account_051.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_052,account,"받는 분 계좌는 기업은행 938-0257-2587-04, 예금주는 수빈입니다.","받는 분 계좌는 기업은행 구삼팔 공이오칠 이오팔칠 공사, 예금주는 수빈입니다.",audio/dev_account_052.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_053,account,"받는 분 계좌는 농협 928-393132-83-878, 예금주는 민수입니다.","받는 분 계좌는 농협 구이팔 삼구삼일삼이 팔삼 팔칠팔, 예금주는 민수입니다.",audio/dev_account_053.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_054,account,"받는 분 계좌는 농협 500-4163-4143-44, 예금주는 도윤입니다.","받는 분 계좌는 농협 오공공 사일육삼 사일사삼 사사, 예금주는 도윤입니다.",audio/dev_account_054.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_055,account,계좌번호는 기업은행 842-36-882974입니다.,계좌번호는 기업은행 팔사이 삼육 팔팔이구칠사입니다.,audio/dev_account_055.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_056,account,환불은 7045-405-313991 계좌로 보내 드리겠습니다.,환불은 칠공사오 사공오 삼일삼구구일 계좌로 보내 드리겠습니다.,audio/dev_account_056.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_057,account,농협 631540-18-634019로 입금해 주세요.,농협 육삼일오사공 일팔 육삼사공일구로 입금해 주세요.,audio/dev_account_057.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_058,account,"받는 분 계좌는 카카오뱅크 6575-037-642989, 예금주는 수빈입니다.","받는 분 계좌는 카카오뱅크 육오칠오 공삼칠 육사이구팔구, 예금주는 수빈입니다.",audio/dev_account_058.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_059,account,환불은 261-01-747717 계좌로 보내 드리겠습니다.,환불은 이육일 공일 칠사칠칠일칠 계좌로 보내 드리겠습니다.,audio/dev_account_059.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_060,account,계좌번호는 신한은행 561-9783-6097-48입니다.,계좌번호는 신한은행 오육일 구칠팔삼 육공구칠 사팔입니다.,audio/dev_account_060.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_061,account,환불은 104-35-222456 계좌로 보내 드리겠습니다.,환불은 일공사 삼오 이이이사오육 계좌로 보내 드리겠습니다.,audio/dev_account_061.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_062,account,계좌번호는 카카오뱅크 274-44-932541입니다.,계좌번호는 카카오뱅크 이칠사 사사 구삼이오사일입니다.,audio/dev_account_062.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_063,account,"받는 분 계좌는 농협 3239-933-485620, 예금주는 서연입니다.","받는 분 계좌는 농협 삼이삼구 구삼삼 사팔오육이공, 예금주는 서연입니다.",audio/dev_account_063.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_064,account,계좌번호는 카카오뱅크 8056-767-004602입니다.,계좌번호는 카카오뱅크 팔공오육 칠육칠 공공사육공이입니다.,audio/dev_account_064.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_065,account,계좌번호는 우리은행 292-9928-3318-01입니다.,계좌번호는 우리은행 이구이 구구이팔 삼삼일팔 공일입니다.,audio/dev_account_065.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_066,account,하나은행 927-224022-04-140로 입금해 주세요.,하나은행 구이칠 이이사공이이 공사 일사공로 입금해 주세요.,audio/dev_account_066.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_067,account,"받는 분 계좌는 농협 296-61-206205, 예금주는 민수입니다.","받는 분 계좌는 농협 이구육 육일 이공육이공오, 예금주는 민수입니다.",audio/dev_account_067.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_068,account,환불은 9735-851-001219 계좌로 보내 드리겠습니다.,환불은 구칠삼오 팔오일 공공일이일구 계좌로 보내 드리겠습니다.,audio/dev_account_068.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_069,account,"받는 분 계좌는 신한은행 252-9995-5678-99, 예금주는 현우입니다.","받는 분 계좌는 신한은행 이오이 구구구오 오육칠팔 구구, 예금주는 현우입니다.",audio/dev_account_069.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_070,account,환불은 455-37-960279 계좌로 보내 드리겠습니다.,환불은 사오오 삼칠 구육공이칠구 계좌로 보내 드리겠습니다.,audio/dev_account_070.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_071,account,환불은 962531-84-850884 계좌로 보내 드리겠습니다.,환불은 구육이오삼일 팔사 팔오공팔팔사 계좌로 보내 드리겠습니다.,audio/dev_account_071.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_072,account,계좌번호는 토스뱅크 178-473294-72-758입니다.,계좌번호는 토스뱅크 일칠팔 사칠삼이구사 칠이 칠오팔입니다.,audio/dev_account_072.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_073,account,카카오뱅크 8709-360-550220로 입금해 주세요.,카카오뱅크 팔칠공구 삼육공 오오공이이공로 입금해 주세요.,audio/dev_account_073.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_074,account,"받는 분 계좌는 토스뱅크 7578-340-999415, 예금주는 하은입니다.","받는 분 계좌는 토스뱅크 칠오칠팔 삼사공 구구구사일오, 예금주는 하은입니다.",audio/dev_account_074.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_075,account,"받는 분 계좌는 카카오뱅크 361-7567-9424-35, 예금주는 민수입니다.","받는 분 계좌는 카카오뱅크 삼육일 칠오육칠 구사이사 삼오, 예금주는 민수입니다.",audio/dev_account_075.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_076,account,환불은 671-485654-95-486 계좌로 보내 드리겠습니다.,환불은 육칠일 사팔오육오사 구오 사팔육 계좌로 보내 드리겠습니다.,audio/dev_account_076.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_077,account,"받는 분 계좌는 농협 946-694847-88-799, 예금주는 도윤입니다.","받는 분 계좌는 농협 구사육 육구사팔사칠 팔팔 칠구구, 예금주는 도윤입니다.",audio/dev_account_077.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_078,account,계좌번호는 우리은행 5293-588-332144입니다.,계좌번호는 우리은행 오이구삼 오팔팔 삼삼이일사사입니다.,audio/dev_account_078.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_079,account,계좌번호는 하나은행 151-93-378683입니다.,계좌번호는 하나은행 일오일 구삼 삼칠팔육팔삼입니다.,audio/dev_account_079.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_080,account,환불은 997-4995-4330-28 계좌로 보내 드리겠습니다.,환불은 구구칠 사구구오 사삼삼공 이팔 계좌로 보내 드리겠습니다.,audio/dev_account_080.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_081,account,기업은행 386717-59-953731로 입금해 주세요.,기업은행 삼팔육칠일칠 오구 구오삼칠삼일로 입금해 주세요.,audio/dev_account_081.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_082,account,"받는 분 계좌는 카카오뱅크 6018-592-168679, 예금주는 서연입니다.","받는 분 계좌는 카카오뱅크 육공일팔 오구이 일육팔육칠구, 예금주는 서연입니다.",audio/dev_account_082.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_083,account,기업은행 9053-970-494666로 입금해 주세요.,기업은행 구공오삼 구칠공 사구사육육육로 입금해 주세요.,audio/dev_account_083.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_084,account,농협 0422-039-269293로 입금해 주세요.,농협 공사이이 공삼구 이육구이구삼로 입금해 주세요.,audio/dev_account_084.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_085,account,계좌번호는 신한은행 1818-831-888756입니다.,계좌번호는 신한은행 일팔일팔 팔삼일 팔팔팔칠오육입니다.,audio/dev_account_085.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_086,account,계좌번호는 농협 389307-25-028960입니다.,계좌번호는 농협 삼팔구삼공칠 이오 공이팔구육공입니다.,audio/dev_account_086.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_087,account,농협 127325-90-080890로 입금해 주세요.,농협 일이칠삼이오 구공 공팔공팔구공로 입금해 주세요.,audio/dev_account_087.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_088,account,계좌번호는 하나은행 395-74-732306입니다.,계좌번호는 하나은행 삼구오 칠사 칠삼이삼공육입니다.,audio/dev_account_088.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_089,account,신한은행 105953-98-645236로 입금해 주세요.,신한은행 일공오구오삼 구팔 육사오이삼육로 입금해 주세요.,audio/dev_account_089.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_090,account,계좌번호는 토스뱅크 182073-93-677707입니다.,계좌번호는 토스뱅크 일팔이공칠삼 구삼 육칠칠칠공칠입니다.,audio/dev_account_090.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_091,account,계좌번호는 우리은행 3598-686-142966입니다.,계좌번호는 우리은행 삼오구팔 육팔육 일사이구육육입니다.,audio/dev_account_091.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_092,account,환불은 917-32-868723 계좌로 보내 드리겠습니다.,환불은 구일칠 삼이 팔육팔칠이삼 계좌로 보내 드리겠습니다.,audio/dev_account_092.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_093,account,"받는 분 계좌는 국민은행 224-0710-1315-27, 예금주는 현우입니다.","받는 분 계좌는 국민은행 이이사 공칠일공 일삼일오 이칠, 예금주는 현우입니다.",audio/dev_account_093.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_094,account,기업은행 2211-072-282647로 입금해 주세요.,기업은행 이이일일 공칠이 이팔이육사칠로 입금해 주세요.,audio/dev_account_094.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_095,account,국민은행 316-96-783098로 입금해 주세요.,국민은행 삼일육 구육 칠팔삼공구팔로 입금해 주세요.,audio/dev_account_095.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_096,account,환불은 177-15-457080 계좌로 보내 드리겠습니다.,환불은 일칠칠 일오 사오칠공팔공 계좌로 보내 드리겠습니다.,audio/dev_account_096.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_097,account,계좌번호는 토스뱅크 384-54-812639입니다.,계좌번호는 토스뱅크 삼팔사 오사 팔일이육삼구입니다.,audio/dev_account_097.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_098,account,계좌번호는 국민은행 3902-143-012218입니다.,계좌번호는 국민은행 삼구공이 일사삼 공일이이일팔입니다.,audio/dev_account_098.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_099,account,"받는 분 계좌는 카카오뱅크 189-7029-9326-20, 예금주는 서연입니다.","받는 분 계좌는 카카오뱅크 일팔구 칠공이구 구삼이육 이공, 예금주는 서연입니다.",audio/dev_account_099.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_100,account,환불은 229-247395-52-298 계좌로 보내 드리겠습니다.,환불은 이이구 이사칠삼구오 오이 이구팔 계좌로 보내 드리겠습니다.,audio/dev_account_100.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_101,account,환불은 4426-356-652499 계좌로 보내 드리겠습니다.,환불은 사사이육 삼오육 육오이사구구 계좌로 보내 드리겠습니다.,audio/dev_account_101.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_102,account,"받는 분 계좌는 국민은행 6634-233-816586, 예금주는 현우입니다.","받는 분 계좌는 국민은행 육육삼사 이삼삼 팔일육오팔육, 예금주는 현우입니다.",audio/dev_account_102.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_103,account,계좌번호는 기업은행 678-833679-71-561입니다.,계좌번호는 기업은행 육칠팔 팔삼삼육칠구 칠일 오육일입니다.,audio/dev_account_103.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_104,account,"받는 분 계좌는 하나은행 631-270322-14-767, 예금주는 민수입니다.","받는 분 계좌는 하나은행 육삼일 이칠공삼이이 일사 칠육칠, 예금주는 민수입니다.",audio/dev_account_104.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_105,account,환불은 8367-957-447197 계좌로 보내 드리겠습니다.,환불은 팔삼육칠 구오칠 사사칠일구칠 계좌로 보내 드리겠습니다.,audio/dev_account_105.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_106,account,"받는 분 계좌는 농협 418848-06-939794, 예금주는 민수입니다.","받는 분 계좌는 농협 사일팔팔사팔 공육 구삼구칠구사, 예금주는 민수입니다.",audio/dev_account_106.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_107,account,카카오뱅크 066-5925-3184-86로 입금해 주세요.,카카오뱅크 공육육 오구이오 삼일팔사 팔육로 입금해 주세요.,audio/dev_account_107.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_108,account,국민은행 7926-417-092311로 입금해 주세요.,국민은행 칠구이육 사일칠 공구이삼일일로 입금해 주세요.,audio/dev_account_108.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_109,account,계좌번호는 토스뱅크 477662-28-290618입니다.,계좌번호는 토스뱅크 사칠칠육육이 이팔 이구공육일팔입니다.,audio/dev_account_109.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_110,account,계좌번호는 하나은행 432-82-673060입니다.,계좌번호는 하나은행 사삼이 팔이 육칠삼공육공입니다.,audio/dev_account_110.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_111,account,카카오뱅크 327217-86-540689로 입금해 주세요.,카카오뱅크 삼이칠이일칠 팔육 오사공육팔구로 입금해 주세요.,audio/dev_account_111.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_112,account,"받는 분 계좌는 카카오뱅크 913-85-307787, 예금주는 수빈입니다.","받는 분 계좌는 카카오뱅크 구일삼 팔오 삼공칠칠팔칠, 예금주는 수빈입니다.",audio/dev_account_112.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_113,account,"받는 분 계좌는 기업은행 692692-03-072360, 예금주는 준호입니다.","받는 분 계좌는 기업은행 육구이육구이 공삼 공칠이삼육공, 예금주는 준호입니다.",audio/dev_account_113.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_114,account,계좌번호는 우리은행 566-417182-43-282입니다.,계좌번호는 우리은행 오육육 사일칠일팔이 사삼 이팔이입니다.,audio/dev_account_114.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_115,account,계좌번호는 토스뱅크 281-60-391706입니다.,계좌번호는 토스뱅크 이팔일 육공 삼구일칠공육입니다.,audio/dev_account_115.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_116,account,"받는 분 계좌는 토스뱅크 762-3803-0157-66, 예금주는 하은입니다.","받는 분 계좌는 토스뱅크 칠육이 삼팔공삼 공일오칠 육육, 예금주는 하은입니다.",audio/dev_account_116.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_117,account,"받는 분 계좌는 카카오뱅크 947375-89-022799, 예금주는 수빈입니다.","받는 분 계좌는 카카오뱅크 구사칠삼칠오 팔구 공이이칠구구, 예금주는 수빈입니다.",audio/dev_account_117.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_118,account,카카오뱅크 522828-97-471649로 입금해 주세요.,카카오뱅크 오이이팔이팔 구칠 사칠일육사구로 입금해 주세요.,audio/dev_account_118.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_119,account,계좌번호는 하나은행 125-9366-1665-38입니다.,계좌번호는 하나은행 일이오 구삼육육 일육육오 삼팔입니다.,audio/dev_account_119.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_120,account,환불은 107240-16-564697 계좌로 보내 드리겠습니다.,환불은 일공칠이사공 일육 오육사육구칠 계좌로 보내 드리겠습니다.,audio/dev_account_120.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_121,account,계좌번호는 신한은행 512637-48-104936입니다.,계좌번호는 신한은행 오일이육삼칠 사팔 일공사구삼육입니다.,audio/dev_account_121.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_122,account,"받는 분 계좌는 신한은행 742-6940-3529-73, 예금주는 민수입니다.","받는 분 계좌는 신한은행 칠사이 육구사공 삼오이구 칠삼, 예금주는 민수입니다.",audio/dev_account_122.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_123,account,환불은 386447-43-981818 계좌로 보내 드리겠습니다.,환불은 삼팔육사사칠 사삼 구팔일팔일팔 계좌로 보내 드리겠습니다.,audio/dev_account_123.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_124,account,"받는 분 계좌는 국민은행 291-53-457053, 예금주는 지영입니다.","받는 분 계좌는 국민은행 이구일 오삼 사오칠공오삼, 예금주는 지영입니다.",audio/dev_account_124.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_125,account,"받는 분 계좌는 토스뱅크 448-65-491533, 예금주는 수빈입니다.","받는 분 계좌는 토스뱅크 사사팔 육오 사구일오삼삼, 예금주는 수빈입니다.",audio/dev_account_125.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_126,account,하나은행 552-2931-2870-36로 입금해 주세요.,하나은행 오오이 이구삼일 이팔칠공 삼육로 입금해 주세요.,audio/dev_account_126.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_127,account,계좌번호는 하나은행 198110-49-294996입니다.,계좌번호는 하나은행 일구팔일일공 사구 이구사구구육입니다.,audio/dev_account_127.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_128,account,환불은 315-23-922681 계좌로 보내 드리겠습니다.,환불은 삼일오 이삼 구이이육팔일 계좌로 보내 드리겠습니다.,audio/dev_account_128.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_129,account,"받는 분 계좌는 우리은행 487174-11-736872, 예금주는 수빈입니다.","받는 분 계좌는 우리은행 사팔칠일칠사 일일 칠삼육팔칠이, 예금주는 수빈입니다.",audio/dev_account_129.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_130,account,토스뱅크 6724-633-080646로 입금해 주세요.,토스뱅크 육칠이사 육삼삼 공팔공육사육로 입금해 주세요.,audio/dev_account_130.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_131,account,환불은 593-9689-3826-39 계좌로 보내 드리겠습니다.,환불은 오구삼 구육팔구 삼팔이육 삼구 계좌로 보내 드리겠습니다.,audio/dev_account_131.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_132,account,계좌번호는 신한은행 807-55-785032입니다.,계좌번호는 신한은행 팔공칠 오오 칠팔오공삼이입니다.,audio/dev_account_132.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_133,account,환불은 088494-30-680014 계좌로 보내 드리겠습니다.,환불은 공팔팔사구사 삼공 육팔공공일사 계좌로 보내 드리겠습니다.,audio/dev_account_133.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_134,account,"받는 분 계좌는 국민은행 730-985424-90-617, 예금주는 서연입니다.","받는 분 계좌는 국민은행 칠삼공 구팔오사이사 구공 육일칠, 예금주는 서연입니다.",audio/dev_account_134.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_135,account,환불은 453-01-375862 계좌로 보내 드리겠습니다.,환불은 사오삼 공일 삼칠오팔육이 계좌로 보내 드리겠습니다.,audio/dev_account_135.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_136,account,"받는 분 계좌는 기업은행 3790-612-123337, 예금주는 지영입니다.","받는 분 계좌는 기업은행 삼칠구공 육일이 일이삼삼삼칠, 예금주는 지영입니다.",audio/dev_account_136.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_137,account,"받는 분 계좌는 하나은행 410-75-981195, 예금주는 서연입니다.","받는 분 계좌는 하나은행 사일공 칠오 구팔일일구오, 예금주는 서연입니다.",audio/dev_account_137.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_138,account,우리은행 649-033267-36-576로 입금해 주세요.,우리은행 육사구 공삼삼이육칠 삼육 오칠육로 입금해 주세요.,audio/dev_account_138.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_139,account,계좌번호는 토스뱅크 404-3526-2462-32입니다.,계좌번호는 토스뱅크 사공사 삼오이육 이사육이 삼이입니다.,audio/dev_account_139.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_140,account,계좌번호는 하나은행 728-1822-1561-62입니다.,계좌번호는 하나은행 칠이팔 일팔이이 일오육일 육이입니다.,audio/dev_account_140.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_141,account,"받는 분 계좌는 국민은행 4920-062-644991, 예금주는 준호입니다.","받는 분 계좌는 국민은행 사구이공 공육이 육사사구구일, 예금주는 준호입니다.",audio/dev_account_141.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_142,account,계좌번호는 신한은행 552-10-952412입니다.,계좌번호는 신한은행 오오이 일공 구오이사일이입니다.,audio/dev_account_142.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_143,account,환불은 420644-15-954865 계좌로 보내 드리겠습니다.,환불은 사이공육사사 일오 구오사팔육오 계좌로 보내 드리겠습니다.,audio/dev_account_143.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_144,account,하나은행 928-16-521673로 입금해 주세요.,하나은행 구이팔 일육 오이일육칠삼로 입금해 주세요.,audio/dev_account_144.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_145,account,계좌번호는 신한은행 981349-78-800388입니다.,계좌번호는 신한은행 구팔일삼사구 칠팔 팔공공삼팔팔입니다.,audio/dev_account_145.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_146,account,계좌번호는 하나은행 511842-59-019706입니다.,계좌번호는 하나은행 오일일팔사이 오구 공일구칠공육입니다.,audio/dev_account_146.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_147,account,환불은 314-0104-6244-97 계좌로 보내 드리겠습니다.,환불은 삼일사 공일공사 육이사사 구칠 계좌로 보내 드리겠습니다.,audio/dev_account_147.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_148,account,계좌번호는 농협 932-329789-91-582입니다.,계좌번호는 농협 구삼이 삼이구칠팔구 구일 오팔이입니다.,audio/dev_account_148.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_149,account,국민은행 525-11-975469로 입금해 주세요.,국민은행 오이오 일일 구칠오사육구로 입금해 주세요.,audio/dev_account_149.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_150,account,하나은행 571-719132-33-809로 입금해 주세요.,하나은행 오칠일 칠일구일삼이 삼삼 팔공구로 입금해 주세요.,audio/dev_account_150.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_151,account,환불은 4670-255-445547 계좌로 보내 드리겠습니다.,환불은 사육칠공 이오오 사사오오사칠 계좌로 보내 드리겠습니다.,audio/dev_account_151.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_152,account,"받는 분 계좌는 신한은행 818-096601-31-211, 예금주는 서연입니다.","받는 분 계좌는 신한은행 팔일팔 공구육육공일 삼일 이일일, 예금주는 서연입니다.",audio/dev_account_152.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_153,account,"받는 분 계좌는 농협 341-342876-72-105, 예금주는 도윤입니다.","받는 분 계좌는 농협 삼사일 삼사이팔칠육 칠이 일공오, 예금주는 도윤입니다.",audio/dev_account_153.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_154,account,계좌번호는 우리은행 528-21-273236입니다.,계좌번호는 우리은행 오이팔 이일 이칠삼이삼육입니다.,audio/dev_account_154.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_155,account,농협 760-81-330843로 입금해 주세요.,농협 칠육공 팔일 삼삼공팔사삼로 입금해 주세요.,audio/dev_account_155.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_156,account,환불은 793-459799-73-121 계좌로 보내 드리겠습니다.,환불은 칠구삼 사오구칠구구 칠삼 일이일 계좌로 보내 드리겠습니다.,audio/dev_account_156.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_157,account,계좌번호는 카카오뱅크 686-8244-4956-49입니다.,계좌번호는 카카오뱅크 육팔육 팔이사사 사구오육 사구입니다.,audio/dev_account_157.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_158,account,환불은 005-12-765521 계좌로 보내 드리겠습니다.,환불은 공공오 일이 칠육오오이일 계좌로 보내 드리겠습니다.,audio/dev_account_158.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_159,account,계좌번호는 국민은행 822008-61-277635입니다.,계좌번호는 국민은행 팔이이공공팔 육일 이칠칠육삼오입니다.,audio/dev_account_159.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_160,account,"받는 분 계좌는 농협 781-89-648612, 예금주는 서연입니다.","받는 분 계좌는 농협 칠팔일 팔구 육사팔육일이, 예금주는 서연입니다.",audio/dev_account_160.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_161,account,계좌번호는 하나은행 999-738289-12-454입니다.,계좌번호는 하나은행 구구구 칠삼팔이팔구 일이 사오사입니다.,audio/dev_account_161.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_162,account,계좌번호는 농협 809-238069-79-783입니다.,계좌번호는 농협 팔공구 이삼팔공육구 칠구 칠팔삼입니다.,audio/dev_account_162.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_163,account,"받는 분 계좌는 카카오뱅크 3537-244-421686, 예금주는 지영입니다.","받는 분 계좌는 카카오뱅크 삼오삼칠 이사사 사이일육팔육, 예금주는 지영입니다.",audio/dev_account_163.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_164,account,"받는 분 계좌는 기업은행 108-646161-19-280, 예금주는 하은입니다.","받는 분 계좌는 기업은행 일공팔 육사육일육일 일구 이팔공, 예금주는 하은입니다.",audio/dev_account_164.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_165,account,계좌번호는 토스뱅크 725-0376-0786-61입니다.,계좌번호는 토스뱅크 칠이오 공삼칠육 공칠팔육 육일입니다.,audio/dev_account_165.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_166,account,환불은 127895-35-531109 계좌로 보내 드리겠습니다.,환불은 일이칠팔구오 삼오 오삼일일공구 계좌로 보내 드리겠습니다.,audio/dev_account_166.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_167,account,환불은 235-9255-9060-91 계좌로 보내 드리겠습니다.,환불은 이삼오 구이오오 구공육공 구일 계좌로 보내 드리겠습니다.,audio/dev_account_167.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_168,account,"받는 분 계좌는 기업은행 085-7388-0081-25, 예금주는 현우입니다.","받는 분 계좌는 기업은행 공팔오 칠삼팔팔 공공팔일 이오, 예금주는 현우입니다.",audio/dev_account_168.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_169,account,토스뱅크 1724-769-868868로 입금해 주세요.,토스뱅크 일칠이사 칠육구 팔육팔팔육팔로 입금해 주세요.,audio/dev_account_169.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_170,account,계좌번호는 기업은행 140046-78-513804입니다.,계좌번호는 기업은행 일사공공사육 칠팔 오일삼팔공사입니다.,audio/dev_account_170.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_171,account,환불은 1397-625-997073 계좌로 보내 드리겠습니다.,환불은 일삼구칠 육이오 구구칠공칠삼 계좌로 보내 드리겠습니다.,audio/dev_account_171.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_172,account,카카오뱅크 8316-096-806477로 입금해 주세요.,카카오뱅크 팔삼일육 공구육 팔공육사칠칠로 입금해 주세요.,audio/dev_account_172.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_173,account,계좌번호는 토스뱅크 445-414676-74-355입니다.,계좌번호는 토스뱅크 사사오 사일사육칠육 칠사 삼오오입니다.,audio/dev_account_173.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_174,account,"받는 분 계좌는 우리은행 1244-342-599403, 예금주는 도윤입니다.","받는 분 계좌는 우리은행 일이사사 삼사이 오구구사공삼, 예금주는 도윤입니다.",audio/dev_account_174.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_175,account,"받는 분 계좌는 카카오뱅크 585271-52-911262, 예금주는 서연입니다.","받는 분 계좌는 카카오뱅크 오팔오이칠일 오이 구일일이육이, 예금주는 서연입니다.",audio/dev_account_175.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_176,account,"받는 분 계좌는 하나은행 0211-243-242790, 예금주는 도윤입니다.","받는 분 계좌는 하나은행 공이일일 이사삼 이사이칠구공, 예금주는 도윤입니다.",audio/dev_account_176.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_177,account,"받는 분 계좌는 신한은행 149298-36-239484, 예금주는 수빈입니다.","받는 분 계좌는 신한은행 일사구이구팔 삼육 이삼구사팔사, 예금주는 수빈입니다.",audio/dev_account_177.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_178,account,우리은행 8719-801-804142로 입금해 주세요.,우리은행 팔칠일구 팔공일 팔공사일사이로 입금해 주세요.,audio/dev_account_178.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_179,account,기업은행 2984-324-231706로 입금해 주세요.,기업은행 이구팔사 삼이사 이삼일칠공육로 입금해 주세요.,audio/dev_account_179.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_180,account,"받는 분 계좌는 신한은행 880965-82-364209, 예금주는 지영입니다.","받는 분 계좌는 신한은행 팔팔공구육오 팔이 삼육사이공구, 예금주는 지영입니다.",audio/dev_account_180.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_181,account,우리은행 067-408290-98-458로 입금해 주세요.,우리은행 공육칠 사공팔이구공 구팔 사오팔로 입금해 주세요.,audio/dev_account_181.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_182,account,카카오뱅크 897805-86-534456로 입금해 주세요.,카카오뱅크 팔구칠팔공오 팔육 오삼사사오육로 입금해 주세요.,audio/dev_account_182.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_183,account,"받는 분 계좌는 우리은행 731-389118-61-291, 예금주는 도윤입니다.","받는 분 계좌는 우리은행 칠삼일 삼팔구일일팔 육일 이구일, 예금주는 도윤입니다.",audio/dev_account_183.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_184,account,"받는 분 계좌는 토스뱅크 1114-760-147095, 예금주는 준호입니다.","받는 분 계좌는 토스뱅크 일일일사 칠육공 일사칠공구오, 예금주는 준호입니다.",audio/dev_account_184.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_185,account,우리은행 168999-91-776359로 입금해 주세요.,우리은행 일육팔구구구 구일 칠칠육삼오구로 입금해 주세요.,audio/dev_account_185.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_186,account,환불은 6544-607-257568 계좌로 보내 드리겠습니다.,환불은 육오사사 육공칠 이오칠오육팔 계좌로 보내 드리겠습니다.,audio/dev_account_186.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_187,account,환불은 834-02-968432 계좌로 보내 드리겠습니다.,환불은 팔삼사 공이 구육팔사삼이 계좌로 보내 드리겠습니다.,audio/dev_account_187.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_188,account,계좌번호는 카카오뱅크 370-5297-2211-55입니다.,계좌번호는 카카오뱅크 삼칠공 오이구칠 이이일일 오오입니다.,audio/dev_account_188.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_189,account,"받는 분 계좌는 신한은행 9237-305-050959, 예금주는 준호입니다.","받는 분 계좌는 신한은행 구이삼칠 삼공오 공오공구오구, 예금주는 준호입니다.",audio/dev_account_189.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_190,account,환불은 9741-268-156123 계좌로 보내 드리겠습니다.,환불은 구칠사일 이육팔 일오육일이삼 계좌로 보내 드리겠습니다.,audio/dev_account_190.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_191,account,"받는 분 계좌는 하나은행 506-9296-4752-54, 예금주는 현우입니다.","받는 분 계좌는 하나은행 오공육 구이구육 사칠오이 오사, 예금주는 현우입니다.",audio/dev_account_191.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_account_192,account,"받는 분 계좌는 신한은행 625-5139-7869-98, 예금주는 현우입니다.","받는 분 계좌는 신한은행 육이오 오일삼구 칠팔육구 구팔, 예금주는 현우입니다.",audio/dev_account_192.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_account_193,account,우리은행 505-62-680258로 입금해 주세요.,우리은행 오공오 육이 육팔공이오팔로 입금해 주세요.,audio/dev_account_193.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_account_194,account,환불은 463835-87-606967 계좌로 보내 드리겠습니다.,환불은 사육삼팔삼오 팔칠 육공육구육칠 계좌로 보내 드리겠습니다.,audio/dev_account_194.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_account_195,account,카카오뱅크 840-643441-78-253로 입금해 주세요.,카카오뱅크 팔사공 육사삼사사일 칠팔 이오삼로 입금해 주세요.,audio/dev_account_195.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_account_196,account,"받는 분 계좌는 신한은행 894-654845-43-741, 예금주는 현우입니다.","받는 분 계좌는 신한은행 팔구사 육오사팔사오 사삼 칠사일, 예금주는 현우입니다.",audio/dev_account_196.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_account_197,account,"받는 분 계좌는 우리은행 271-2115-6922-76, 예금주는 준호입니다.","받는 분 계좌는 우리은행 이칠일 이일일오 육구이이 칠육, 예금주는 준호입니다.",audio/dev_account_197.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_account_198,account,하나은행 153-8267-9024-47로 입금해 주세요.,하나은행 일오삼 팔이육칠 구공이사 사칠로 입금해 주세요.,audio/dev_account_198.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_account_199,account,우리은행 7654-040-901912로 입금해 주세요.,우리은행 칠육오사 공사공 구공일구일이로 입금해 주세요.,audio/dev_account_199.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_account_200,account,기업은행 246-12-852604로 입금해 주세요.,기업은행 이사육 일이 팔오이육공사로 입금해 주세요.,audio/dev_account_200.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_amount_001,amount,"이번 달 관리비는 26,000원이 나왔어요.",이번 달 관리비는 이만 육천 원이 나왔어요.,audio/dev_amount_001.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_amount_002,amount,"9,700,000,000원을 송금했어요.",구십칠억 원을 송금했어요.,audio/dev_amount_002.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_amount_003,amount,"총 금액은 61,600원입니다.",총 금액은 육만 천육백 원입니다.,audio/dev_amount_003.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_amount_004,amount,"월급에서 1,210,000,000원이 빠져나갔다.",월급에서 십이억 천만 원이 빠져나갔다.,audio/dev_amount_004.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_amount_005,amount,"총 금액은 7,541,000원입니다.",총 금액은 칠백오십사만 천 원입니다.,audio/dev_amount_005.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_amount_006,amount,"4,384,000원을 송금했어요.",사백삼십팔만 사천 원을 송금했어요.,audio/dev_amount_006.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_amount_007,amount,"결제하실 금액은 274,000원입니다.",결제하실 금액은 이십칠만 사천 원입니다.,audio/dev_amount_007.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_amount_008,amount,"총 금액은 4,972,000원입니다.",총 금액은 사백구십칠만 이천 원입니다.,audio/dev_amount_008.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_amount_009,amount,"결제하실 금액은 8,950,000,000원입니다.",결제하실 금액은 팔십구억 오천만 원입니다.,audio/dev_amount_009.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_amount_010,amount,"64,910,000원을 송금했어요.",육천사백구십일만 원을 송금했어요.,audio/dev_amount_010.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_amount_011,amount,"월급에서 43,500원이 빠져나갔다.",월급에서 사만 삼천오백 원이 빠져나갔다.,audio/dev_amount_011.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_amount_012,amount,"월급에서 89,600원이 빠져나갔다.",월급에서 팔만 구천육백 원이 빠져나갔다.,audio/dev_amount_012.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_amount_013,amount,"6,104,000원을 송금했어요.",육백십만 사천 원을 송금했어요.,audio/dev_amount_013.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_amount_014,amount,"총 금액은 7,192,000원입니다.",총 금액은 칠백십구만 이천 원입니다.,audio/dev_amount_014.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_amount_015,amount,"총 금액은 346,000원입니다.",총 금액은 삼십사만 육천 원입니다.,audio/dev_amount_015.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_amount_016,amount,"총 금액은 63,902,000원입니다.",총 금액은 육천삼백구십만 이천 원입니다.,audio/dev_amount_016.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_amount_017,amount,"29,813,000원을 송금했어요.",이천구백팔십일만 삼천 원을 송금했어요.,audio/dev_amount_017.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_amount_018,amount,"총 금액은 9,481,000원입니다.",총 금액은 구백사십팔만 천 원입니다.,audio/dev_amount_018.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_amount_019,amount,"이번 달 관리비는 1,500원이 나왔어요.",이번 달 관리비는 천오백 원이 나왔어요.,audio/dev_amount_019.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_amount_020,amount,"93,400원을 송금했어요.",구만 삼천사백 원을 송금했어요.,audio/dev_amount_020.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_amount_021,amount,"결제하실 금액은 201,000원입니다.",결제하실 금액은 이십만 천 원입니다.,audio/dev_amount_021.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_amount_022,amount,"8,059,000원을 송금했어요.",팔백오만 구천 원을 송금했어요.,audio/dev_amount_022.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_amount_023,amount,"6,811,000원을 송금했어요.",육백팔십일만 천 원을 송금했어요.,audio/dev_amount_023.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_amount_024,amount,"결제하실 금액은 1,353,000원입니다.",결제하실 금액은 백삼십오만 삼천 원입니다.,audio/dev_amount_024.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_amount_025,amount,"4,900원을 송금했어요.",사천구백 원을 송금했어요.,audio/dev_amount_025.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_amount_026,amount,"월급에서 6,860,000,000원이 빠져나갔다.",월급에서 육십팔억 육천만 원이 빠져나갔다.,audio/dev_amount_026.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_amount_027,amount,"이번 달 관리비는 11,100원이 나왔어요.",이번 달 관리비는 만 천백 원이 나왔어요.,audio/dev_amount_027.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_amount_028,amount,"결제하실 금액은 8,200,000,000원입니다.",결제하실 금액은 팔십이억 원입니다.,audio/dev_amount_028.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_amount_029,amount,"결제하실 금액은 26,500원입니다.",결제하실 금액은 이만 육천오백 원입니다.,audio/dev_amount_029.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_amount_030,amount,"이번 달 관리비는 3,429,000원이 나왔어요.",이번 달 관리비는 삼백사십이만 구천 원이 나왔어요.,audio/dev_amount_030.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_amount_031,amount,"총 금액은 4,470,000원입니다.",총 금액은 사백사십칠만 원입니다.,audio/dev_amount_031.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_amount_032,amount,"65,000원을 송금했어요.",육만 오천 원을 송금했어요.,audio/dev_amount_032.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_amount_033,amount,"이번 달 관리비는 70,764,000원이 나왔어요.",이번 달 관리비는 칠천칠십육만 사천 원이 나왔어요.,audio/dev_amount_033.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_amount_034,amount,"이번 달 관리비는 4,510,000,000원이 나왔어요.",이번 달 관리비는 사십오억 천만 원이 나왔어요.,audio/dev_amount_034.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_amount_035,amount,"월급에서 3,801,000원이 빠져나갔다.",월급에서 삼백팔십만 천 원이 빠져나갔다.,audio/dev_amount_035.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_amount_036,amount,"결제하실 금액은 6,444,000원입니다.",결제하실 금액은 육백사십사만 사천 원입니다.,audio/dev_amount_036.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_amount_037,amount,"8,324,000원을 송금했어요.",팔백삼십이만 사천 원을 송금했어요.,audio/dev_amount_037.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_amount_038,amount,"결제하실 금액은 5,160,000,000원입니다.",결제하실 금액은 오십일억 육천만 원입니다.,audio/dev_amount_038.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_amount_039,amount,"결제하실 금액은 873,000원입니다.",결제하실 금액은 팔십칠만 삼천 원입니다.,audio/dev_amount_039.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_amount_040,amount,"총 금액은 34,000원입니다.",총 금액은 삼만 사천 원입니다.,audio/dev_amount_040.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_amount_041,amount,"총 금액은 4,922,000원입니다.",총 금액은 사백구십이만 이천 원입니다.,audio/dev_amount_041.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_amount_042,amount,"월급에서 70,800원이 빠져나갔다.",월급에서 칠만 팔백 원이 빠져나갔다.,audio/dev_amount_042.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_amount_043,amount,"결제하실 금액은 74,200원입니다.",결제하실 금액은 칠만 사천이백 원입니다.,audio/dev_amount_043.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_amount_044,amount,"82,600원을 송금했어요.",팔만 이천육백 원을 송금했어요.,audio/dev_amount_044.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_amount_045,amount,"월급에서 93,500원이 빠져나갔다.",월급에서 구만 삼천오백 원이 빠져나갔다.,audio/dev_amount_045.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_amount_046,amount,"이번 달 관리비는 43,500원이 나왔어요.",이번 달 관리비는 사만 삼천오백 원이 나왔어요.,audio/dev_amount_046.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_amount_047,amount,"월급에서 3,630,000원이 빠져나갔다.",월급에서 삼백육십삼만 원이 빠져나갔다.,audio/dev_amount_047.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_amount_048,amount,"결제하실 금액은 2,140,000,000원입니다.",결제하실 금액은 이십일억 사천만 원입니다.,audio/dev_amount_048.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_amount_049,amount,"결제하실 금액은 9,490,000원입니다.",결제하실 금액은 구백사십구만 원입니다.,audio/dev_amount_049.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_amount_050,amount,"결제하실 금액은 43,400원입니다.",결제하실 금액은 사만 삼천사백 원입니다.,audio/dev_amount_050.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_datetime_001,datetime,회의는 오후 3시 25분에 시작합니다.,회의는 오후 세 시 이십오 분에 시작합니다.,audio/dev_datetime_001.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_datetime_002,datetime,예약 시간은 오전 7시 35분입니다.,예약 시간은 오전 일곱 시 삼십오 분입니다.,audio/dev_datetime_002.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_datetime_003,datetime,2015년 5월 9일에 만나요.,이천십오 년 오 월 구 일에 만나요.,audio/dev_datetime_003.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_datetime_004,datetime,회의는 오후 12시 55분에 시작합니다.,회의는 오후 열두 시 오십오 분에 시작합니다.,audio/dev_datetime_004.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_datetime_005,datetime,회의는 오후 10시 5분에 시작합니다.,회의는 오후 열 시 오 분에 시작합니다.,audio/dev_datetime_005.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_datetime_006,datetime,회의는 오후 3시 20분에 시작합니다.,회의는 오후 세 시 이십 분에 시작합니다.,audio/dev_datetime_006.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_datetime_007,datetime,기차는 오전 1시 10분에 출발해요.,기차는 오전 한 시 십 분에 출발해요.,audio/dev_datetime_007.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_datetime_008,datetime,저는 2008년 6월 2일에 태어났어요.,저는 이천팔 년 유월 이 일에 태어났어요.,audio/dev_datetime_008.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_datetime_009,datetime,회의는 오전 5시 35분에 시작합니다.,회의는 오전 다섯 시 삼십오 분에 시작합니다.,audio/dev_datetime_009.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_datetime_010,datetime,계약 만료일은 2030년 3월 1일입니다.,계약 만료일은 이천삼십 년 삼 월 일 일입니다.,audio/dev_datetime_010.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_datetime_011,datetime,기차는 오후 8시 20분에 출발해요.,기차는 오후 여덟 시 이십 분에 출발해요.,audio/dev_datetime_011.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_datetime_012,datetime,계약 만료일은 2016년 11월 8일입니다.,계약 만료일은 이천십육 년 십일 월 팔 일입니다.,audio/dev_datetime_012.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_datetime_013,datetime,예약 시간은 오전 4시 10분입니다.,예약 시간은 오전 네 시 십 분입니다.,audio/dev_datetime_013.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_datetime_014,datetime,기차는 오전 6시 7분에 출발해요.,기차는 오전 여섯 시 칠 분에 출발해요.,audio/dev_datetime_014.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_datetime_015,datetime,2029년 5월 8일에 만나요.,이천이십구 년 오 월 팔 일에 만나요.,audio/dev_datetime_015.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_datetime_016,datetime,계약 만료일은 2026년 5월 7일입니다.,계약 만료일은 이천이십육 년 오 월 칠 일입니다.,audio/dev_datetime_016.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_datetime_017,datetime,저는 2020년 7월 6일에 태어났어요.,저는 이천이십 년 칠 월 육 일에 태어났어요.,audio/dev_datetime_017.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_datetime_018,datetime,예약 시간은 오후 8시 25분입니다.,예약 시간은 오후 여덟 시 이십오 분입니다.,audio/dev_datetime_018.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_datetime_019,datetime,예약 시간은 오전 5시 13분입니다.,예약 시간은 오전 다섯 시 십삼 분입니다.,audio/dev_datetime_019.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_datetime_020,datetime,계약 만료일은 2006년 3월 26일입니다.,계약 만료일은 이천육 년 삼 월 이십육 일입니다.,audio/dev_datetime_020.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_datetime_021,datetime,2004년 10월 5일에 만나요.,이천사 년 시월 오 일에 만나요.,audio/dev_datetime_021.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_datetime_022,datetime,기차는 오전 4시 35분에 출발해요.,기차는 오전 네 시 삼십오 분에 출발해요.,audio/dev_datetime_022.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_datetime_023,datetime,2003년 2월 13일에 만나요.,이천삼 년 이 월 십삼 일에 만나요.,audio/dev_datetime_023.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_datetime_024,datetime,회의는 오후 9시 10분에 시작합니다.,회의는 오후 아홉 시 십 분에 시작합니다.,audio/dev_datetime_024.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_datetime_025,datetime,저는 2004년 7월 19일에 태어났어요.,저는 이천사 년 칠 월 십구 일에 태어났어요.,audio/dev_datetime_025.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_datetime_026,datetime,예약 시간은 오후 11시 13분입니다.,예약 시간은 오후 열한 시 십삼 분입니다.,audio/dev_datetime_026.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_datetime_027,datetime,저는 2018년 7월 3일에 태어났어요.,저는 이천십팔 년 칠 월 삼 일에 태어났어요.,audio/dev_datetime_027.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_datetime_028,datetime,저는 2011년 5월 14일에 태어났어요.,저는 이천십일 년 오 월 십사 일에 태어났어요.,audio/dev_datetime_028.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_datetime_029,datetime,계약 만료일은 2023년 8월 14일입니다.,계약 만료일은 이천이십삼 년 팔 월 십사 일입니다.,audio/dev_datetime_029.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_datetime_030,datetime,저는 1995년 7월 11일에 태어났어요.,저는 천구백구십오 년 칠 월 십일 일에 태어났어요.,audio/dev_datetime_030.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_datetime_031,datetime,예약 시간은 오후 7시 45분입니다.,예약 시간은 오후 일곱 시 사십오 분입니다.,audio/dev_datetime_031.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_datetime_032,datetime,1993년 1월 26일에 만나요.,천구백구십삼 년 일 월 이십육 일에 만나요.,audio/dev_datetime_032.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_datetime_033,datetime,저는 1995년 11월 1일에 태어났어요.,저는 천구백구십오 년 십일 월 일 일에 태어났어요.,audio/dev_datetime_033.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_datetime_034,datetime,계약 만료일은 2017년 8월 18일입니다.,계약 만료일은 이천십칠 년 팔 월 십팔 일입니다.,audio/dev_datetime_034.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_datetime_035,datetime,1993년 3월 3일에 만나요.,천구백구십삼 년 삼 월 삼 일에 만나요.,audio/dev_datetime_035.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_datetime_036,datetime,계약 만료일은 1996년 9월 14일입니다.,계약 만료일은 천구백구십육 년 구 월 십사 일입니다.,audio/dev_datetime_036.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_datetime_037,datetime,기차는 오후 10시 45분에 출발해요.,기차는 오후 열 시 사십오 분에 출발해요.,audio/dev_datetime_037.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_datetime_038,datetime,기차는 오전 7시 5분에 출발해요.,기차는 오전 일곱 시 오 분에 출발해요.,audio/dev_datetime_038.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_datetime_039,datetime,예약 시간은 오후 1시 50분입니다.,예약 시간은 오후 한 시 오십 분입니다.,audio/dev_datetime_039.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_datetime_040,datetime,예약 시간은 오전 8시 7분입니다.,예약 시간은 오전 여덟 시 칠 분입니다.,audio/dev_datetime_040.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_datetime_041,datetime,회의는 오전 12시 20분에 시작합니다.,회의는 오전 열두 시 이십 분에 시작합니다.,audio/dev_datetime_041.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_datetime_042,datetime,회의는 오전 2시 25분에 시작합니다.,회의는 오전 두 시 이십오 분에 시작합니다.,audio/dev_datetime_042.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_datetime_043,datetime,기차는 오전 1시 40분에 출발해요.,기차는 오전 한 시 사십 분에 출발해요.,audio/dev_datetime_043.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_datetime_044,datetime,저는 2028년 1월 13일에 태어났어요.,저는 이천이십팔 년 일 월 십삼 일에 태어났어요.,audio/dev_datetime_044.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_datetime_045,datetime,예약 시간은 오후 7시 30분입니다.,예약 시간은 오후 일곱 시 삼십 분입니다.,audio/dev_datetime_045.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_datetime_046,datetime,저는 2024년 4월 3일에 태어났어요.,저는 이천이십사 년 사 월 삼 일에 태어났어요.,audio/dev_datetime_046.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_datetime_047,datetime,회의는 오전 11시 25분에 시작합니다.,회의는 오전 열한 시 이십오 분에 시작합니다.,audio/dev_datetime_047.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_datetime_048,datetime,예약 시간은 오전 11시 7분입니다.,예약 시간은 오전 열한 시 칠 분입니다.,audio/dev_datetime_048.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_datetime_049,datetime,회의는 오후 11시 13분에 시작합니다.,회의는 오후 열한 시 십삼 분에 시작합니다.,audio/dev_datetime_049.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_datetime_050,datetime,기차는 오전 3시 35분에 출발해요.,기차는 오전 세 시 삼십오 분에 출발해요.,audio/dev_datetime_050.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_native_001,native,벌써 6번이나 말했잖아.,벌써 여섯 번이나 말했잖아.,audio/dev_native_001.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_native_002,native,제 동생은 57살이에요.,제 동생은 쉰일곱 살이에요.,audio/dev_native_002.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_native_003,native,사과 28개를 샀어요.,사과 스물여덟 개를 샀어요.,audio/dev_native_003.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_native_004,native,벌써 20번이나 말했잖아.,벌써 스무 번이나 말했잖아.,audio/dev_native_004.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_native_005,native,제 동생은 83살이에요.,제 동생은 여든세 살이에요.,audio/dev_native_005.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_native_006,native,손님 19명 예약할게요.,손님 열아홉 명 예약할게요.,audio/dev_native_006.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_native_007,native,우산 18개를 샀어요.,우산 열여덟 개를 샀어요.,audio/dev_native_007.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_native_008,native,제 동생은 77살이에요.,제 동생은 일흔일곱 살이에요.,audio/dev_native_008.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_native_009,native,제 동생은 7살이에요.,제 동생은 일곱 살이에요.,audio/dev_native_009.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_native_010,native,할머니는 올해 63살이 되셨어요.,할머니는 올해 예순세 살이 되셨어요.,audio/dev_native_010.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_native_011,native,상자 17개 주세요.,상자 열일곱 개 주세요.,audio/dev_native_011.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_native_012,native,사과 17개 주세요.,사과 열일곱 개 주세요.,audio/dev_native_012.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_native_013,native,커피 17개를 샀어요.,커피 열일곱 개를 샀어요.,audio/dev_native_013.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_native_014,native,학생 48명이 참석했습니다.,학생 마흔여덟 명이 참석했습니다.,audio/dev_native_014.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_native_015,native,공책 23개를 샀어요.,공책 스물세 개를 샀어요.,audio/dev_native_015.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_native_016,native,상자 20개 주세요.,상자 스무 개 주세요.,audio/dev_native_016.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_native_017,native,사과 5개를 샀어요.,사과 다섯 개를 샀어요.,audio/dev_native_017.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_native_018,native,할머니는 올해 25살이 되셨어요.,할머니는 올해 스물다섯 살이 되셨어요.,audio/dev_native_018.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_native_019,native,상자 12개 주세요.,상자 열두 개 주세요.,audio/dev_native_019.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_native_020,native,커피 25개 주세요.,커피 스물다섯 개 주세요.,audio/dev_native_020.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_native_021,native,손님 22명 예약할게요.,손님 스물두 명 예약할게요.,audio/dev_native_021.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_native_022,native,의자 21개를 샀어요.,의자 스물한 개를 샀어요.,audio/dev_native_022.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_native_023,native,의자 5개를 샀어요.,의자 다섯 개를 샀어요.,audio/dev_native_023.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_native_024,native,벌써 9번이나 말했잖아.,벌써 아홉 번이나 말했잖아.,audio/dev_native_024.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_native_025,native,제 동생은 84살이에요.,제 동생은 여든네 살이에요.,audio/dev_native_025.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_native_026,native,학생 35명이 참석했습니다.,학생 서른다섯 명이 참석했습니다.,audio/dev_native_026.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_native_027,native,학생 46명이 참석했습니다.,학생 마흔여섯 명이 참석했습니다.,audio/dev_native_027.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_native_028,native,제 동생은 89살이에요.,제 동생은 여든아홉 살이에요.,audio/dev_native_028.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_native_029,native,볼펜 3개 주세요.,볼펜 세 개 주세요.,audio/dev_native_029.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_native_030,native,할머니는 올해 76살이 되셨어요.,할머니는 올해 일흔여섯 살이 되셨어요.,audio/dev_native_030.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_native_031,native,벌써 19번이나 말했잖아.,벌써 열아홉 번이나 말했잖아.,audio/dev_native_031.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_native_032,native,사과 5개 주세요.,사과 다섯 개 주세요.,audio/dev_native_032.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_native_033,native,학생 11명이 참석했습니다.,학생 열한 명이 참석했습니다.,audio/dev_native_033.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_native_034,native,제 동생은 76살이에요.,제 동생은 일흔여섯 살이에요.,audio/dev_native_034.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_native_035,native,빵 26개를 샀어요.,빵 스물여섯 개를 샀어요.,audio/dev_native_035.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_native_036,native,손님 13명 예약할게요.,손님 열세 명 예약할게요.,audio/dev_native_036.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_native_037,native,우산 11개를 샀어요.,우산 열한 개를 샀어요.,audio/dev_native_037.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_native_038,native,손님 42명 예약할게요.,손님 마흔두 명 예약할게요.,audio/dev_native_038.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_native_039,native,의자 27개 주세요.,의자 스물일곱 개 주세요.,audio/dev_native_039.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_native_040,native,빵 16개를 샀어요.,빵 열여섯 개를 샀어요.,audio/dev_native_040.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_native_041,native,빵 16개 주세요.,빵 열여섯 개 주세요.,audio/dev_native_041.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%
+dev_native_042,native,제 동생은 34살이에요.,제 동생은 서른네 살이에요.,audio/dev_native_042.flac,edge-tts,ko-KR-InJoonNeural,+0%
+dev_native_043,native,우산 27개를 샀어요.,우산 스물일곱 개를 샀어요.,audio/dev_native_043.flac,edge-tts,ko-KR-SunHiNeural,+0%
+dev_native_044,native,할머니는 올해 73살이 되셨어요.,할머니는 올해 일흔세 살이 되셨어요.,audio/dev_native_044.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+15%
+dev_native_045,native,학생 44명이 참석했습니다.,학생 마흔네 명이 참석했습니다.,audio/dev_native_045.flac,edge-tts,ko-KR-InJoonNeural,+15%
+dev_native_046,native,학생 2명이 참석했습니다.,학생 두 명이 참석했습니다.,audio/dev_native_046.flac,edge-tts,ko-KR-SunHiNeural,+15%
+dev_native_047,native,제 동생은 42살이에요.,제 동생은 마흔두 살이에요.,audio/dev_native_047.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,-10%
+dev_native_048,native,하루에 12번 약을 먹어요.,하루에 열두 번 약을 먹어요.,audio/dev_native_048.flac,edge-tts,ko-KR-InJoonNeural,-10%
+dev_native_049,native,하루에 3번 약을 먹어요.,하루에 세 번 약을 먹어요.,audio/dev_native_049.flac,edge-tts,ko-KR-SunHiNeural,-10%
+dev_native_050,native,사과 18개를 샀어요.,사과 열여덟 개를 샀어요.,audio/dev_native_050.flac,edge-tts,ko-KR-HyunsuMultilingualNeural,+0%

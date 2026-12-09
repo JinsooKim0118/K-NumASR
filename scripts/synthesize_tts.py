@@ -29,48 +29,15 @@ async def _edge_one(text, voice, rate, mp3_path, pitch="+0Hz"):
 
 
 def mp3_to_16k(mp3_path):
-    with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3_path, "-ac", "1", "-ar", "16000", tmp.name], check=True)
-        audio, _ = sf.read(tmp.name, dtype="float32")
+    wav = os.path.splitext(mp3_path)[0] + ".16k.wav"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3_path, "-ac", "1", "-ar", "16000", wav], check=True)
+    audio, _ = sf.read(wav, dtype="float32")
+    os.remove(wav)
     return audio
 
 
-def synth_edge(rows, out_dir):
-    voices = asyncio.run(_edge_voices())
-    if not voices:
-        raise RuntimeError("no ko-KR voices")
-    print("edge-tts voices:", voices)
-    for i, r in enumerate(rows):
-        voice = voices[i % len(voices)]
-        rate = RATES[(i // len(voices)) % len(RATES)]
-        rel = os.path.join("audio", r["id"] + ".flac")
-        with tempfile.NamedTemporaryFile(suffix=".mp3") as tmp:
-            for attempt in range(3):
-                try:
-                    asyncio.run(_edge_one(r["spoken"], voice, rate, tmp.name))
-                    break
-                except Exception:
-                    if attempt == 2:
-                        raise
-            audio = mp3_to_16k(tmp.name)
-        sf.write(os.path.join(out_dir, rel), audio, 16000, format="FLAC")
-        r.update({"audio": rel, "tts": "edge-tts", "voice": voice, "rate": rate})
-        if (i + 1) % 50 == 0:
-            print(f"{i + 1}/{len(rows)}")
-
-
-def synth_edge_train(rows, out_dir, concurrency=8):
-    """Training audio: multilingual voices, other speeds and pitches, several requests at once."""
-    voices = asyncio.run(_edge_voices("multi"))
-    if not voices:
-        raise RuntimeError("no multilingual voices")
-    print("edge-tts training voices:", voices)
-    plan = []
-    for i, r in enumerate(rows):
-        voice = voices[i % len(voices)]
-        rate = TRAIN_RATES[(i // len(voices)) % len(TRAIN_RATES)]
-        pitch = TRAIN_PITCHES[(i // (len(voices) * len(TRAIN_RATES))) % len(TRAIN_PITCHES)]
-        plan.append((r, voice, rate, pitch))
+def _synth_plan(plan, out_dir, concurrency, drop_failures):
+    """plan: (row, voice, rate, pitch) per utterance. Requests run concurrently; audio goes to out_dir/audio."""
     tmp_dir = tempfile.mkdtemp()
 
     async def run_all():
@@ -87,10 +54,12 @@ def synth_edge_train(rows, out_dir, concurrency=8):
                         break
                     except Exception:
                         if attempt == 3:
-                            return None
+                            if drop_failures:
+                                return None
+                            raise
                         await asyncio.sleep(2 * (attempt + 1))
             done += 1
-            if done % 200 == 0:
+            if done % 50 == 0:
                 print(f"  tts {done}/{len(plan)}")
             return mp3
 
@@ -101,11 +70,38 @@ def synth_edge_train(rows, out_dir, concurrency=8):
     for (r, voice, rate, pitch), mp3 in zip(plan, mp3s):
         if mp3 is None:
             continue
-        rel = os.path.join("audio", r["id"] + ".flac")
+        rel = "audio/" + r["id"] + ".flac"
         sf.write(os.path.join(out_dir, rel), mp3_to_16k(mp3), 16000, format="FLAC")
         os.remove(mp3)
-        r.update({"audio": rel, "tts": "edge-tts", "voice": voice, "rate": f"{rate} {pitch}"})
+        r.update({"audio": rel, "tts": "edge-tts", "voice": voice, "rate": rate if pitch == "+0Hz" else f"{rate} {pitch}"})
         kept.append(r)
+    os.rmdir(tmp_dir)
+    return kept
+
+
+def synth_edge(rows, out_dir, concurrency=1):
+    """Evaluation-style audio (evaluation and dev sets): ko-KR voices and RATES, assigned by row order."""
+    voices = asyncio.run(_edge_voices())
+    if not voices:
+        raise RuntimeError("no ko-KR voices")
+    print("edge-tts voices:", voices)
+    plan = [(r, voices[i % len(voices)], RATES[(i // len(voices)) % len(RATES)], "+0Hz") for i, r in enumerate(rows)]
+    return _synth_plan(plan, out_dir, concurrency, drop_failures=False)
+
+
+def synth_edge_train(rows, out_dir, concurrency=8):
+    """Training audio: multilingual voices, other speeds and pitches, several requests at once."""
+    voices = asyncio.run(_edge_voices("multi"))
+    if not voices:
+        raise RuntimeError("no multilingual voices")
+    print("edge-tts training voices:", voices)
+    plan = []
+    for i, r in enumerate(rows):
+        voice = voices[i % len(voices)]
+        rate = TRAIN_RATES[(i // len(voices)) % len(TRAIN_RATES)]
+        pitch = TRAIN_PITCHES[(i // (len(voices) * len(TRAIN_RATES))) % len(TRAIN_PITCHES)]
+        plan.append((r, voice, rate, pitch))
+    kept = _synth_plan(plan, out_dir, concurrency, drop_failures=True)
     print(f"synthesized {len(kept)}/{len(rows)} (failed requests are dropped)")
     return kept
 
@@ -125,7 +121,7 @@ def synth_mms(rows, out_dir):
         with torch.no_grad():
             wav = model(**tok(text, return_tensors="pt")).waveform[0].numpy()
         wav = librosa.resample(wav.astype(np.float32), orig_sr=model.config.sampling_rate, target_sr=16000)
-        rel = os.path.join("audio", r["id"] + ".flac")
+        rel = "audio/" + r["id"] + ".flac"
         sf.write(os.path.join(out_dir, rel), wav, 16000, format="FLAC")
         r.update({"audio": rel, "tts": "mms-tts-kor", "voice": "mms", "rate": "+0%"})
 
@@ -146,7 +142,7 @@ def main():
         rows = synth_edge_train(rows, out_dir, args.concurrency)
     elif args.backend == "edge":
         try:
-            synth_edge(rows, out_dir)
+            rows = synth_edge(rows, out_dir, args.concurrency)
         except Exception as e:
             print(f"edge-tts failed ({e}); falling back to MMS-TTS")
             synth_mms(rows, out_dir)

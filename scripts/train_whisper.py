@@ -20,7 +20,9 @@ import soundfile as sf
 import torch
 from torch.utils.data import DataLoader, Dataset
 
-EVAL_META = ["data/synthetic/metadata.csv", "data/fleurs_num/metadata.csv", "data/recorded/sentences.csv"]
+# Evaluation sets and the dev set: none of their utterances or sentences may be trained on.
+EVAL_META = ["data/synthetic/metadata.csv", "data/fleurs_num/metadata.csv", "data/recorded/sentences.csv",
+             "dev_data/synthetic/metadata.csv"]
 
 
 def load_rows(meta_paths):

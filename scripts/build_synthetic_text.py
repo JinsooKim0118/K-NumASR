@@ -127,29 +127,51 @@ def make_native(rng):
 MAKERS = {"phone": make_phone, "account": make_account, "amount": make_amount, "datetime": make_datetime, "native": make_native}
 
 
+def read_texts(paths):
+    texts = set()
+    for p in paths:
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                texts.update(r["text"] for r in csv.DictReader(f))
+    return texts
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="data/synthetic/metadata.csv")
     ap.add_argument("--per_category", type=int, default=60)
+    ap.add_argument("--counts", default="", help="per-category overrides, e.g. phone=200,account=200")
     ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--id_prefix", default="", help="e.g. dev_ so that ids never collide with the evaluation set")
+    ap.add_argument("--exclude_meta", nargs="*", default=[], help="sentences in these files are skipped")
     args = ap.parse_args()
+    if args.seed == 2026 and os.path.normpath(args.out) != os.path.normpath("data/synthetic/metadata.csv"):
+        raise SystemExit("seed 2026 generates the evaluation sentences; use another seed for other sets")
+    counts = {c: args.per_category for c in MAKERS}
+    for kv in filter(None, args.counts.split(",")):
+        c, n = kv.split("=")
+        if c not in MAKERS:
+            raise SystemExit(f"unknown category {c}")
+        counts[c] = int(n)
+    excluded = read_texts(args.exclude_meta)
     rng = random.Random(args.seed)
-    rows, seen = [], set()
+    rows, seen, skipped = [], set(excluded), 0
     for cat, fn in MAKERS.items():
         k = 0
-        while k < args.per_category:
+        while k < counts[cat]:
             w, s = fn(rng)
             if w in seen:
+                skipped += w in excluded
                 continue
             seen.add(w)
             k += 1
-            rows.append({"id": f"{cat}_{k:03d}", "category": cat, "text": w, "spoken": s})
+            rows.append({"id": f"{args.id_prefix}{cat}_{k:03d}", "category": cat, "text": w, "spoken": s})
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     with open(args.out, "w", newline="", encoding="utf-8") as f:
         wr = csv.DictWriter(f, fieldnames=["id", "category", "text", "spoken"])
         wr.writeheader()
         wr.writerows(rows)
-    print(f"wrote {len(rows)} rows to {args.out}")
+    print(f"wrote {len(rows)} rows to {args.out} ({skipped} excluded sentences skipped)")
 
 
 if __name__ == "__main__":

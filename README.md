@@ -25,6 +25,7 @@ K-NumASR/
 │   ├── analyze_errors.py         전화번호·계좌번호 오류를 종류·위치별로 분류 (dev 세트용)
 │   └── evaluate.py               지표 계산 및 리더보드 생성
 ├── notebooks/K_NumASR_Colab.ipynb   전체 파이프라인을 한 번에 실행하는 Colab 노트북
+├── notebooks/K_NumASR_NumFT_dev.ipynb, K_NumASR_NumFTv2.ipynb   NumFT 학습과 dev 분석만 하는 Colab 노트북
 ├── data/
 │   ├── synthetic/   K-Num 합성 세트 (metadata.csv + numbers.jsonl + audio/*.flac)
 │   ├── fleurs_num/  FLEURS-ko 숫자 부분집합 (metadata.csv + numbers.jsonl + numbers_overrides.json + audio/*.flac)
@@ -143,7 +144,21 @@ dev 세트 결과 (`results_dev/leaderboard.md`, NEM %):
 
 - **줄어든 오류:** 숫자 묶음 경계에서 자리가 빠지는 오류와 `일`/`이` 혼동은 거의 사라졌습니다.
 - **남은 오류:** 절반 이상이 같은 숫자가 연달아 나오는 자리입니다. 숫자를 하나 덜 쓰거나(`9227` → `927`, `5422` → `542`) 더 씁니다(`692692` → `6922692`).
-- **다음 학습 데이터:** 같은 숫자가 반복되는 번호와 긴 계좌번호를 더 넣는 것이 다음 학습 데이터의 후보입니다.
+- **같은 숫자 쌍이 여럿인 번호:** 같은 숫자 쌍이 2개 이상 든 번호에서 가장 많이 틀립니다. turbo+NumFT의 dev NEM은 계좌번호 78.4%(51 발화), 전화번호 90.0%(30 발화)입니다. 쌍이 0~1개인 번호는 각각 92~95%, 97~98%입니다. v1 학습 데이터에서는 이런 번호가 계좌번호의 25%, 전화번호의 16%로 자연스러운 비율 그대로였습니다.
+
+#### NumFT v2 (dev 분석으로 바꾼 학습 데이터)
+
+`build_train_text.py --v2 --seed 8`은 위 dev 분석만 근거로 학습 문장을 바꿉니다. 평가 세트의 오답은 보지 않았습니다. 학습 설정은 v1과 같습니다.
+
+| | v1 | v2 |
+|---|---|---|
+| 전화번호 / 계좌번호 문장 | 600 / 600 | 1,200 / 1,500 |
+| 금액 / 날짜·시간 / 고유어 수량 | 각 600 | 각 600 (그대로) |
+| 같은 숫자 쌍이 2개 이상인 번호 | 전화 16%, 계좌 25% | 전화 48%, 계좌 60% (번호의 절반은 앞 숫자를 0.35 확률로 반복) |
+| 번호 앞뒤 문장 틀 | 전화 6, 계좌 5 | 전화 14, 계좌 12 (평가·dev 문장 틀과 겹치지 않음) |
+
+- **Colab 노트북:** `notebooks/K_NumASR_NumFTv2.ipynb`가 v2 데이터를 만들어 `+NumFTv2` 모델을 학습하고, dev 세트에서 v1과 비교합니다.
+- **평가 세트:** dev에서 v1보다 나을 때만 한 번 돌립니다.
 
 ```bash
 python scripts/run_asr.py --model checkpoints/whisper-large-v3-turbo+NumFT --system whisper-large-v3-turbo+NumFT     --meta dev_data/synthetic/metadata.csv --out_dir predictions_dev

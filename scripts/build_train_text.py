@@ -3,6 +3,11 @@
 The evaluation set (build_synthetic_text.py, seed 2026) must never be trained on. This script
 uses its own carrier sentences, names, items and wider value ranges, a different seed, and
 drops any sentence whose written form also appears in the evaluation metadata.
+
+--v2 builds the second training set. Its changes come from the dev set error analysis
+(results_dev/errors_*.md), not from the evaluation set: more phone and account numbers,
+half of them with extra repeated digits (dev NEM was lowest for numbers with two or more
+repeated pairs), and more carrier sentences around the number.
 """
 import argparse
 import csv
@@ -23,6 +28,47 @@ def rand_digits(rng, k):
     return "".join(str(rng.randint(0, 9)) for _ in range(k))
 
 
+# v2 settings. REPEAT_FRAC of phone/account numbers repeat the previous digit with
+# probability REPEAT_P (instead of the natural 0.1), giving more numbers like 2255 or 9227.
+V2 = {"on": False}
+REPEAT_FRAC, REPEAT_P = 0.5, 0.35
+
+
+def number_groups(rng, layout):
+    """Random digit groups; with --v2, some numbers get extra repeated digits."""
+    if not V2["on"] or rng.random() >= REPEAT_FRAC:
+        return [rand_digits(rng, k) for k in layout]
+    groups = []
+    for k in layout:
+        g = str(rng.randint(0, 9))
+        while len(g) < k:
+            g += g[-1] if rng.random() < REPEAT_P else str(rng.randint(0, 9))
+        groups.append(g)
+    return groups
+
+
+PHONE_V2 = [
+    ("{w} 맞으시죠?", "{s} 맞으시죠?"),
+    ("제 번호 {w} 저장해 두세요.", "제 번호 {s} 저장해 두세요."),
+    ("번호가 바뀌었어요. 이제 {w}입니다.", "번호가 바뀌었어요. 이제 {s}입니다."),
+    ("{w}, 이 번호로 회신 부탁드립니다.", "{s}, 이 번호로 회신 부탁드립니다."),
+    ("{w} 말고 다른 번호는 없나요?", "{s} 말고 다른 번호는 없나요?"),
+    ("{w}에서 부재중 전화가 와 있어요.", "{s}에서 부재중 전화가 와 있어요."),
+    ("{n} 님 집 전화는 {w}이고, 휴대폰은 없어요.", "{n} 님 집 전화는 {s}이고, 휴대폰은 없어요."),
+    ("방금 불러 드린 번호는 {w}입니다. 다시 한번 확인해 주세요.", "방금 불러 드린 번호는 {s}입니다. 다시 한번 확인해 주세요."),
+]
+
+ACCOUNT_V2 = [
+    ("{b} {w} 계좌로 이체했어요.", "{b} {s} 계좌로 이체했어요."),
+    ("월급은 {b} {w}로 들어와요.", "월급은 {b} {s}로 들어와요."),
+    ("{w} 계좌 예금주가 {n} 님 맞으세요?", "{s} 계좌 예금주가 {n} 님 맞으세요?"),
+    ("관리비는 {b} {w}에 넣어 주세요.", "관리비는 {b} {s}에 넣어 주세요."),
+    ("{b} {w}, 이 계좌로 부탁드려요.", "{b} {s}, 이 계좌로 부탁드려요."),
+    ("가상계좌 {b} {w} 확인 부탁드립니다.", "가상계좌 {b} {s} 확인 부탁드립니다."),
+    ("{n} 님 계좌는 {w}이고 은행은 {b}입니다.", "{n} 님 계좌는 {s}이고 은행은 {b}입니다."),
+]
+
+
 def digit_read_var(rng, s):
     # People read 0 as 공 or 영 when giving numbers digit by digit.
     zero = "영" if rng.random() < 0.2 else "공"
@@ -32,15 +78,15 @@ def digit_read_var(rng, s):
 def make_phone(rng):
     kind = rng.choice(["mobile", "mobile", "mobile", "seoul", "region", "rep", "internet"])
     if kind == "mobile":
-        groups = ["010", rand_digits(rng, 4), rand_digits(rng, 4)]
+        groups = ["010"] + number_groups(rng, [4, 4])
     elif kind == "seoul":
-        groups = ["02", rand_digits(rng, rng.choice([3, 4])), rand_digits(rng, 4)]
+        groups = ["02"] + number_groups(rng, [rng.choice([3, 4]), 4])
     elif kind == "region":
-        groups = [rng.choice(["033", "041", "042", "043", "052", "054", "055", "061", "063"]), rand_digits(rng, 3), rand_digits(rng, 4)]
+        groups = [rng.choice(["033", "041", "042", "043", "052", "054", "055", "061", "063"])] + number_groups(rng, [3, 4])
     elif kind == "rep":
-        groups = [rng.choice(["1600", "1666", "1899", "1522", "1670"]), rand_digits(rng, 4)]
+        groups = [rng.choice(["1600", "1666", "1899", "1522", "1670"])] + number_groups(rng, [4])
     else:
-        groups = ["070", rand_digits(rng, 4), rand_digits(rng, 4)]
+        groups = ["070"] + number_groups(rng, [4, 4])
     written = "-".join(groups)
     spoken = " ".join(digit_read_var(rng, g) for g in groups)
     templates = [
@@ -51,6 +97,8 @@ def make_phone(rng):
         ("혹시 {w} 번호 맞으신가요?", "혹시 {s} 번호 맞으신가요?"),
         ("예약 확인은 {w}로 전화하시면 됩니다.", "예약 확인은 {s}로 전화하시면 됩니다."),
     ]
+    if V2["on"]:
+        templates = templates + PHONE_V2
     tw, ts = rng.choice(templates)
     n = rng.choice(NAMES)
     return tw.format(w=written, n=n), ts.format(s=spoken, n=n)
@@ -58,7 +106,7 @@ def make_phone(rng):
 
 def make_account(rng):
     layout = rng.choice([[3, 2, 6], [4, 3, 6], [3, 6, 2, 3], [6, 2, 6], [3, 4, 4, 2], [3, 3, 6], [4, 4, 4]])
-    groups = [rand_digits(rng, k) for k in layout]
+    groups = number_groups(rng, layout)
     written = "-".join(groups)
     spoken = " ".join(digit_read_var(rng, g) for g in groups)
     bank = rng.choice(BANKS)
@@ -69,6 +117,8 @@ def make_account(rng):
         ("자동이체 계좌를 {b} {w}로 변경해 주세요.", "자동이체 계좌를 {b} {s}로 변경해 주세요."),
         ("등록된 계좌번호 {w}가 맞습니까?", "등록된 계좌번호 {s}가 맞습니까?"),
     ]
+    if V2["on"]:
+        templates = templates + ACCOUNT_V2
     tw, ts = rng.choice(templates)
     n = rng.choice(NAMES)
     return tw.format(w=written, b=bank, n=n), ts.format(s=spoken, b=bank, n=n)
@@ -155,13 +205,24 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="train_data/synthetic/metadata.csv")
     ap.add_argument("--per_category", type=int, default=600)
+    ap.add_argument("--counts", default="", help='per-category counts, e.g. "phone=1200,account=1500"')
+    ap.add_argument("--v2", action="store_true", help="second training set (see the module docstring)")
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--exclude_meta", nargs="*", default=["data/synthetic/metadata.csv", "data/recorded/sentences.csv",
                                                              "dev_data/synthetic/metadata.csv"],
                     help="evaluation and dev metadata whose sentences must not appear in the training set")
     args = ap.parse_args()
-    if args.seed == 2026:
-        raise SystemExit("seed 2026 builds the evaluation set; pick another seed")
+    if args.seed in (2026, 2027):
+        raise SystemExit("seeds 2026 and 2027 build the evaluation and dev sets; pick another seed")
+    V2["on"] = args.v2
+    counts = {c: args.per_category for c in MAKERS}
+    if args.v2:
+        counts.update(phone=1200, account=1500)
+    for kv in filter(None, args.counts.split(",")):
+        c, n = kv.split("=")
+        if c not in counts:
+            raise SystemExit(f"unknown category {c}")
+        counts[c] = int(n)
     seen = set()
     for p in args.exclude_meta:
         if not os.path.exists(p):
@@ -173,10 +234,10 @@ def main():
     rows = []
     for cat, fn in MAKERS.items():
         k = tries = 0
-        while k < args.per_category:
+        while k < counts[cat]:
             tries += 1
-            if tries > args.per_category * 50:
-                raise SystemExit(f"{cat}: could not find {args.per_category} new sentences")
+            if tries > counts[cat] * 50:
+                raise SystemExit(f"{cat}: could not find {counts[cat]} new sentences")
             w, s = fn(rng)
             if w in seen:
                 continue

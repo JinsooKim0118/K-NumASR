@@ -1,0 +1,10 @@
+{
+ "system": "whisper-small+NumFT",
+ "model": "checkpoints/whisper-small+NumFT",
+ "type": "whisper",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 32.0,
+ "device": "cuda",
+ "n": 436
+}

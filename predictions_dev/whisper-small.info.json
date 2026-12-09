@@ -1,0 +1,10 @@
+{
+ "system": "whisper-small",
+ "model": "openai/whisper-small",
+ "type": "whisper",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 32.8,
+ "device": "cuda",
+ "n": 550
+}

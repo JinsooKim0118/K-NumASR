@@ -14,7 +14,9 @@
   ],
   "eval_meta": [
    "data/synthetic/metadata.csv",
-   "data/fleurs_num/metadata.csv"
+   "data/fleurs_num/metadata.csv",
+   "data/recorded/sentences.csv",
+   "dev_data/synthetic/metadata.csv"
   ],
   "out": "checkpoints/whisper-large-v3-turbo+NumFT",
   "epochs": 3,
@@ -29,46 +31,46 @@
   "workers": 2,
   "seed": 7
  },
- "seconds": 9651.3,
+ "seconds": 5791.5,
  "history": [
   {
    "step": 0,
-   "val_loss": 0.7535065470672235
+   "val_loss": 0.7540201050479237
   },
   {
    "step": 122,
-   "train_loss": 0.25116801255031446,
-   "val_loss": 0.11782558662135427
+   "train_loss": 0.252136232812324,
+   "val_loss": 0.1325964033967111
   },
   {
    "step": 244,
-   "train_loss": 0.14550932333232133,
-   "val_loss": 0.0968341115589549
+   "train_loss": 0.1489039032040622,
+   "val_loss": 0.09499529243969336
   },
   {
    "step": 366,
-   "train_loss": 0.08139828783765313,
-   "val_loss": 0.09132408268022828
+   "train_loss": 0.08458807182757826,
+   "val_loss": 0.09194720162124169
   },
   {
    "step": 488,
-   "train_loss": 0.08812476712714148,
-   "val_loss": 0.08253681983617021
+   "train_loss": 0.08739883307611844,
+   "val_loss": 0.08456980990382229
   },
   {
    "step": 610,
-   "train_loss": 0.0440039039769813,
-   "val_loss": 0.07113896975430047
+   "train_loss": 0.04365399311779479,
+   "val_loss": 0.07282692997193918
   },
   {
    "step": 732,
-   "train_loss": 0.03879653257947629,
-   "val_loss": 0.07059254860732614
+   "train_loss": 0.04160434730803273,
+   "val_loss": 0.0701901563511389
   },
   {
    "step": 734,
-   "train_loss": 0.080637461040169,
-   "val_loss": 0.07059153612793946
+   "train_loss": 0.053828323259949684,
+   "val_loss": 0.07042535302660814
   }
  ]
 }

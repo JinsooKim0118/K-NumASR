@@ -168,6 +168,8 @@ Colab GPU에서 측정했습니다. Whisper와 wav2vec2는 greedy decoding(fp16)
 
 규칙을 추가하거나 고칠 때는 `tests/test_itn.py`에 사례를 넣고 실행합니다. 이 테스트는 `predictions/`의 모든 예측에 K-ITN을 적용해, 예측이 원래 맞힌 정답 숫자를 K-ITN이 하나라도 잃으면 실패합니다.
 
+중간평가 결과와의 비교(같은 시스템의 점수 변화, 변화 원인의 단계별 분해, 이후 추가한 시스템)는 `results/midterm_vs_final.md`에 있고, `scripts/compare_midterm.py`가 만듭니다. 중간평가 리더보드 원본은 `results/midterm/`에 보관했습니다.
+
 자세한 발화별 결과는 `results/details/`에 있습니다.
 
 ## 실행 방법

@@ -20,6 +20,8 @@ K-NumASR/
 │   ├── build_fleurs_subset.py    google/fleurs ko_kr에서 숫자 포함 발화 추출
 │   ├── annotate_numbers.py       정답 숫자 값 주석 생성 (data/*/numbers.jsonl)
 │   ├── run_asr.py                Baseline / 제안 방법 추론
+│   ├── build_train_text.py       파인튜닝용 학습 문장 생성 (평가 세트와 분리)
+│   ├── train_whisper.py          Whisper LoRA 파인튜닝 (NumFT)
 │   └── evaluate.py               지표 계산 및 리더보드 생성
 ├── notebooks/K_NumASR_Colab.ipynb   전체 파이프라인을 한 번에 실행하는 Colab 노트북
 ├── data/
@@ -78,6 +80,19 @@ K-NumASR/
   1. **K-ITN**: 한국어 숫자 표현(한자어, 고유어, 자릿수 읽기, 혼합 표기 `3만 5천`)을 아라비아 숫자로 바꾸는 규칙 기반 후처리
   2. **NumPrompt**: Whisper의 `prompt_ids`에 숫자 표기 예시 문장을 넣어 쓰기형 출력을 유도
   3. 두 방법의 결합
+  4. **NumFT**: 숫자 발화로 Whisper를 LoRA 파인튜닝 (아래 "숫자 파인튜닝" 참고)
+
+### 숫자 파인튜닝 (NumFT)
+
+평가 세트는 학습에 쓰지 않습니다. 학습 데이터는 평가 세트와 다음처럼 분리했습니다.
+
+| 학습 데이터 | 규모 | 평가 세트와 분리한 방법 |
+|---|---|---|
+| 합성 문장 (`build_train_text.py`) | 5개 유형 × 600 = 3,000 | 다른 문장 틀·이름·은행·물건과 더 넓은 값 범위, seed 7. 평가 문장과 같은 문장은 제외 |
+| 합성 음성 (`synthesize_tts.py --train`) | 위와 같음 | 평가에 쓴 ko-KR 음성 3종 대신 다국어 음성 7종, 다른 속도·피치. 학습 전 음성별로 whisper-large-v3-turbo의 인식 정확도를 확인해 한국어를 제대로 읽지 못하는 음성은 제외 |
+| FLEURS train (`build_fleurs_subset.py --train`) | 숫자 포함 619 + 일반 500 | 평가는 dev+test만 사용. 평가 문장과 문장 id나 문장이 같은 발화는 제외 |
+
+`train_whisper.py`는 학습 데이터에 평가 세트의 발화 id나 문장이 하나라도 있으면 학습을 거부합니다. LoRA(r=32, attention과 FFN)로 학습한 뒤 원래 모델에 합쳐 저장하므로, `run_asr.py --model checkpoints/...`로 다른 Whisper와 똑같이 추론합니다. 합성 음성만 오르고 FLEURS(실제 음성)가 오르지 않으면 합성 음성에 맞춰진 것이므로, 두 세트 점수를 함께 봅니다.
 
 ## Results
 
@@ -173,6 +188,12 @@ python scripts/run_asr.py --model openai/whisper-small --system whisper-small+Nu
 # 비교 모델은 해당 패키지(qwen-asr, funasr, omnilingual-asr)를 따로 설치한 환경에서
 python scripts/run_asr.py --model Qwen/Qwen3-ASR-1.7B --system qwen3-asr-1.7b --type qwen
 python scripts/run_asr.py --model omniASR_CTC_1B_v2 --system omniasr-ctc-1b --type omni
+# 숫자 파인튜닝 (GPU 권장)
+python scripts/build_train_text.py
+python scripts/synthesize_tts.py --meta train_data/synthetic/metadata.csv --train
+python scripts/build_fleurs_subset.py --train --splits train --out train_data/fleurs_train
+python scripts/train_whisper.py --model openai/whisper-small --out checkpoints/whisper-small+NumFT
+python scripts/run_asr.py --model checkpoints/whisper-small+NumFT --system whisper-small+NumFT
 python scripts/evaluate.py
 ```
 

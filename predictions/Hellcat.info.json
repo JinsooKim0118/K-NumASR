@@ -1,0 +1,7 @@
+{
+ "system": "Hellcat",
+ "model": "Qwen/Qwen3-ASR-1.7B (fine-tuned)",
+ "prompt": false,
+ "device": "cuda",
+ "n": 436
+}

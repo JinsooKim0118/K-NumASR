@@ -25,7 +25,7 @@ from knumasr.itn import korean_itn
 from knumasr.metrics import score_utterance
 
 MIDTERM_COMMIT = "a913064"
-NEW_KIND = [("NumFT", "숫자 파인튜닝 (NumFT)"), ("qwen3", "비교 모델"), ("sensevoice", "비교 모델"),
+NEW_KIND = [("Hellcat", "외부 팀 제출"), ("NumFT", "숫자 파인튜닝 (NumFT)"), ("qwen3", "비교 모델"), ("sensevoice", "비교 모델"),
             ("omniasr", "비교 모델"), ("seamless", "비교 모델")]
 
 
@@ -115,6 +115,9 @@ def main():
             f"| 시스템 수 | {len(mid)} | {len(final)} |",
             f"| 1위 | {best_mid['system']} (표기 기준 {float(best_mid['NEM']):.1f}) | {best_fin['system']} (값 기준 {best_fin['overall']['NEM']:.1f}, 표기 기준 {best_fin['overall']['NEM_strict']:.1f}) |",
             "| 주 지표 | 표기 기준 NEM | 값 기준 NEM (표기 기준은 NEM_strict로 함께 보고) |", ""]
+    ours = next((b for b in final if kind_of(b["system"]) != "외부 팀 제출"), None)
+    if ours is not None and ours is not best_fin:
+        out.insert(-2, f"| 우리 팀 최고 | {best_mid['system']} | {ours['system']} (값 기준 {ours['overall']['NEM']:.1f}, 표기 기준 {ours['overall']['NEM_strict']:.1f}) |")
 
     out += ["## 1. 중간평가 시스템의 점수 변화", "",
             "같은 시스템을 중간평가 기준(표기)과 최종 기준(값)으로 나란히 놓았습니다. 순위 비교가 공정하도록 '18개 중 순위'는 중간평가에 있던 시스템끼리만 매겼습니다.", "",

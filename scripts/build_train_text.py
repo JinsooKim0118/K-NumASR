@@ -156,13 +156,15 @@ def main():
     ap.add_argument("--out", default="train_data/synthetic/metadata.csv")
     ap.add_argument("--per_category", type=int, default=600)
     ap.add_argument("--seed", type=int, default=7)
-    ap.add_argument("--exclude_meta", nargs="*", default=["data/synthetic/metadata.csv"],
+    ap.add_argument("--exclude_meta", nargs="*", default=["data/synthetic/metadata.csv", "data/recorded/sentences.csv"],
                     help="evaluation metadata whose sentences must not appear in the training set")
     args = ap.parse_args()
     if args.seed == 2026:
         raise SystemExit("seed 2026 builds the evaluation set; pick another seed")
     seen = set()
     for p in args.exclude_meta:
+        if not os.path.exists(p):
+            continue
         with open(p, encoding="utf-8") as f:
             seen.update(r["text"] for r in csv.DictReader(f))
     n_eval = len(seen)

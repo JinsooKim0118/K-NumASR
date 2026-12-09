@@ -20,7 +20,7 @@ import soundfile as sf
 import torch
 from torch.utils.data import DataLoader, Dataset
 
-EVAL_META = ["data/synthetic/metadata.csv", "data/fleurs_num/metadata.csv"]
+EVAL_META = ["data/synthetic/metadata.csv", "data/fleurs_num/metadata.csv", "data/recorded/sentences.csv"]
 
 
 def load_rows(meta_paths):

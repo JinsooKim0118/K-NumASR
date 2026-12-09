@@ -21,16 +21,27 @@ _SINO_SPAN = rf"{_NUM_TOKEN}(?:\s?{_NUM_TOKEN})*"
 _SINO_COUNTER_RE = "|".join(sorted(SINO_COUNTERS, key=len, reverse=True))
 _NATIVE_COUNTER_RE = "|".join(sorted(NATIVE_COUNTERS, key=len, reverse=True))
 
-SINO_WITH_COUNTER = re.compile(rf"(?<![가-힣])({_SINO_SPAN})(\s?)({_SINO_COUNTER_RE}){_BOUNDARY}")
+# (?<!\d\s): in "인근은4 만 명" the 만 belongs to the 4, it is not 10000 on its own.
+SINO_WITH_COUNTER = re.compile(rf"(?<![가-힣])(?<!\d\s)({_SINO_SPAN})(\s?)({_SINO_COUNTER_RE}){_BOUNDARY}")
 DIGIT_SEQUENCE = re.compile(rf"(?<![가-힣])([{''.join(SINO_DIGITS)}]+(?:[\s\-][{''.join(SINO_DIGITS)}]+)*){_BOUNDARY}")
 _ANY_COUNTER_RE = "|".join(sorted(set(SINO_COUNTERS + NATIVE_COUNTERS), key=len, reverse=True))
-# 3만 5천원 / 35만 명 / 5만에: yes. 5347 만나요: no (만 starts a word, not a unit).
-MIXED_UNITS = re.compile(rf"(?<![가-힣\d])(\d[\d,]*(?![\d,])\s?[{''.join(SMALL)}{''.join(BIG)}](?:\s?(?:\d[\d,]*(?![\d,])|[{''.join(SMALL)}{''.join(BIG)}]))*)"
+_UNITS = "".join(SMALL) + "".join(BIG)
+_DIGITS = "".join(SINO_DIGITS)
+_ARABIC = r"\d[\d,]*(?![\d,])"
+# 3만 5천원 / 35만 명 / 5만에 / 8백7십육만 / 5십 육까지: yes.
+# 5347 만나요: no (만 starts a word, not a unit). 8백7십: never stop at 8백 because a digit follows.
+# A Hangul digit inside the span must be followed by a unit (육만), or end it right after a small
+# unit (5십 육); after a big unit it is too often a word (3만 이상). The last group of a hyphenated
+# number (0460-2883 만요) is part of a phone or account number, not a quantity.
+MIXED_UNITS = re.compile(rf"(?<![가-힣\d-])({_ARABIC}\s?[{_UNITS}](?:\s?(?:{_ARABIC}|[{_UNITS}]|[{_DIGITS}](?=\s?[{_UNITS}])))*"
+                         rf"(?:(?<=[{''.join(SMALL)}])\s?[{_DIGITS}])?)(?!\d)"
                          rf"(?=$|[^가-힣]|[{PARTICLE_NEXT}]|{_ANY_COUNTER_RE})")
 
 _tens = "|".join(sorted(NATIVE_TENS, key=len, reverse=True))
 _ones = "|".join(sorted(NATIVE_ONES, key=len, reverse=True))
-NATIVE_WITH_COUNTER = re.compile(rf"(?<![가-힣\d])((?:{_tens})(?:\s?(?:{_ones}))?|(?:{_ones}))(\s?)({_NATIVE_COUNTER_RE}){_BOUNDARY}")
+# 오래쉰 두 살: 쉰 is glued to 오래 so it is not read, and 두 alone must not become 2.
+_AFTER_TENS = "".join(rf"(?<!{t}\s)(?<!{t})" for t in NATIVE_TENS)
+NATIVE_WITH_COUNTER = re.compile(rf"(?<![가-힣\d]){_AFTER_TENS}((?:{_tens})(?:\s?(?:{_ones}))?|(?:{_ones}))(\s?)({_NATIVE_COUNTER_RE}){_BOUNDARY}")
 
 SPACED_BLOCKLIST = {("이", "분"), ("이", "번"), ("그", "분")}
 NOSPACE_SINGLE_OK = {"월", "년"}
@@ -60,19 +71,28 @@ def parse_sino(span):
         return None
     if all(t == "num" for t, _ in toks) and len(toks) > 1:
         return None
+    # Units must go down (십 십삼 is not 23, 만 천 만 is not a number), and an Arabic number right
+    # before 만/억/조 has at most four digits (01058813998 만 is a phone number, not a unit).
+    # 749천만 (749 x 천만) stays valid.
     total, section, cur = 0, 0, None
+    last_small, last_big = 10**4, 10**16
     for kind, val in toks:
         if kind == "num":
             if cur is not None:
                 return None
             cur = val
         elif kind == "small":
+            if val >= last_small:
+                return None
             section += (1 if cur is None else cur) * val
-            cur = None
+            last_small, cur = val, None
         else:
+            if val >= last_big or (cur is not None and cur > 9999):
+                return None
             section += 0 if cur is None else cur
             total += (section or 1) * val
             section, cur = 0, None
+            last_small, last_big = 10**4, val
     return total + section + (cur or 0)
 
 

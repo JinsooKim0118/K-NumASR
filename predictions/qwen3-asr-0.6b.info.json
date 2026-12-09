@@ -1,0 +1,10 @@
+{
+ "system": "qwen3-asr-0.6b",
+ "model": "Qwen/Qwen3-ASR-0.6B",
+ "type": "qwen",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 100.1,
+ "device": "cuda",
+ "n": 436
+}

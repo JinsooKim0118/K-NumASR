@@ -1,0 +1,10 @@
+{
+ "system": "omniasr-llm-1b",
+ "model": "omniASR_LLM_1B_v2",
+ "type": "omni",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 514.2,
+ "device": "cuda",
+ "n": 436
+}

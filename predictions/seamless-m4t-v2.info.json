@@ -1,0 +1,10 @@
+{
+ "system": "seamless-m4t-v2",
+ "model": "facebook/seamless-m4t-v2-large",
+ "type": "seamless",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 185.6,
+ "device": "cuda",
+ "n": 436
+}

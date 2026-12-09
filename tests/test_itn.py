@@ -46,6 +46,23 @@ CASES = [
     ("학생 마흔 한 명이", "학생 41명이"),
     # fixed: a native numeral right after a digit is not a separate number
     ("스페이 사람들인 3세 개 동안", "스페이 사람들인 3세 개 동안"),
+    # fixed after adding Qwen3-ASR / SenseVoice / Omnilingual / Seamless outputs
+    # a phone number before 만 is not multiplied by 10000
+    ("수빈 씨 번호가 01058813998 만 나요.", "수빈 씨 번호가 01058813998 만 나요."),
+    ("준호 씨 번호가 064 9065939 만요.", "준호 씨 번호가 064 9065939 만요."),
+    ("하은 씨 번호가 0100460-2883 만요?", "하은 씨 번호가 0100460-2883 만요?"),
+    # 만 after "4 " belongs to the 4 even when the 4 is glued to a word
+    ("인구는4 만 명이 조금 안 된다", "인구는4 만 명이 조금 안 된다"),
+    # Arabic and Hangul digits mixed around units
+    ("금액은 8백7십육만 8천 원입니다", "금액은 8768000원입니다"),
+    ("요리 등 5십 육까지", "요리 등 56까지"),
+    ("관리비는 749천만 원이 나왔어요", "관리비는 7490000000원이 나왔어요"),
+    ("3만 이상", "30000 이상"),
+    # units must go down: 십 십삼 is not 23
+    ("오전 열 시 십 십삼 분입니다", "오전 10시 십 십삼 분입니다"),
+    ("오전 열시 십십삼분입니다", "오전 10시 십십삼분입니다"),
+    # a ones word after an unreadable tens word is not a number on its own
+    ("할머니는 오래쉰 두 살이 되셨어요", "할머니는 오래쉰 두 살이 되셨어요"),
     # words that look like numbers stay as they are
     ("2시간 만에", "2시간 만에"),
     ("4년 만에", "4년 만에"),
@@ -60,10 +77,11 @@ def test_cases():
 
 
 # Reviewed exceptions: the hypothesis itself reads two ways, and K-ITN's reading is a valid one.
+# ("*", id) applies to every system.
 ACCEPTED = {
-    # 정답 "41 투구만에": 사십 일 두그 만에 -> 40일 (사십 일 = 41 or 40 days)
-    ("wav2vec2-xlsr-ko.jsonl", "fleurs_dev_1609_0017"),
-    ("wav2vec2-xlsr-ko.jsonl", "fleurs_dev_1609_0018"),
+    # 정답 "41 투구만에": 사십 일 두그/투구 만에 -> 40일 (사십 일 = 41 or 40 days)
+    ("*", "fleurs_dev_1609_0017"),
+    ("*", "fleurs_dev_1609_0018"),
     # 정답 "루이 16세, 마리": 십 육 세 마리 -> 십 육 3마리 (세 마리 = three animals). Blocking 세 after a
     # Hangul number would also block 학생이 세 명.
     ("wav2vec2-xlsr-ko.jsonl", "fleurs_dev_1637_0016"),
@@ -93,7 +111,7 @@ def value_regressions():
                 g = gold.get(r["id"])
                 items = g["items"] if g and g["text"] == r["ref"] else gold_from_text(r["ref"], r["category"])
                 after = korean_itn(r["hyp"])
-                if (os.path.basename(p), r["id"]) in ACCEPTED:
+                if (os.path.basename(p), r["id"]) in ACCEPTED or ("*", r["id"]) in ACCEPTED:
                     continue
                 if match_items(after, items)["items_ok"] < match_items(r["hyp"], items)["items_ok"]:
                     out.append((os.path.basename(p), r["id"], r["hyp"], after))

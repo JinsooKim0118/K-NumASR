@@ -134,6 +134,11 @@ def _boundary_ok(hyp, m, kind):
             return False
         if re.match(rf"\s*(?:\d|[{UNIT_CHARS}]|[{HANGUL_DIGITS}][{UNIT_CHARS}])", after):
             return False
+        # 십일일 is 11일: a Hangul number directly followed by a Hangul digit and a counter
+        # does not end there, so it does not count as 10.
+        if (re.search(r"[가-힣]$", text) and after[:1] in HANGUL_DIGITS
+                and not after[1:2].isspace() and _COUNTER_AFTER.match(after[1:])):
+            return False
     if not re.search(r"\d", text):
         syllables = len(re.findall(r"[가-힣]", text))
         if kind != "digits" and syllables <= 2 and not _COUNTER_AFTER.match(after):

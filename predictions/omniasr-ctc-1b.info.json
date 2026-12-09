@@ -1,0 +1,10 @@
+{
+ "system": "omniasr-ctc-1b",
+ "model": "omniASR_CTC_1B_v2",
+ "type": "omni",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 45.8,
+ "device": "cuda",
+ "n": 436
+}

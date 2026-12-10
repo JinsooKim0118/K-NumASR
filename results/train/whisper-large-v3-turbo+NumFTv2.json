@@ -1,0 +1,76 @@
+{
+ "base_model": "openai/whisper-large-v3-turbo",
+ "train_meta": [
+  "train_data_v2/synthetic/metadata_ok.csv",
+  "train_data/fleurs_train/metadata.csv"
+ ],
+ "n_train": 5339,
+ "n_val": 280,
+ "args": {
+  "model": "openai/whisper-large-v3-turbo",
+  "train_meta": [
+   "train_data_v2/synthetic/metadata_ok.csv",
+   "train_data/fleurs_train/metadata.csv"
+  ],
+  "eval_meta": [
+   "data/synthetic/metadata.csv",
+   "data/fleurs_num/metadata.csv",
+   "data/recorded/sentences.csv",
+   "dev_data/synthetic/metadata.csv"
+  ],
+  "out": "checkpoints/whisper-large-v3-turbo+NumFTv2",
+  "epochs": 3,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "lr": 0.0003,
+  "warmup": 50,
+  "lora_r": 32,
+  "val_frac": 0.05,
+  "max_rows": 0,
+  "grad_ckpt": true,
+  "workers": 2,
+  "seed": 7
+ },
+ "seconds": 7796.3,
+ "history": [
+  {
+   "step": 0,
+   "val_loss": 0.8053003413336618
+  },
+  {
+   "step": 166,
+   "train_loss": 0.21775062781119023,
+   "val_loss": 0.15276766299004002
+  },
+  {
+   "step": 332,
+   "train_loss": 0.1394527323701116,
+   "val_loss": 0.119077718344384
+  },
+  {
+   "step": 498,
+   "train_loss": 0.0768057351661229,
+   "val_loss": 0.11416311210819653
+  },
+  {
+   "step": 664,
+   "train_loss": 0.07430585162119424,
+   "val_loss": 0.09565460009367338
+  },
+  {
+   "step": 830,
+   "train_loss": 0.037635226461177985,
+   "val_loss": 0.08772223552888525
+  },
+  {
+   "step": 996,
+   "train_loss": 0.03414323075999876,
+   "val_loss": 0.08480433000118605
+  },
+  {
+   "step": 1001,
+   "train_loss": 0.02438804252888076,
+   "val_loss": 0.08462841957474926
+  }
+ ]
+}

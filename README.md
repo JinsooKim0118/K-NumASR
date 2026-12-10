@@ -160,6 +160,20 @@ dev 세트 결과 (`results_dev/leaderboard.md`, NEM %):
 - **Colab 노트북:** `notebooks/K_NumASR_NumFTv2.ipynb`가 v2 데이터를 만들어 `+NumFTv2` 모델을 학습하고, dev 세트에서 v1과 비교합니다.
 - **평가 세트:** dev에서 v1보다 나을 때만 한 번 돌립니다.
 
+v2 학습은 합성 4,500 발화(제외된 음성 없음)와 FLEURS train으로 학습 5,339, 검증 280 발화입니다. Colab에서 small은 약 33분, turbo는 약 2시간 10분 걸렸습니다. dev 결과는 다음과 같습니다 (NEM %).
+
+| 시스템 | 전체 | 전화번호 | 계좌번호 | 금액 | 전화번호 (쌍 2개 이상, 30) | 계좌번호 (쌍 2개 이상, 51) |
+|---|---|---|---|---|---|---|
+| whisper-small+NumFT | 89.6 | 93.5 | 80.5 | 92.0 | 86.7 | 68.6 |
+| whisper-small+NumFTv2 | 90.0 | 92.5 | 83.0 | 88.0 | 93.3 | 76.5 |
+| whisper-large-v3-turbo+NumFT | 94.7 | 96.5 | 89.5 | 98.0 | 90.0 | 78.4 |
+| whisper-large-v3-turbo+NumFTv2 | 95.6 | 97.0 | 91.5 | 98.0 | 93.3 | 82.4 |
+
+- **turbo:** v2가 dev 전체에서 5 발화 더 맞힙니다. v2만 맞힌 발화가 15개, v1만 맞힌 발화가 10개입니다. 차이는 같은 숫자 쌍이 여럿인 번호에서 주로 나왔습니다. 다만 발화 수가 적어 통계적으로 확실한 차이는 아닙니다 (부호 검정 p≈0.4).
+- **small:** 거의 같습니다. v2만 맞힌 발화가 29개, v1만 맞힌 발화가 27개입니다. 계좌번호는 오르고 전화번호와 금액은 조금 내려갔습니다.
+- **오류 종류가 바뀜:** turbo의 전화번호·계좌번호 오류에서 자릿수 누락은 18에서 9로 줄었습니다. 대신 숫자를 하나 더 쓰는 오류는 6에서 11로 늘었습니다. 반복 숫자 자리의 오류 수(15 → 17)는 줄지 않았습니다. 반복 숫자를 늘린 데이터로 숫자를 덜 빠뜨리게 됐지만, 대신 반복을 더 넣는 쪽으로 기울었습니다.
+- **K-ITN:** small+NumFTv2가 `환불은`을 `한번은`으로 잘못 들은 6발화에서, K-ITN이 `한번`을 `1번`으로 바꿔 숫자가 하나 더 생깁니다.
+
 ```bash
 python scripts/run_asr.py --model checkpoints/whisper-large-v3-turbo+NumFT --system whisper-large-v3-turbo+NumFT     --meta dev_data/synthetic/metadata.csv --out_dir predictions_dev
 python scripts/evaluate.py --pred_dir predictions_dev --out_dir results_dev --gold dev_data/synthetic/numbers.jsonl

@@ -9,8 +9,8 @@
 
 | | 중간평가 | 최종 |
 |---|---|---|
-| 시스템 수 | 18 | 40 |
-| 1위 | whisper-large-v3-turbo+NumPrompt+K-ITN (표기 기준 84.9) | whisper-large-v3-turbo+NumFT (값 기준 95.2, 표기 기준 93.1) |
+| 시스템 수 | 18 | 44 |
+| 1위 | whisper-large-v3-turbo+NumPrompt+K-ITN (표기 기준 84.9) | whisper-large-v3-turbo+NumFTv2 (값 기준 95.6, 표기 기준 93.1) |
 | 주 지표 | 표기 기준 NEM | 값 기준 NEM (표기 기준은 NEM_strict로 함께 보고) |
 
 ## 1. 중간평가 시스템의 점수 변화
@@ -19,24 +19,24 @@
 
 | 시스템 | 중간 순위 | 중간 NEM (표기) | 최종 NEM_strict (표기) | 최종 NEM (값) | 최종 순위 (18개 중) | 최종 순위 (전체) |
 |---|---|---|---|---|---|---|
-| whisper-large-v3-turbo+NumPrompt+K-ITN | 1 | 84.9 | 85.1 | 91.1 | 1 | 7 |
-| whisper-large-v3+K-ITN | 2 | 83.0 | 83.9 | 90.6 | 3 | 9 |
-| whisper-large-v3-turbo+K-ITN | 3 | 82.8 | 83.7 | 90.4 | 5 | 11 |
-| whisper-medium+K-ITN | 4 | 82.3 | 82.8 | 86.7 | 7 | 15 |
-| whisper-medium | 5 | 72.9 | 73.4 | 86.7 | 8 | 16 |
-| whisper-large-v3-turbo+NumPrompt | 6 | 71.6 | 72.0 | 91.1 | 2 | 8 |
-| whisper-small+NumPrompt+K-ITN | 7 | 68.8 | 69.3 | 72.0 | 11 | 27 |
-| whisper-small+K-ITN | 8 | 68.6 | 70.0 | 74.1 | 9 | 25 |
-| whisper-large-v3-turbo | 9 | 67.7 | 67.9 | 90.4 | 6 | 12 |
-| whisper-large-v3 | 10 | 64.7 | 64.7 | 90.6 | 4 | 10 |
-| whisper-small+NumPrompt | 11 | 61.0 | 61.2 | 71.8 | 12 | 29 |
-| whisper-small | 12 | 59.6 | 59.9 | 74.1 | 10 | 26 |
-| whisper-base+K-ITN | 13 | 47.7 | 48.6 | 50.5 | 15 | 35 |
-| whisper-base | 14 | 38.3 | 38.5 | 50.5 | 16 | 36 |
-| wav2vec2-xlsr-ko+K-ITN | 15 | 36.5 | 43.1 | 55.3 | 13 | 33 |
-| whisper-tiny+K-ITN | 16 | 28.7 | 29.4 | 30.3 | 17 | 39 |
-| whisper-tiny | 17 | 20.2 | 20.6 | 30.3 | 18 | 40 |
-| wav2vec2-xlsr-ko | 18 | 0.0 | 0.0 | 55.3 | 14 | 34 |
+| whisper-large-v3-turbo+NumPrompt+K-ITN | 1 | 84.9 | 85.1 | 91.1 | 1 | 11 |
+| whisper-large-v3+K-ITN | 2 | 83.0 | 83.9 | 90.6 | 3 | 13 |
+| whisper-large-v3-turbo+K-ITN | 3 | 82.8 | 83.7 | 90.4 | 5 | 15 |
+| whisper-medium+K-ITN | 4 | 82.3 | 82.8 | 86.7 | 7 | 19 |
+| whisper-medium | 5 | 72.9 | 73.4 | 86.7 | 8 | 20 |
+| whisper-large-v3-turbo+NumPrompt | 6 | 71.6 | 72.0 | 91.1 | 2 | 12 |
+| whisper-small+NumPrompt+K-ITN | 7 | 68.8 | 69.3 | 72.0 | 11 | 31 |
+| whisper-small+K-ITN | 8 | 68.6 | 70.0 | 74.1 | 9 | 29 |
+| whisper-large-v3-turbo | 9 | 67.7 | 67.9 | 90.4 | 6 | 16 |
+| whisper-large-v3 | 10 | 64.7 | 64.7 | 90.6 | 4 | 14 |
+| whisper-small+NumPrompt | 11 | 61.0 | 61.2 | 71.8 | 12 | 33 |
+| whisper-small | 12 | 59.6 | 59.9 | 74.1 | 10 | 30 |
+| whisper-base+K-ITN | 13 | 47.7 | 48.6 | 50.5 | 15 | 39 |
+| whisper-base | 14 | 38.3 | 38.5 | 50.5 | 16 | 40 |
+| wav2vec2-xlsr-ko+K-ITN | 15 | 36.5 | 43.1 | 55.3 | 13 | 37 |
+| whisper-tiny+K-ITN | 16 | 28.7 | 29.4 | 30.3 | 17 | 43 |
+| whisper-tiny | 17 | 20.2 | 20.6 | 30.3 | 18 | 44 |
+| wav2vec2-xlsr-ko | 18 | 0.0 | 0.0 | 55.3 | 14 | 38 |
 
 ## 2. 점수가 바뀐 이유 (단계별)
 
@@ -75,25 +75,29 @@
 
 | 전체 순위 | 시스템 | 종류 | NEM (값) | NEM_strict (표기) | NEM_syn | NEM_fleurs |
 |---|---|---|---|---|---|---|
-| 1 | whisper-large-v3-turbo+NumFT | 숫자 파인튜닝 (NumFT) | 95.2 | 93.1 | 95.0 | 95.6 |
-| 2 | whisper-large-v3-turbo+NumFT+K-ITN | 숫자 파인튜닝 (NumFT) | 95.2 | 92.4 | 95.0 | 95.6 |
-| 3 | Hellcat+K-ITN | 외부 팀 제출 | 94.7 | 90.4 | 94.3 | 95.6 |
-| 4 | Hellcat | 외부 팀 제출 | 94.7 | 89.4 | 94.3 | 95.6 |
-| 5 | whisper-small+NumFT | 숫자 파인튜닝 (NumFT) | 92.7 | 89.0 | 93.7 | 90.4 |
-| 6 | whisper-small+NumFT+K-ITN | 숫자 파인튜닝 (NumFT) | 92.7 | 89.4 | 93.7 | 90.4 |
-| 13 | qwen3-asr-1.7b+K-ITN | 비교 모델 | 88.8 | 80.5 | 85.0 | 97.1 |
-| 14 | qwen3-asr-1.7b | 비교 모델 | 87.8 | 34.2 | 83.7 | 97.1 |
-| 17 | qwen3-asr-1.7b+NumPrompt+K-ITN | 비교 모델 | 83.9 | 74.5 | 78.3 | 96.3 |
-| 18 | qwen3-asr-1.7b+NumPrompt | 비교 모델 | 83.0 | 25.7 | 77.0 | 96.3 |
-| 19 | sensevoice-small+K-ITN | 비교 모델 | 78.0 | 69.5 | 74.3 | 86.0 |
-| 20 | sensevoice-small | 비교 모델 | 78.0 | 54.1 | 74.3 | 86.0 |
-| 21 | sensevoice-small+ModelITN | 비교 모델 | 77.3 | 54.1 | 73.0 | 86.8 |
-| 22 | sensevoice-small+ModelITN+K-ITN | 비교 모델 | 77.1 | 69.3 | 73.0 | 86.0 |
-| 23 | qwen3-asr-0.6b+K-ITN | 비교 모델 | 75.7 | 66.3 | 68.3 | 91.9 |
-| 24 | qwen3-asr-0.6b | 비교 모델 | 75.2 | 23.6 | 67.7 | 91.9 |
-| 28 | omniasr-llm-1b+K-ITN | 비교 모델 | 71.8 | 60.8 | 67.7 | 80.9 |
-| 30 | omniasr-llm-1b | 비교 모델 | 71.8 | 39.7 | 67.7 | 80.9 |
-| 31 | seamless-m4t-v2+K-ITN | 비교 모델 | 61.9 | 54.1 | 50.3 | 87.5 |
-| 32 | seamless-m4t-v2 | 비교 모델 | 61.9 | 39.4 | 50.3 | 87.5 |
-| 37 | omniasr-ctc-1b+K-ITN | 비교 모델 | 42.9 | 29.4 | 34.3 | 61.8 |
-| 38 | omniasr-ctc-1b | 비교 모델 | 42.9 | 19.3 | 34.3 | 61.8 |
+| 1 | whisper-large-v3-turbo+NumFTv2 | 숫자 파인튜닝 (NumFT) | 95.6 | 93.1 | 97.0 | 92.6 |
+| 2 | whisper-large-v3-turbo+NumFTv2+K-ITN | 숫자 파인튜닝 (NumFT) | 95.6 | 92.9 | 97.0 | 92.6 |
+| 3 | whisper-large-v3-turbo+NumFT | 숫자 파인튜닝 (NumFT) | 95.2 | 93.1 | 95.0 | 95.6 |
+| 4 | whisper-large-v3-turbo+NumFT+K-ITN | 숫자 파인튜닝 (NumFT) | 95.2 | 92.4 | 95.0 | 95.6 |
+| 5 | Hellcat+K-ITN | 외부 팀 제출 | 94.7 | 90.4 | 94.3 | 95.6 |
+| 6 | Hellcat | 외부 팀 제출 | 94.7 | 89.4 | 94.3 | 95.6 |
+| 7 | whisper-small+NumFT | 숫자 파인튜닝 (NumFT) | 92.7 | 89.0 | 93.7 | 90.4 |
+| 8 | whisper-small+NumFT+K-ITN | 숫자 파인튜닝 (NumFT) | 92.7 | 89.4 | 93.7 | 90.4 |
+| 9 | whisper-small+NumFTv2 | 숫자 파인튜닝 (NumFT) | 91.5 | 88.1 | 92.7 | 89.0 |
+| 10 | whisper-small+NumFTv2+K-ITN | 숫자 파인튜닝 (NumFT) | 91.5 | 87.8 | 92.7 | 89.0 |
+| 17 | qwen3-asr-1.7b+K-ITN | 비교 모델 | 88.8 | 80.5 | 85.0 | 97.1 |
+| 18 | qwen3-asr-1.7b | 비교 모델 | 87.8 | 34.2 | 83.7 | 97.1 |
+| 21 | qwen3-asr-1.7b+NumPrompt+K-ITN | 비교 모델 | 83.9 | 74.5 | 78.3 | 96.3 |
+| 22 | qwen3-asr-1.7b+NumPrompt | 비교 모델 | 83.0 | 25.7 | 77.0 | 96.3 |
+| 23 | sensevoice-small+K-ITN | 비교 모델 | 78.0 | 69.5 | 74.3 | 86.0 |
+| 24 | sensevoice-small | 비교 모델 | 78.0 | 54.1 | 74.3 | 86.0 |
+| 25 | sensevoice-small+ModelITN | 비교 모델 | 77.3 | 54.1 | 73.0 | 86.8 |
+| 26 | sensevoice-small+ModelITN+K-ITN | 비교 모델 | 77.1 | 69.3 | 73.0 | 86.0 |
+| 27 | qwen3-asr-0.6b+K-ITN | 비교 모델 | 75.7 | 66.3 | 68.3 | 91.9 |
+| 28 | qwen3-asr-0.6b | 비교 모델 | 75.2 | 23.6 | 67.7 | 91.9 |
+| 32 | omniasr-llm-1b+K-ITN | 비교 모델 | 71.8 | 60.8 | 67.7 | 80.9 |
+| 34 | omniasr-llm-1b | 비교 모델 | 71.8 | 39.7 | 67.7 | 80.9 |
+| 35 | seamless-m4t-v2+K-ITN | 비교 모델 | 61.9 | 54.1 | 50.3 | 87.5 |
+| 36 | seamless-m4t-v2 | 비교 모델 | 61.9 | 39.4 | 50.3 | 87.5 |
+| 41 | omniasr-ctc-1b+K-ITN | 비교 모델 | 42.9 | 29.4 | 34.3 | 61.8 |
+| 42 | omniasr-ctc-1b | 비교 모델 | 42.9 | 19.3 | 34.3 | 61.8 |

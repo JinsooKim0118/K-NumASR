@@ -7,7 +7,8 @@ drops any sentence whose written form also appears in the evaluation metadata.
 --v2 builds the second training set. Its changes come from the dev set error analysis
 (results_dev/errors_*.md), not from the evaluation set: more phone and account numbers,
 half of them with extra repeated digits (dev NEM was lowest for numbers with two or more
-repeated pairs), and more carrier sentences around the number.
+repeated pairs), and more carrier sentences around the number. The new carrier sentences share no wording with
+the evaluation, dev or recorded sentences.
 """
 import argparse
 import csv
@@ -50,16 +51,16 @@ def number_groups(rng, layout):
 PHONE_V2 = [
     ("{w} 맞으시죠?", "{s} 맞으시죠?"),
     ("제 번호 {w} 저장해 두세요.", "제 번호 {s} 저장해 두세요."),
-    ("번호가 바뀌었어요. 이제 {w}입니다.", "번호가 바뀌었어요. 이제 {s}입니다."),
+    ("새로 받은 번호는 {w}, 아직 못 외웠어요.", "새로 받은 번호는 {s}, 아직 못 외웠어요."),
     ("{w}, 이 번호로 회신 부탁드립니다.", "{s}, 이 번호로 회신 부탁드립니다."),
     ("{w} 말고 다른 번호는 없나요?", "{s} 말고 다른 번호는 없나요?"),
-    ("{w}에서 부재중 전화가 와 있어요.", "{s}에서 부재중 전화가 와 있어요."),
+    ("{w} 번호는 지금 연결이 안 됩니다.", "{s} 번호는 지금 연결이 안 됩니다."),
     ("{n} 님 집 전화는 {w}이고, 휴대폰은 없어요.", "{n} 님 집 전화는 {s}이고, 휴대폰은 없어요."),
     ("방금 불러 드린 번호는 {w}입니다. 다시 한번 확인해 주세요.", "방금 불러 드린 번호는 {s}입니다. 다시 한번 확인해 주세요."),
 ]
 
 ACCOUNT_V2 = [
-    ("{b} {w} 계좌로 이체했어요.", "{b} {s} 계좌로 이체했어요."),
+    ("이번 달 공과금은 {b} {w}에서 빠져나가요.", "이번 달 공과금은 {b} {s}에서 빠져나가요."),
     ("월급은 {b} {w}로 들어와요.", "월급은 {b} {s}로 들어와요."),
     ("{w} 계좌 예금주가 {n} 님 맞으세요?", "{s} 계좌 예금주가 {n} 님 맞으세요?"),
     ("관리비는 {b} {w}에 넣어 주세요.", "관리비는 {b} {s}에 넣어 주세요."),

@@ -1,0 +1,10 @@
+{
+ "system": "sensevoice-small",
+ "model": "FunAudioLLM/SenseVoiceSmall",
+ "type": "sensevoice",
+ "prompt": false,
+ "model_itn": false,
+ "seconds": 29.8,
+ "device": "cuda",
+ "n": 50
+}

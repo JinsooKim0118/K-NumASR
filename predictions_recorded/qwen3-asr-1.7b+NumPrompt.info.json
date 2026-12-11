@@ -1,0 +1,10 @@
+{
+ "system": "qwen3-asr-1.7b+NumPrompt",
+ "model": "Qwen/Qwen3-ASR-1.7B",
+ "type": "qwen",
+ "prompt": true,
+ "model_itn": false,
+ "seconds": 30.7,
+ "device": "cuda",
+ "n": 50
+}

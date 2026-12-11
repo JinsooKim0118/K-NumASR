@@ -26,16 +26,19 @@ K-NumASR/
 │   └── evaluate.py               지표 계산 및 리더보드 생성
 ├── notebooks/K_NumASR_Colab.ipynb   전체 파이프라인을 한 번에 실행하는 Colab 노트북
 ├── notebooks/K_NumASR_NumFT_dev.ipynb, K_NumASR_NumFTv2.ipynb   NumFT 학습과 dev 분석만 하는 Colab 노트북
+├── notebooks/K_NumASR_Recorded.ipynb   직접 녹음 세트 추론과 채점 Colab 노트북
 ├── data/
 │   ├── synthetic/   K-Num 합성 세트 (metadata.csv + numbers.jsonl + audio/*.flac)
 │   ├── fleurs_num/  FLEURS-ko 숫자 부분집합 (metadata.csv + numbers.jsonl + numbers_overrides.json + audio/*.flac)
-│   └── recorded/    직접 녹음할 평가 전용 문장 50개
+│   └── recorded/    직접 녹음한 평가 전용 세트 50문장 (metadata.csv + numbers.jsonl + audio/*.flac)
 ├── dev_data/synthetic/  dev 세트 (학습 데이터 설계와 오류 분석용, 평가·학습에 쓰지 않음)
 ├── tests/           Value-NEM 매칭, K-ITN 회귀 테스트
 ├── predictions/     시스템별 예측 결과 (jsonl)
 ├── results/         leaderboard.csv / leaderboard.md / leaderboard.json / details/
 ├── predictions_dev/ dev 세트 예측 결과
-└── results_dev/     dev 세트 점수와 오류 분석 (errors_*.md)
+├── results_dev/     dev 세트 점수와 오류 분석 (errors_*.md)
+├── predictions_recorded/ 직접 녹음 세트 예측 결과
+└── results_recorded/     직접 녹음 세트 점수
 ```
 
 ## Evaluation Dataset
@@ -44,6 +47,7 @@ K-NumASR/
 |---|---|---|---|
 | K-Num Synthetic | 자체 구축 (템플릿 + TTS) | 5개 유형 × 60 = 300 발화 | phone, account, amount, datetime, native |
 | FLEURS-Num | [google/fleurs](https://huggingface.co/datasets/google/fleurs) ko_kr dev+test | 136 발화 (dev 50 + test 86) | 실제 사람 낭독 음성, 정답에 아라비아 숫자 포함 |
+| K-Num Recorded (별도) | 자체 녹음 (휴대폰 음성 메모, 화자 1명) | 5개 유형 × 10 = 50 발화 | 리더보드와 따로 채점하는 평가 전용 세트. 아래 "직접 녹음 세트" 참고 |
 
 - 합성 세트의 정답(`text`)은 쓰기형(예: `010-1234-5678`, `35,000원`, `23살`)이고, TTS 입력(`spoken`)은 발음형(예: `공일공 일이삼사 오육칠팔`, `삼만 오천 원`, `스물세 살`)입니다. 발음을 코드로 통제하기 때문에 TTS 엔진이 숫자를 임의로 읽는 문제를 피합니다.
 - 유형별 특징
@@ -271,6 +275,30 @@ Colab GPU에서 측정했습니다. Whisper와 wav2vec2는 greedy decoding(fp16)
   - **dev 세트의 한계:** dev 세트는 합성 음성뿐이라 이 하락을 미리 잡지 못했습니다. 다음 학습 데이터를 고를 때는 dev에도 실제 음성이 있어야 합니다.
   - **small:** v2가 평가 세트 전체에서 v1보다 낮습니다 (92.7 → 91.5).
 - 남은 오류는 대부분 전화번호와 계좌번호에서 자릿수가 빠지거나 바뀐 경우입니다. 파인튜닝하지 않은 최고 시스템(turbo+NumPrompt)은 phone 71.7, account 76.7이고, NumFT 후에도 계좌번호는 81.7입니다. turbo+NumFT의 오류 21개 중 14개가 전화번호·계좌번호(계좌번호 11개)입니다. 나머지는 FLEURS 2문장(3명이 읽어 6발화)과 금액 1개입니다. 전화번호·계좌번호에서는 마지막 자리 `일`을 조사 `에`로 듣는 경우(`1141 맞나요` → `114에 맞나요`)와 숫자 하나가 끼거나 빠지는 경우가 많습니다. 표기 문제가 아니라 실제 인식 오류입니다. dev 세트 분석에서는 같은 숫자가 연달아 나오는 자리의 오류가 가장 많았습니다 (위 "dev 세트" 참고).
+
+### 직접 녹음 세트 (50문장, 실제 목소리)
+
+사람이 휴대폰으로 직접 녹음한 50문장(`data/recorded/`, 화자 1명)에 주요 시스템을 돌렸습니다. 평가 전용이라 학습, 설정 선택, K-ITN 규칙 수정에는 쓰지 않았습니다. 결과는 `results_recorded/`에 있고, `notebooks/K_NumASR_Recorded.ipynb`로 재현합니다. 1문장이 2%p라 작은 차이는 의미가 크지 않습니다.
+
+| 시스템 | 녹음 NEM | 전화번호 | 계좌번호 | 금액 | 날짜·시간 | 고유어 | 평가 세트 NEM | 평가 세트 FLEURS |
+|---|---|---|---|---|---|---|---|---|
+| qwen3-asr-1.7b | 96.0 | 100 | 80 | 100 | 100 | 100 | 87.8 | 97.1 |
+| whisper-large-v3-turbo+NumFT | 94.0 | 100 | 80 | 100 | 100 | 90 | 95.2 | 95.6 |
+| qwen3-asr-1.7b+NumPrompt | 90.0 | 80 | 70 | 100 | 100 | 100 | 83.0 | 96.3 |
+| whisper-small+NumFT | 86.0 | 90 | 60 | 100 | 100 | 80 | 92.7 | 90.4 |
+| whisper-large-v3-turbo+NumPrompt | 86.0 | 90 | 50 | 90 | 100 | 100 | 91.1 | 96.3 |
+| whisper-large-v3-turbo | 86.0 | 90 | 60 | 90 | 90 | 100 | 90.4 | 95.6 |
+| whisper-large-v3 | 86.0 | 100 | 50 | 100 | 80 | 100 | 90.6 | 97.8 |
+| whisper-small+NumFTv2 | 82.0 | 70 | 60 | 100 | 100 | 80 | 91.5 | 89.0 |
+| whisper-small | 76.0 | 80 | 30 | 90 | 100 | 80 | 74.1 | 89.0 |
+| sensevoice-small | 76.0 | 100 | 60 | 70 | 70 | 80 | 78.0 | 86.0 |
+
+- **NumFT의 효과는 실제 목소리에서도 남습니다.** turbo 86.0 → 94.0, small 76.0 → 86.0입니다. 숫자를 처음부터 아라비아 숫자로 쓰기 때문에 NEM_strict도 높습니다 (turbo+NumFT 96.0, 파인튜닝 전 26.0).
+- **녹음 세트 1위는 파인튜닝하지 않은 Qwen3-ASR 1.7B입니다 (96.0).** 평가 세트 전체 NEM(87.8)보다 FLEURS(97.1)와 순서가 더 비슷합니다. 실제 사람 음성에서는 기본 모델의 일반 인식 능력이 크게 작용합니다. 다만 숫자를 한글로 쓰는 경우가 많아 NEM_strict는 28.0입니다.
+- **small은 v2가 v1보다 낮습니다 (86.0 → 82.0).** 평가 세트 FLEURS와 같은 방향입니다. turbo+NumFTv2는 Drive에 모델 파일이 남아 있지 않아 녹음 세트에 돌리지 못했습니다.
+- **K-ITN이 실제 음성에서는 값을 바꿉니다.** 평가 세트에서는 K-ITN이 NEM을 낮춘 시스템이 없었지만, 녹음 세트에서는 6개 시스템에서 2~4점 낮아집니다 (Qwen3-ASR 96.0 → 92.0, turbo 86.0 → 82.0). 숫자 뒤의 조사 `이`를 숫자 `2`로 바꾸는 경우입니다 (`육월 구일이야` → `6월 912야`, `…육 사 이에요` → `…4 2에요`). 평가 전용 세트라 K-ITN은 고치지 않고 기록만 합니다. NEM_strict는 여전히 크게 오릅니다 (Qwen3-ASR 28.0 → 84.0).
+- **모든 시스템이 틀린 문장은 하나입니다.** `rec_account_06`(`620-…`)을 10개 시스템 모두 `602`로 받아썼습니다. 녹음에서 숫자를 바꿔 읽었을 가능성이 있어 확인이 필요합니다.
+- **채점기 수정:** 이 세트에서 `세 줄`, `여섯 병`이 값이 맞는데도 오답으로 처리되는 것을 발견해, 채점기의 단위 목록에 `줄`과 `병`을 넣었습니다. 평가 세트와 dev 세트의 점수는 바뀌지 않습니다.
 
 ### K-ITN 수정 이력
 

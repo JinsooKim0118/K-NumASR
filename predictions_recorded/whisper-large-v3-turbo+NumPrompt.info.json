@@ -1,0 +1,10 @@
+{
+ "system": "whisper-large-v3-turbo+NumPrompt",
+ "model": "openai/whisper-large-v3-turbo",
+ "type": "whisper",
+ "prompt": true,
+ "model_itn": false,
+ "seconds": 16.2,
+ "device": "cuda",
+ "n": 50
+}

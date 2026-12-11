@@ -11,7 +11,7 @@
 |---|---|---|
 | 시스템 수 | 18 | 44 |
 | 1위 | whisper-large-v3-turbo+NumPrompt+K-ITN (표기 기준 84.9) | Hellcat+K-ITN (값 기준 96.6, 표기 기준 93.6) |
-| 우리 팀 최고 | whisper-large-v3-turbo+NumPrompt+K-ITN | whisper-large-v3-turbo+NumFTv2 (값 기준 95.6, 표기 기준 93.1) |
+| 우리 팀 최고 | whisper-large-v3-turbo+NumPrompt+K-ITN | whisper-large-v3-turbo+NumFTv2 (값 기준 95.9, 표기 기준 93.6) |
 | 주 지표 | 표기 기준 NEM | 값 기준 NEM (표기 기준은 NEM_strict로 함께 보고) |
 
 ## 1. 중간평가 시스템의 점수 변화
@@ -78,8 +78,8 @@
 |---|---|---|---|---|---|---|
 | 1 | Hellcat+K-ITN | 외부 팀 제출 | 96.6 | 93.6 | 96.0 | 97.8 |
 | 2 | Hellcat | 외부 팀 제출 | 96.6 | 93.1 | 96.0 | 97.8 |
-| 3 | whisper-large-v3-turbo+NumFTv2 | 숫자 파인튜닝 (NumFT) | 95.6 | 93.1 | 97.0 | 92.6 |
-| 4 | whisper-large-v3-turbo+NumFTv2+K-ITN | 숫자 파인튜닝 (NumFT) | 95.6 | 92.9 | 97.0 | 92.6 |
+| 3 | whisper-large-v3-turbo+NumFTv2 | 숫자 파인튜닝 (NumFT) | 95.9 | 93.6 | 97.0 | 93.4 |
+| 4 | whisper-large-v3-turbo+NumFTv2+K-ITN | 숫자 파인튜닝 (NumFT) | 95.4 | 93.1 | 97.0 | 91.9 |
 | 5 | whisper-large-v3-turbo+NumFT | 숫자 파인튜닝 (NumFT) | 95.2 | 93.1 | 95.0 | 95.6 |
 | 6 | whisper-large-v3-turbo+NumFT+K-ITN | 숫자 파인튜닝 (NumFT) | 95.2 | 92.4 | 95.0 | 95.6 |
 | 7 | whisper-small+NumFT | 숫자 파인튜닝 (NumFT) | 92.7 | 89.0 | 93.7 | 90.4 |

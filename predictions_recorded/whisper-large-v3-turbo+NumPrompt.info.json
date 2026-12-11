@@ -4,7 +4,7 @@
  "type": "whisper",
  "prompt": true,
  "model_itn": false,
- "seconds": 16.2,
+ "seconds": 15.2,
  "device": "cuda",
  "n": 50
 }

@@ -1,0 +1,50 @@
+{"id": "rec_phone_01", "category": "phone", "ref": "택배 기사님 번호가 010-4827-3159예요.", "hyp": "택배 기사님 번호가 010-4827-3159예요."}
+{"id": "rec_phone_02", "category": "phone", "ref": "학원 원장님 연락처는 010-6093-2748입니다.", "hyp": "학원 원장님 연락처는 010-6093-2748입니다."}
+{"id": "rec_phone_03", "category": "phone", "ref": "가게 전화번호는 02-735-8164이에요.", "hyp": "가게 전화번호는 02-735-8164이에요."}
+{"id": "rec_phone_04", "category": "phone", "ref": "부산 사무실 번호는 051-628-4097로 바뀌었어요.", "hyp": "부산 사무실 번호는 0551-628-4097로 바뀌었어요."}
+{"id": "rec_phone_05", "category": "phone", "ref": "카드 분실 신고는 1588-4610으로 하세요.", "hyp": "카드 분실 신고는 1588-4610으로 하세요."}
+{"id": "rec_phone_06", "category": "phone", "ref": "아까 010-2359-8806에서 부재중 전화가 왔어.", "hyp": "아까 010-2359-8806에서 부재중 전화가 왔어."}
+{"id": "rec_phone_07", "category": "phone", "ref": "제주 숙소는 064-713-5280으로 예약했어요.", "hyp": "제주 숙소는 064-713-5280으로 예약했어요."}
+{"id": "rec_phone_08", "category": "phone", "ref": "동생 새 번호는 010-7140-6392야.", "hyp": "동생 새 번호는 010-7140-6392이야."}
+{"id": "rec_phone_09", "category": "phone", "ref": "병원 예약 문의는 031-947-2615입니다.", "hyp": "병원 예약 문의는 031-947-22615입니다."}
+{"id": "rec_phone_10", "category": "phone", "ref": "인터넷 전화 070-8251-4973으로 연락 주세요.", "hyp": "인터넷 전화 070-8251-4973으로 연락 주세요."}
+{"id": "rec_account_01", "category": "account", "ref": "월세는 국민은행 527801-04-193846으로 보내면 돼.", "hyp": "월스는 국민은행 5278-01-04-1938-46으로 보내는 돼."}
+{"id": "rec_account_02", "category": "account", "ref": "회비 계좌는 신한은행 110-482-659031입니다.", "hyp": "회비 계좌는 신한은행 110-48-2-659031입니다."}
+{"id": "rec_account_03", "category": "account", "ref": "환급금은 농협 352-0917-4826-13으로 들어옵니다.", "hyp": "환급금은 농협 352-0917-48-16-13로 들어옵니다."}
+{"id": "rec_account_04", "category": "account", "ref": "카카오뱅크 3333-07-5841296으로 송금해 줘.", "hyp": "카카오뱅크 3333-07-58-41-296으로 송금해 줘."}
+{"id": "rec_account_05", "category": "account", "ref": "우리은행 1002-863-470159가 제 계좌예요.", "hyp": "우리 은행 1002-863-47-0159가 제 계좌예요."}
+{"id": "rec_account_06", "category": "account", "ref": "하나은행 620-381094-57107로 입금 부탁드려요.", "hyp": "하나은행 620-38-1094-57107로 입금 부탁드려요."}
+{"id": "rec_account_07", "category": "account", "ref": "토스뱅크 1000-4729-6015로 정산할게.", "hyp": "두스뱅크 1000-47-29-6015로 정산할게."}
+{"id": "rec_account_08", "category": "account", "ref": "기업은행 018-095274-01-026이 법인 계좌입니다.", "hyp": "기업은행 018-095274-01-02162 법인 계좌입니다."}
+{"id": "rec_account_09", "category": "account", "ref": "축의금은 우체국 104538-02-271904로 받습니다.", "hyp": "주기금은 우체국 104538-02-271904로 받습니다."}
+{"id": "rec_account_10", "category": "account", "ref": "새마을금고 9002-1847-36152로 이체했어요.", "hyp": "새마을금고 900-22-1847-36-1525 이체했어요."}
+{"id": "rec_amount_01", "category": "amount", "ref": "커피 원두 값이 9,000원이에요.", "hyp": "커피 원두 값이 9,000원이에요."}
+{"id": "rec_amount_02", "category": "amount", "ref": "택시비가 13,700원 나왔어.", "hyp": "택시비가 13,700원 나왔어."}
+{"id": "rec_amount_03", "category": "amount", "ref": "이번 달 전기 요금은 48,260원입니다.", "hyp": "이번 달 전기 요금은 48,260원입니다."}
+{"id": "rec_amount_04", "category": "amount", "ref": "노트북을 1,390,000원에 샀어요.", "hyp": "노트북을 1,390,000원에 샀어요."}
+{"id": "rec_amount_05", "category": "amount", "ref": "전세 보증금이 250,000,000원이래.", "hyp": "전세 보증금이 250,000,000원이래."}
+{"id": "rec_amount_06", "category": "amount", "ref": "점심값으로 각자 12,500원씩 내자.", "hyp": "점심값으로 각자 12,500원씩 내자."}
+{"id": "rec_amount_07", "category": "amount", "ref": "중고차 가격은 8,750,000원입니다.", "hyp": "중고차 가격은 8,750,000원입니다."}
+{"id": "rec_amount_08", "category": "amount", "ref": "적금 만기 금액이 36,400,000원이에요.", "hyp": "접금 만기 금액이 36,400,000원이에요."}
+{"id": "rec_amount_09", "category": "amount", "ref": "주차비 2,400원 결제해 주세요.", "hyp": "주차비 2,400원 결제해 주세요."}
+{"id": "rec_amount_10", "category": "amount", "ref": "올해 연봉이 52,000,000원으로 올랐어.", "hyp": "올해 연봉이 5,200만원으로 올랐어."}
+{"id": "rec_datetime_01", "category": "datetime", "ref": "시험은 2027년 1월 18일에 봐요.", "hyp": "시험은 2027년 1월 18일에 봐요."}
+{"id": "rec_datetime_02", "category": "datetime", "ref": "엄마 생신이 6월 9일이야.", "hyp": "엄마 생신이 6월 9일이야."}
+{"id": "rec_datetime_03", "category": "datetime", "ref": "회사는 2019년 10월 21일에 입사했어요.", "hyp": "회사는 2019년 10월 21일에 입사했어요."}
+{"id": "rec_datetime_04", "category": "datetime", "ref": "택배는 12월 3일 도착 예정입니다.", "hyp": "택배는 12월 3일 도착 예정입니다."}
+{"id": "rec_datetime_05", "category": "datetime", "ref": "졸업식은 2026년 2월 24일입니다.", "hyp": "졸업식은 2026년 2월 24일입니다."}
+{"id": "rec_datetime_06", "category": "datetime", "ref": "내일 오전 8시 40분에 출발하자.", "hyp": "내일 오전 8시 40분에 출발하자."}
+{"id": "rec_datetime_07", "category": "datetime", "ref": "영화는 오후 9시 15분에 시작해.", "hyp": "영화는 오후 9시 15분에 시작해."}
+{"id": "rec_datetime_08", "category": "datetime", "ref": "진료 예약은 오전 11시 20분이에요.", "hyp": "진료 예약은 오전 11시 20분이에요."}
+{"id": "rec_datetime_09", "category": "datetime", "ref": "막차가 밤 11시 52분에 끊겨.", "hyp": "막차가 밤 11시 52분에 끊겨."}
+{"id": "rec_datetime_10", "category": "datetime", "ref": "회의를 오후 4시 5분으로 미뤘어요.", "hyp": "회의를 오후 4시 5분으로 미뤘어요."}
+{"id": "rec_native_01", "category": "native", "ref": "우리 할아버지는 올해 87살이세요.", "hyp": "우리 할아버지는 올해 87살이세요."}
+{"id": "rec_native_02", "category": "native", "ref": "조카가 이번에 6살이 됐어요.", "hyp": "조카가 이번에 6살이 됐어요."}
+{"id": "rec_native_03", "category": "native", "ref": "동아리 신입생이 14명 들어왔어.", "hyp": "동아리 신입생이 14명 들어왔어."}
+{"id": "rec_native_04", "category": "native", "ref": "김밥 3줄이랑 라면 2개 주세요.", "hyp": "김밥 3줄이랑 라면 2개 주세요."}
+{"id": "rec_native_05", "category": "native", "ref": "고양이를 4마리 키우고 있어요.", "hyp": "고양이를 4마리 키우고 있어요."}
+{"id": "rec_native_06", "category": "native", "ref": "오늘 물을 8잔이나 마셨어.", "hyp": "오늘 물을 8t이나 마셨어."}
+{"id": "rec_native_07", "category": "native", "ref": "책을 매달 5권씩 읽어요.", "hyp": "책을 매달 5권씩 읽어요."}
+{"id": "rec_native_08", "category": "native", "ref": "계단을 하루에 11번 오르내려요.", "hyp": "계단을 하루에 11번 올라 내려요."}
+{"id": "rec_native_09", "category": "native", "ref": "맥주 6병만 더 시킬까?", "hyp": "맥주 6백만 더 시킬까?"}
+{"id": "rec_native_10", "category": "native", "ref": "우리 반 학생은 모두 32명입니다.", "hyp": "우리 반 학생은 모두 32명입니다."}

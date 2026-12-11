@@ -1,9 +1,9 @@
 | rank | system | NEM | NEM_syn | NEM_fleurs | NEM_strict | ItemAcc | DER | CER | NEM_phone | NEM_account | NEM_amount | NEM_datetime | NEM_native |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | whisper-large-v3-turbo+NumFTv2 | 95.6 | 95.6 | nan | 95.5 | 96.1 | 0.6 | 0.5 | 97.0 | 91.5 | 98.0 | 100.0 | 100.0 |
-| 2 | whisper-large-v3-turbo+NumFTv2+K-ITN | 95.5 | 95.5 | nan | 95.3 | 96.1 | 0.6 | 0.5 | 96.5 | 91.5 | 98.0 | 100.0 | 100.0 |
-| 3 | whisper-large-v3-turbo+NumFT | 94.7 | 94.7 | nan | 94.4 | 95.3 | 0.6 | 0.4 | 96.5 | 89.5 | 98.0 | 100.0 | 100.0 |
-| 4 | whisper-large-v3-turbo+NumFT+K-ITN | 94.7 | 94.7 | nan | 94.4 | 95.3 | 0.6 | 0.4 | 96.5 | 89.5 | 98.0 | 100.0 | 100.0 |
+| 1 | whisper-large-v3-turbo+NumFT | 94.7 | 94.7 | nan | 94.4 | 95.3 | 0.6 | 0.4 | 96.5 | 89.5 | 98.0 | 100.0 | 100.0 |
+| 2 | whisper-large-v3-turbo+NumFT+K-ITN | 94.7 | 94.7 | nan | 94.4 | 95.3 | 0.6 | 0.4 | 96.5 | 89.5 | 98.0 | 100.0 | 100.0 |
+| 3 | whisper-large-v3-turbo+NumFTv2 | 92.7 | 92.7 | nan | 92.5 | 93.6 | 0.9 | 0.5 | 92.5 | 88.5 | 96.0 | 100.0 | 100.0 |
+| 4 | whisper-large-v3-turbo+NumFTv2+K-ITN | 92.7 | 92.7 | nan | 92.5 | 93.6 | 0.9 | 0.5 | 92.5 | 88.5 | 96.0 | 100.0 | 100.0 |
 | 5 | whisper-small+NumFTv2 | 90.0 | 90.0 | nan | 89.8 | 91.3 | 1.8 | 2.7 | 92.5 | 83.0 | 88.0 | 100.0 | 100.0 |
 | 6 | whisper-small+NumFT | 89.6 | 89.6 | nan | 89.6 | 91.0 | 1.4 | 2.3 | 93.5 | 80.5 | 92.0 | 98.0 | 100.0 |
 | 7 | whisper-small+NumFT+K-ITN | 89.6 | 89.6 | nan | 89.6 | 91.0 | 1.4 | 2.3 | 93.5 | 80.5 | 92.0 | 98.0 | 100.0 |

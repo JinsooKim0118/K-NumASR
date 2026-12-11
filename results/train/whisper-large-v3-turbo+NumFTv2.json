@@ -18,7 +18,7 @@
    "data/recorded/sentences.csv",
    "dev_data/synthetic/metadata.csv"
   ],
-  "out": "checkpoints/whisper-large-v3-turbo+NumFTv2",
+  "out": "/content/ckpt_local/whisper-large-v3-turbo+NumFTv2",
   "epochs": 3,
   "batch_size": 8,
   "grad_accum": 2,
@@ -31,7 +31,7 @@
   "workers": 2,
   "seed": 7
  },
- "seconds": 7796.3,
+ "seconds": 7805.1,
  "history": [
   {
    "step": 0,
@@ -39,38 +39,38 @@
   },
   {
    "step": 166,
-   "train_loss": 0.21775062781119023,
-   "val_loss": 0.15276766299004002
+   "train_loss": 0.21491396924794978,
+   "val_loss": 0.15223647046035954
   },
   {
    "step": 332,
-   "train_loss": 0.1394527323701116,
-   "val_loss": 0.119077718344384
+   "train_loss": 0.14020530063888978,
+   "val_loss": 0.11878391724478986
   },
   {
    "step": 498,
-   "train_loss": 0.0768057351661229,
-   "val_loss": 0.11416311210819653
+   "train_loss": 0.0777530696604917,
+   "val_loss": 0.10541656646611434
   },
   {
    "step": 664,
-   "train_loss": 0.07430585162119424,
-   "val_loss": 0.09565460009367338
+   "train_loss": 0.06870976472077106,
+   "val_loss": 0.09460345965011843
   },
   {
    "step": 830,
-   "train_loss": 0.037635226461177985,
-   "val_loss": 0.08772223552888525
+   "train_loss": 0.037275818334184085,
+   "val_loss": 0.0855084921166833
   },
   {
    "step": 996,
-   "train_loss": 0.03414323075999876,
-   "val_loss": 0.08480433000118605
+   "train_loss": 0.03420362393974876,
+   "val_loss": 0.08285761627900813
   },
   {
    "step": 1001,
-   "train_loss": 0.02438804252888076,
-   "val_loss": 0.08462841957474926
+   "train_loss": 0.024171444214880468,
+   "val_loss": 0.0829612239463521
   }
  ]
 }

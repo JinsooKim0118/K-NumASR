@@ -1,8 +1,8 @@
 rank,system,NEM,NEM_syn,NEM_fleurs,NEM_strict,ItemAcc,DER,CER,NEM_phone,NEM_account,NEM_amount,NEM_datetime,NEM_native
-1,whisper-large-v3-turbo+NumFTv2,95.64,95.64,nan,95.45,96.14,0.59,0.47,97.00,91.50,98.00,100.00,100.00
-2,whisper-large-v3-turbo+NumFTv2+K-ITN,95.45,95.45,nan,95.27,96.14,0.61,0.47,96.50,91.50,98.00,100.00,100.00
-3,whisper-large-v3-turbo+NumFT,94.73,94.73,nan,94.36,95.34,0.65,0.43,96.50,89.50,98.00,100.00,100.00
-4,whisper-large-v3-turbo+NumFT+K-ITN,94.73,94.73,nan,94.36,95.34,0.65,0.43,96.50,89.50,98.00,100.00,100.00
+1,whisper-large-v3-turbo+NumFT,94.73,94.73,nan,94.36,95.34,0.65,0.43,96.50,89.50,98.00,100.00,100.00
+2,whisper-large-v3-turbo+NumFT+K-ITN,94.73,94.73,nan,94.36,95.34,0.65,0.43,96.50,89.50,98.00,100.00,100.00
+3,whisper-large-v3-turbo+NumFTv2,92.73,92.73,nan,92.55,93.57,0.95,0.52,92.50,88.50,96.00,100.00,100.00
+4,whisper-large-v3-turbo+NumFTv2+K-ITN,92.73,92.73,nan,92.55,93.57,0.95,0.52,92.50,88.50,96.00,100.00,100.00
 5,whisper-small+NumFTv2,90.00,90.00,nan,89.82,91.32,1.79,2.74,92.50,83.00,88.00,100.00,100.00
 6,whisper-small+NumFT,89.64,89.64,nan,89.64,91.00,1.37,2.26,93.50,80.50,92.00,98.00,100.00
 7,whisper-small+NumFT+K-ITN,89.64,89.64,nan,89.64,91.00,1.37,2.26,93.50,80.50,92.00,98.00,100.00

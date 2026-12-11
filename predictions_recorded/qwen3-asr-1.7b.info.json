@@ -4,7 +4,7 @@
  "type": "qwen",
  "prompt": false,
  "model_itn": false,
- "seconds": 60.5,
+ "seconds": 52.9,
  "device": "cuda",
  "n": 50
 }

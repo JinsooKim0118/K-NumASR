@@ -1,135 +1,5 @@
 [
  {
-  "system": "whisper-large-v3-turbo+NumFTv2",
-  "model": "checkpoints/whisper-large-v3-turbo+NumFTv2",
-  "prompt": false,
-  "itn": false,
-  "overall": {
-   "n": 550,
-   "NEM": 95.63636363636364,
-   "NEM_strict": 95.45454545454545,
-   "ItemAcc": 96.14147909967846,
-   "DER": 0.5887939221272555,
-   "CER": 0.47198671444803775
-  },
-  "synthetic": {
-   "n": 550,
-   "NEM": 95.63636363636364,
-   "NEM_strict": 95.45454545454545,
-   "ItemAcc": 96.14147909967846,
-   "DER": 0.5887939221272555,
-   "CER": 0.47198671444803775
-  },
-  "fleurs": {},
-  "by_category": {
-   "phone": {
-    "n": 200,
-    "NEM": 97.0,
-    "NEM_strict": 96.5,
-    "ItemAcc": 97.0,
-    "DER": 0.3976143141153082,
-    "CER": 0.3364389233954451
-   },
-   "account": {
-    "n": 200,
-    "NEM": 91.5,
-    "NEM_strict": 91.5,
-    "ItemAcc": 91.5,
-    "DER": 0.7716049382716049,
-    "CER": 0.5862953462806889
-   },
-   "amount": {
-    "n": 50,
-    "NEM": 98.0,
-    "NEM_strict": 98.0,
-    "ItemAcc": 98.0,
-    "DER": 0.8875739644970414,
-    "CER": 0.3640776699029126
-   },
-   "datetime": {
-    "n": 50,
-    "NEM": 100.0,
-    "NEM_strict": 100.0,
-    "ItemAcc": 100.0,
-    "DER": 0.0,
-    "CER": 0.6226650062266501
-   },
-   "native": {
-    "n": 50,
-    "NEM": 100.0,
-    "NEM_strict": 100.0,
-    "ItemAcc": 100.0,
-    "DER": 0.0,
-    "CER": 0.2032520325203252
-   }
-  }
- },
- {
-  "system": "whisper-large-v3-turbo+NumFTv2+K-ITN",
-  "model": "checkpoints/whisper-large-v3-turbo+NumFTv2",
-  "prompt": false,
-  "itn": true,
-  "overall": {
-   "n": 550,
-   "NEM": 95.45454545454545,
-   "NEM_strict": 95.27272727272727,
-   "ItemAcc": 96.14147909967846,
-   "DER": 0.6077872744539411,
-   "CER": 0.47198671444803775
-  },
-  "synthetic": {
-   "n": 550,
-   "NEM": 95.45454545454545,
-   "NEM_strict": 95.27272727272727,
-   "ItemAcc": 96.14147909967846,
-   "DER": 0.6077872744539411,
-   "CER": 0.47198671444803775
-  },
-  "fleurs": {},
-  "by_category": {
-   "phone": {
-    "n": 200,
-    "NEM": 96.5,
-    "NEM_strict": 96.0,
-    "ItemAcc": 97.0,
-    "DER": 0.44731610337972166,
-    "CER": 0.3364389233954451
-   },
-   "account": {
-    "n": 200,
-    "NEM": 91.5,
-    "NEM_strict": 91.5,
-    "ItemAcc": 91.5,
-    "DER": 0.7716049382716049,
-    "CER": 0.5862953462806889
-   },
-   "amount": {
-    "n": 50,
-    "NEM": 98.0,
-    "NEM_strict": 98.0,
-    "ItemAcc": 98.0,
-    "DER": 0.8875739644970414,
-    "CER": 0.3640776699029126
-   },
-   "datetime": {
-    "n": 50,
-    "NEM": 100.0,
-    "NEM_strict": 100.0,
-    "ItemAcc": 100.0,
-    "DER": 0.0,
-    "CER": 0.6226650062266501
-   },
-   "native": {
-    "n": 50,
-    "NEM": 100.0,
-    "NEM_strict": 100.0,
-    "ItemAcc": 100.0,
-    "DER": 0.0,
-    "CER": 0.2032520325203252
-   }
-  }
- },
- {
   "system": "whisper-large-v3-turbo+NumFT",
   "model": "checkpoints/whisper-large-v3-turbo+NumFT",
   "prompt": false,
@@ -256,6 +126,136 @@
     "ItemAcc": 100.0,
     "DER": 0.0,
     "CER": 0.8130081300813008
+   }
+  }
+ },
+ {
+  "system": "whisper-large-v3-turbo+NumFTv2",
+  "model": "/content/ckpt_local/whisper-large-v3-turbo+NumFTv2",
+  "prompt": false,
+  "itn": false,
+  "overall": {
+   "n": 550,
+   "NEM": 92.72727272727273,
+   "NEM_strict": 92.54545454545455,
+   "ItemAcc": 93.56913183279742,
+   "DER": 0.949667616334283,
+   "CER": 0.5156891880080413
+  },
+  "synthetic": {
+   "n": 550,
+   "NEM": 92.72727272727273,
+   "NEM_strict": 92.54545454545455,
+   "ItemAcc": 93.56913183279742,
+   "DER": 0.949667616334283,
+   "CER": 0.5156891880080413
+  },
+  "fleurs": {},
+  "by_category": {
+   "phone": {
+    "n": 200,
+    "NEM": 92.5,
+    "NEM_strict": 92.0,
+    "ItemAcc": 92.5,
+    "DER": 1.0934393638170974,
+    "CER": 0.5693581780538303
+   },
+   "account": {
+    "n": 200,
+    "NEM": 88.5,
+    "NEM_strict": 88.5,
+    "ItemAcc": 88.5,
+    "DER": 1.0030864197530864,
+    "CER": 0.5679736167094174
+   },
+   "amount": {
+    "n": 50,
+    "NEM": 96.0,
+    "NEM_strict": 96.0,
+    "ItemAcc": 96.0,
+    "DER": 0.591715976331361,
+    "CER": 0.24271844660194175
+   },
+   "datetime": {
+    "n": 50,
+    "NEM": 100.0,
+    "NEM_strict": 100.0,
+    "ItemAcc": 100.0,
+    "DER": 0.0,
+    "CER": 0.12453300124533001
+   },
+   "native": {
+    "n": 50,
+    "NEM": 100.0,
+    "NEM_strict": 100.0,
+    "ItemAcc": 100.0,
+    "DER": 0.0,
+    "CER": 0.6097560975609756
+   }
+  }
+ },
+ {
+  "system": "whisper-large-v3-turbo+NumFTv2+K-ITN",
+  "model": "/content/ckpt_local/whisper-large-v3-turbo+NumFTv2",
+  "prompt": false,
+  "itn": true,
+  "overall": {
+   "n": 550,
+   "NEM": 92.72727272727273,
+   "NEM_strict": 92.54545454545455,
+   "ItemAcc": 93.56913183279742,
+   "DER": 0.949667616334283,
+   "CER": 0.5156891880080413
+  },
+  "synthetic": {
+   "n": 550,
+   "NEM": 92.72727272727273,
+   "NEM_strict": 92.54545454545455,
+   "ItemAcc": 93.56913183279742,
+   "DER": 0.949667616334283,
+   "CER": 0.5156891880080413
+  },
+  "fleurs": {},
+  "by_category": {
+   "phone": {
+    "n": 200,
+    "NEM": 92.5,
+    "NEM_strict": 92.0,
+    "ItemAcc": 92.5,
+    "DER": 1.0934393638170974,
+    "CER": 0.5693581780538303
+   },
+   "account": {
+    "n": 200,
+    "NEM": 88.5,
+    "NEM_strict": 88.5,
+    "ItemAcc": 88.5,
+    "DER": 1.0030864197530864,
+    "CER": 0.5679736167094174
+   },
+   "amount": {
+    "n": 50,
+    "NEM": 96.0,
+    "NEM_strict": 96.0,
+    "ItemAcc": 96.0,
+    "DER": 0.591715976331361,
+    "CER": 0.24271844660194175
+   },
+   "datetime": {
+    "n": 50,
+    "NEM": 100.0,
+    "NEM_strict": 100.0,
+    "ItemAcc": 100.0,
+    "DER": 0.0,
+    "CER": 0.12453300124533001
+   },
+   "native": {
+    "n": 50,
+    "NEM": 100.0,
+    "NEM_strict": 100.0,
+    "ItemAcc": 100.0,
+    "DER": 0.0,
+    "CER": 0.6097560975609756
    }
   }
  },

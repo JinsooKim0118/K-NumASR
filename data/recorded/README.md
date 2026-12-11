@@ -7,6 +7,13 @@
 - 문장 50개(5개 유형 × 10)는 평가·학습 세트의 어떤 문장과도, 어떤 문장 틀과도 겹치지 않습니다.
 - 정답 숫자 값은 다른 세트처럼 `annotate_numbers.py`가 문장에서 자동으로 만듭니다.
 
+## 녹음 현황
+
+- 화자 1명(`A`)이 휴대폰 음성 메모로 50문장을 모두 녹음했습니다 (2026-12-11).
+- `audio/`에 16 kHz 모노 FLAC으로 변환해 넣었습니다. `metadata.csv`는 문장과 음성 파일을, `numbers.jsonl`은 `annotate_numbers.py`가 만든 정답 숫자 값을 담습니다.
+- 받은 파일 이름(`전화번호1.m4a` 등)을 문장 id로 바꿀 때, `전화번호1`과 `전화번호2`의 내용이 서로 바뀌어 있어 맞바꿨습니다. 내용은 whisper-tiny 전사로 문장과 대조해 확인했습니다.
+- 실행: `notebooks/K_NumASR_Recorded.ipynb` (결과는 `predictions_recorded/`, `results_recorded/`).
+
 ## 녹음 방법
 
 1. 조용한 방에서 휴대폰 음성 메모 앱으로 녹음합니다. 파일 형식은 m4a, mp3, wav 모두 괜찮습니다.

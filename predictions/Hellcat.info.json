@@ -1,7 +1,8 @@
 {
  "system": "Hellcat",
- "model": "Qwen/Qwen3-ASR-1.7B (fine-tuned)",
+ "model": "Qwen/Qwen3-ASR-1.7B (fine-tuned) + openai/whisper-large-v3-turbo (fine-tuned), character-level vote",
  "prompt": false,
  "device": "cuda",
- "n": 436
+ "n": 436,
+ "note": "Two fine-tuned models, each run at 5 playback speeds (0.9, 0.95, 1.0, 1.05, 1.1); the 10 transcripts per clip are aligned and voted per character with equal weights. Qwen3-ASR-1.7B: the LoRA model of our earlier submission. whisper-large-v3-turbo: trained with this repository's scripts/train_whisper.py on our own data (3,268 self-made TTS clips + 2,080 FLEURS ko train clips; the script's check against the evaluation sentences passed). The voting setup was chosen on dev_data/synthetic only (NEM 93.09 single Qwen -> 94.91 voted); the dev set was not trained on. Benchmark audio/answers and FLEURS dev/test were not used for training."
 }

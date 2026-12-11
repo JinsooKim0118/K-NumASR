@@ -182,16 +182,16 @@ python scripts/analyze_errors.py --details results_dev/details/whisper-large-v3-
 
 ## Results
 
-Colab GPU에서 측정했습니다. Whisper와 wav2vec2는 greedy decoding(fp16), 비교 모델은 L4 GPU에서 각 패키지의 기본 디코딩 설정(Qwen3-ASR는 bf16)을 썼습니다. 단위는 %이고, 전체 NEM(값 기준) 순으로 정렬했습니다. NEM이 같으면 DER이 낮은 쪽이 위입니다. `Hellcat`은 다른 팀이 [PR #1](https://github.com/JinsooKim0118/K-NumASR/pull/1)로 제출한 예측 파일(`predictions/Hellcat.*`)을 이 저장소의 채점기로 다시 채점한 결과입니다. `+NumFT`는 숫자 파인튜닝한 모델입니다 (아래 "숫자 파인튜닝" 참고).
+Colab GPU에서 측정했습니다. Whisper와 wav2vec2는 greedy decoding(fp16), 비교 모델은 L4 GPU에서 각 패키지의 기본 디코딩 설정(Qwen3-ASR는 bf16)을 썼습니다. 단위는 %이고, 전체 NEM(값 기준) 순으로 정렬했습니다. NEM이 같으면 DER이 낮은 쪽이 위입니다. `Hellcat`은 다른 팀이 [PR #1](https://github.com/JinsooKim0118/K-NumASR/pull/1)로 제출하고 [PR #2](https://github.com/JinsooKim0118/K-NumASR/pull/2)로 갱신한 예측 파일(`predictions/Hellcat.*`)을 이 저장소의 채점기로 다시 채점한 결과입니다. 이 표에서 유일하게 두 모델을 합친 앙상블입니다. `+NumFT`는 숫자 파인튜닝한 모델입니다 (아래 "숫자 파인튜닝" 참고).
 
 | rank | system | NEM | NEM_syn | NEM_fleurs | NEM_strict | ItemAcc | DER | CER | NEM_phone | NEM_account | NEM_amount | NEM_datetime | NEM_native |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | whisper-large-v3-turbo+NumFTv2 | 95.6 | 97.0 | 92.6 | 93.1 | 96.9 | 2.4 | 4.4 | 98.3 | 88.3 | 98.3 | 100.0 | 100.0 |
-| 2 | whisper-large-v3-turbo+NumFTv2+K-ITN | 95.6 | 97.0 | 92.6 | 92.9 | 96.9 | 2.4 | 4.4 | 98.3 | 88.3 | 98.3 | 100.0 | 100.0 |
-| 3 | whisper-large-v3-turbo+NumFT | 95.2 | 95.0 | 95.6 | 93.1 | 96.6 | 1.9 | 4.3 | 95.0 | 81.7 | 98.3 | 100.0 | 100.0 |
-| 4 | whisper-large-v3-turbo+NumFT+K-ITN | 95.2 | 95.0 | 95.6 | 92.4 | 96.6 | 2.4 | 4.4 | 95.0 | 81.7 | 98.3 | 100.0 | 100.0 |
-| 5 | Hellcat+K-ITN | 94.7 | 94.3 | 95.6 | 90.4 | 96.8 | 3.4 | 4.5 | 91.7 | 83.3 | 96.7 | 100.0 | 100.0 |
-| 6 | Hellcat | 94.7 | 94.3 | 95.6 | 89.4 | 96.8 | 3.7 | 4.6 | 91.7 | 83.3 | 96.7 | 100.0 | 100.0 |
+| 1 | Hellcat+K-ITN | 96.6 | 96.0 | 97.8 | 93.6 | 97.9 | 2.4 | 4.2 | 96.7 | 85.0 | 98.3 | 100.0 | 100.0 |
+| 2 | Hellcat | 96.6 | 96.0 | 97.8 | 93.1 | 97.9 | 2.6 | 4.2 | 96.7 | 85.0 | 98.3 | 100.0 | 100.0 |
+| 3 | whisper-large-v3-turbo+NumFTv2 | 95.6 | 97.0 | 92.6 | 93.1 | 96.9 | 2.4 | 4.4 | 98.3 | 88.3 | 98.3 | 100.0 | 100.0 |
+| 4 | whisper-large-v3-turbo+NumFTv2+K-ITN | 95.6 | 97.0 | 92.6 | 92.9 | 96.9 | 2.4 | 4.4 | 98.3 | 88.3 | 98.3 | 100.0 | 100.0 |
+| 5 | whisper-large-v3-turbo+NumFT | 95.2 | 95.0 | 95.6 | 93.1 | 96.6 | 1.9 | 4.3 | 95.0 | 81.7 | 98.3 | 100.0 | 100.0 |
+| 6 | whisper-large-v3-turbo+NumFT+K-ITN | 95.2 | 95.0 | 95.6 | 92.4 | 96.6 | 2.4 | 4.4 | 95.0 | 81.7 | 98.3 | 100.0 | 100.0 |
 | 7 | whisper-small+NumFT | 92.7 | 93.7 | 90.4 | 89.0 | 95.2 | 3.3 | 6.7 | 93.3 | 85.0 | 95.0 | 95.0 | 100.0 |
 | 8 | whisper-small+NumFT+K-ITN | 92.7 | 93.7 | 90.4 | 89.4 | 95.2 | 3.4 | 6.8 | 93.3 | 85.0 | 95.0 | 95.0 | 100.0 |
 | 9 | whisper-small+NumFTv2 | 91.5 | 92.7 | 89.0 | 88.1 | 94.5 | 3.9 | 6.9 | 91.7 | 80.0 | 96.7 | 95.0 | 100.0 |
@@ -236,7 +236,7 @@ Colab GPU에서 측정했습니다. Whisper와 wav2vec2는 greedy decoding(fp16)
 - Qwen3-ASR는 K-ITN으로 NEM 자체도 오릅니다 (1.7B 87.8 → 88.8). `스무여덟 개`(스물여덟의 비표준 표기), `삼십 세 살`(한자어와 고유어 혼용)처럼 채점기가 인정하지 않는 표기를 K-ITN이 숫자(`28개`, `33살`)로 바꾸기 때문입니다.
 - NumPrompt는 Whisper large-v3-turbo에서는 NEM을 올렸지만 (90.4 → 91.1) Whisper small (74.1 → 71.8)과 Qwen3-ASR 1.7B (87.8 → 83.0)에서는 낮춥니다. Qwen은 전화번호 (63.3 → 45.0)와 고유어 수량 (90.0 → 83.3)이 떨어졌습니다. SenseVoice의 내장 ITN(`+ModelITN`)도 NEM을 올리지 못했습니다 (78.0 → 77.3).
 - Omnilingual ASR LLM과 SeamlessM4T는 FLEURS(80.9, 87.5)보다 합성 세트(67.7, 50.3)에서 크게 떨어집니다. SeamlessM4T는 계좌번호(11.7)와 금액(58.3), Omnilingual CTC는 금액(16.7)에서 특히 약합니다.
-- 전체 NEM 1위는 `whisper-large-v3-turbo+NumFTv2`입니다 (95.6). 다만 v2는 합성 세트만 오르고 실제 음성인 FLEURS는 내려갔습니다. 아래 "NumFT v2: 합성은 오르고 실제 음성은 내려갔다"를 참고하세요. 이 점을 고려하면 균형이 더 좋은 시스템은 v1인 `whisper-large-v3-turbo+NumFT`입니다 (NEM 95.2).
+- 전체 NEM 1위는 외부 제출 `Hellcat`입니다 (96.6, 아래 참고). 이 저장소의 시스템 중에서는 `whisper-large-v3-turbo+NumFTv2`가 가장 높습니다 (95.6). 다만 v2는 합성 세트만 오르고 실제 음성인 FLEURS는 내려갔습니다. 아래 "NumFT v2: 합성은 오르고 실제 음성은 내려갔다"를 참고하세요. 이 점을 고려하면 균형이 더 좋은 시스템은 v1인 `whisper-large-v3-turbo+NumFT`입니다 (NEM 95.2).
 - v1 `whisper-large-v3-turbo+NumFT`의 결과는 다음과 같습니다 (NEM 95.2).
   - 같은 모델의 파인튜닝 전(90.4)보다 합성 세트가 올랐고(88.0 → 95.0), 실제 음성인 FLEURS는 떨어지지 않았습니다(95.6 → 95.6).
   - 학습 음성(다국어 음성 7종)과 평가 음성(ko-KR 음성 3종)은 서로 다릅니다.
@@ -248,7 +248,12 @@ Colab GPU에서 측정했습니다. Whisper와 wav2vec2는 greedy decoding(fp16)
   - 계좌번호는 85.0으로 turbo+NumFT(81.7)보다도 높습니다. 다만 dev 세트에서는 turbo+NumFT가 높습니다(80.5 대 89.5).
   - FLEURS는 large-v3 계열(95.6~97.8)보다 낮아서, 일반 문장 인식은 여전히 큰 모델이 낫습니다.
 - NumFT 모델에서는 K-ITN이 NEM_strict를 오히려 낮춥니다 (turbo 93.1 → 92.4). 모델이 FLEURS 정답처럼 `4만 명`, `다섯 번째`로 쓰는데 K-ITN이 이를 `40000명`, `5번째`로 바꾸기 때문입니다. 값은 같아 NEM은 그대로입니다. 파인튜닝으로 숫자 표기를 직접 배우면 후처리의 역할은 작아집니다.
-- 외부 제출 `Hellcat`(Qwen3-ASR-1.7B 미세조정, 팀 제출 설명 기준 자체 합성 음성과 FLEURS train으로 학습)은 NEM 94.7로 NumFT 다음입니다. 원래 Qwen3-ASR 1.7B(87.8)보다 합성 세트에서 크게 오르고(83.7 → 94.3, 전화번호 63.3 → 91.7) FLEURS는 조금 내려갔습니다(97.1 → 95.6). 합성 음성으로 학습하면 합성 평가 점수가 실제 음성보다 크게 오를 수 있으므로, FLEURS 점수를 함께 봐야 합니다. 학습 데이터는 제출 팀의 설명이며 이 저장소에서 검증하지 않았습니다.
+- 외부 제출 `Hellcat`은 NEM 96.6으로 전체 1위입니다. 아래 방법과 학습 데이터는 제출 팀의 설명이며, 이 저장소에서 검증하지 않았습니다.
+  - **방법:** 미세조정한 Qwen3-ASR-1.7B와 whisper-large-v3-turbo를 재생 속도 5가지(0.9~1.1배)로 돌려, 발화마다 전사 10개를 글자 단위 다수결로 합칩니다. 두 모델 모두 자체 합성 음성과 FLEURS train으로 학습했고, whisper는 이 저장소의 `train_whisper.py`로 학습했습니다. 투표 설정은 dev 세트에서 골랐다고 합니다.
+  - **처음 제출(PR #1, Qwen 단독)과 비교:** NEM 94.7 → 96.6, 틀린 발화 23개 → 15개입니다. 출력이 바뀐 70발화 중 52개가 FLEURS이고, FLEURS가 95.6 → 97.8로 올랐습니다.
+  - **이 저장소의 최고 시스템과 비교:** FLEURS는 Hellcat이 높고(97.8 대 turbo+NumFTv2 92.6, v1 95.6), 합성 세트(96.0 대 97.0), 전화번호(96.7 대 98.3), 계좌번호(85.0 대 88.3)는 turbo+NumFTv2가 높습니다.
+  - **dev 세트와의 관계:** 제출 팀이 밝힌 dev NEM은 94.9로 turbo+NumFTv2(95.6)보다 낮지만, 평가 세트에서는 순서가 바뀌었습니다. 차이는 대부분 FLEURS에서 나며, 합성 음성만 있는 dev 세트로는 실제 음성 성능을 가늠하기 어렵다는 점(아래 NumFT v2)과 같은 이야기입니다.
+  - **조건 차이:** 두 모델과 속도 5가지를 합쳐 발화마다 추론을 10번 합니다. 다른 시스템은 모두 단일 모델, 1번 추론입니다.
 - **NumFT v2: 합성은 오르고 실제 음성은 내려갔다.** 평가 세트는 dev에서 v1보다 나은 것을 확인한 뒤 한 번 돌렸습니다.
 
   | 시스템 | NEM | 합성 | FLEURS | 전화번호 | 계좌번호 |
